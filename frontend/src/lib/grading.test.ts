@@ -55,6 +55,26 @@ describe('gradeQuestion 统一判分', () => {
     expect(gradeQuestion(blank, ['内模式'])).toBe(false);
   });
 
+  it('多空填空：逐空比较，全对才正确', () => {
+    const codeBlank: Question = {
+      id: 5, type: 'blank', question: '①[len] ②[lower]', tags: [],
+      answer: ['len', 'lower'],
+    };
+    expect(gradeQuestion(codeBlank, ['len', 'lower'])).toBe(true);
+    expect(gradeQuestion(codeBlank, ['len', 'upper'])).toBe(false);
+    expect(gradeQuestion(codeBlank, ['len'])).toBe(false);
+  });
+
+  it('程序设计题：查看参考代码记为已完成，未查看不算', () => {
+    const programming: Question = {
+      id: 6, type: 'programming', question: '出租车计费', tags: [],
+      answer: 'print(10)',
+    };
+    expect(gradeQuestion(programming, undefined)).toBe(false);
+    expect(gradeQuestion(programming, 'viewed')).toBe(true);
+    expect(isOptionsType('programming')).toBe(false);
+  });
+
   it('checkBlankAnswer 空输入判错（冒烟）', () => {
     expect(checkBlankAnswer('', 'x')).toBe(false);
   });

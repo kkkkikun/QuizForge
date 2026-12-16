@@ -65,6 +65,7 @@ export function checkBlankAnswer(userInput: string, correctAnswer: string): bool
 // 统一判分入口：未作答 → false；按题型分派比较规则
 export function gradeQuestion(q: Question, saved: string | string[] | undefined): boolean {
   if (saved === undefined) return false;
+  if (q.type === 'programming') return saved !== '' && (!Array.isArray(saved) || saved.length > 0);
   if (q.type === 'choice') return saved === q.answer;
   if (q.type === 'multiple') {
     const std = q.answer as string[];

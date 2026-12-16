@@ -34,9 +34,27 @@ def is_forwarding_stub(path: str) -> bool:
     return bool(_FORWARD_STUB_RE.search(content))
 
 
-# QuizForge 填空空位标记（___ / ＿＿＿ / （ ） / ( ) / 〔〕）
-_BLANK_MARK = re.compile(r"_{2,}|＿{2,}|[（(]\s*[)）]|〔\s*〕]")
-_TYPE_MAP = {"single": "choice", "multiple": "multiple", "blank": "blank", "group": "group"}
+# QuizForge 填空空位标记（代码补全的带圈号空位单独处理，避免误伤代码里的 ()）
+_CODE_BLANK_RE = re.compile(r"_{2,}([①-⑩])_{2,}")
+_BLANK_MARK = re.compile(r"_{2,}|＿{2,}|[（(]\s*[)）]|〔\s*〕")
+_TYPE_MAP = {"single": "choice", "multiple": "multiple", "blank": "blank",
+             "group": "group", "programming": "programming"}
+
+
+def _inject_code_blanks(stem: str, answers: list[str]) -> str:
+    """代码补全题干：只替换 ______①______ 形态的空位，保留代码里的 ()。"""
+    if not answers:
+        return _CODE_BLANK_RE.sub(lambda m: f"{m.group(1)}[ ]", stem)
+    it = iter(answers)
+
+    def repl(m):
+        label = m.group(1)
+        try:
+            return f"{label}[{next(it)}]"
+        except StopIteration:
+            return f"{label}[ ]"
+
+    return _CODE_BLANK_RE.sub(repl, stem)
 
 
 def _inject_blanks(stem: str, answers: list[str]) -> str:
@@ -112,9 +130,16 @@ def to_react_questions(quiz: Quiz) -> list[dict]:
             out.append(item)
             continue
         if rtype == "blank":
-            ans = _blank_answers(q)
-            item["question"] = _inject_blanks(q.stem, ans)
+            if _CODE_BLANK_RE.search(q.stem):
+                ans = [str(a).strip() for a in q.answer]
+                item["question"] = _inject_code_blanks(q.stem, ans)
+            else:
+                ans = _blank_answers(q)
+                item["question"] = _inject_blanks(q.stem, ans)
             item["answer"] = ans
+        elif rtype == "programming":
+            item["question"] = q.stem
+            item["answer"] = str(q.answer[0]) if q.answer else ""
         else:
             item["question"] = q.stem
             item["options"] = [f"{k}. {v}" for k, v in sorted((q.options or {}).items())]
@@ -187,6 +212,7 @@ def write_quiz_data_dir(quizzes: list[dict], out_dir: str) -> str:
         counts = {
             "choice": sum(1 for x in qs if x["type"] in ("choice", "multiple", "group")),
             "blank": sum(1 for x in qs if x["type"] == "blank"),
+            "programming": sum(1 for x in qs if x["type"] == "programming"),
         }
         with open(os.path.join(out_dir, f'{q["id"]}.json'), "w", encoding="utf-8") as f:
             json.dump(q, f, ensure_ascii=False, indent=2)
@@ -197,7 +223,7 @@ def write_quiz_data_dir(quizzes: list[dict], out_dir: str) -> str:
         "// 由 quizforge --react-frontend 生成：清单（轻量）+ 各题库独立 JSON 按需加载\n"
         "export interface QuizMeta {\n"
         "  id: string;\n  title: string;\n  questionCount: number;\n"
-        "  choice: number;\n  blank: number;\n}\n\n"
+        "  choice: number;\n  blank: number;\n  programming: number;\n}\n\n"
         f"export const QUIZZES: QuizMeta[] = {json.dumps(metas, ensure_ascii=False, indent=2)};\n\n"
         "const modules = import.meta.glob<{ default: Quiz }>('./*.json');\n"
         "const cache: Record<string, Quiz> = {};\n\n"

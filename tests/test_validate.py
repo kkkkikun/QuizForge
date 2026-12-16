@@ -50,6 +50,19 @@ def test_warning_choice_without_answer():
     assert any(i.level == "warning" for i in issues)
 
 
+def test_programming_question_with_reference_code_valid():
+    q = Question(id=1, type="programming", section="程序设计题", stem="题目\n描述",
+                 answer=["print(1)"])
+    assert validate_quiz(Quiz(questions=[q])) == []
+
+
+def test_warning_programming_without_reference_code():
+    q = Question(id=1, type="programming", section="程序设计题", stem="题目\n描述", answer=[])
+    issues = validate_quiz(Quiz(questions=[q]))
+    assert not has_errors(issues)
+    assert any(i.level == "warning" and "参考代码" in i.message for i in issues)
+
+
 def test_warning_few_options():
     q = _single(options={"A": "x", "B": "y"}, answer=["A"])
     issues = validate_quiz(Quiz(questions=[q]))

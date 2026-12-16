@@ -178,7 +178,8 @@ def load_docx(path: str) -> list[Block]:
     for child in body:
         if child.tag == _q("p"):
             style = _style_name(child)
-            text = _para_text(child).strip()
+            raw_text = _para_text(child)
+            text = raw_text.strip()
             images = _para_images(child, image_rels, media)
             has_image = child.find(f".//{_q('drawing')}") is not None or bool(images)
             if has_image:
@@ -186,7 +187,7 @@ def load_docx(path: str) -> list[Block]:
             if text:
                 blocks.append(
                     Block("docx", style, text, _para_kind(style),
-                          highlight=_para_highlight(child))
+                          highlight=_para_highlight(child), raw_text=raw_text)
                 )
         elif child.tag == _q("tbl"):
             blocks.append(Block("docx", "Table", _table_text(child), "table"))

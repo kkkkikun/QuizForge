@@ -109,6 +109,8 @@ label.sel{border-color:var(--accent)}
 .opts input{margin-top:3px}
 .L{font-weight:700;color:var(--accent)}
 .blank{width:100%;padding:8px 10px;border:1px solid var(--line);border-radius:8px;font-size:15px;font-family:inherit}
+.blanks{display:flex;flex-direction:column;gap:8px}
+.code{background:#0f172a;color:#e2e8f0;padding:12px;border-radius:8px;overflow-x:auto;font-size:13px;line-height:1.6;margin:8px 0 0}
 .norep{margin-top:6px;color:var(--warn);font-size:13px}
 .ans{margin-top:6px;font-size:13px}
 .ans.ok{color:var(--ok)}
@@ -138,7 +140,7 @@ let order = [], answers = {}, submitted = false, shuffle = __SHUFFLE__;
 
 function shuffleArr(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
 function esc(s){return String(s==null?'':s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));}
-function typeLabel(q){return q.type==='multiple'?'多选':q.type==='blank'?'填空':q.type==='group'?'组题':'单选';}
+function typeLabel(q){return q.type==='multiple'?'多选':q.type==='blank'?'填空':q.type==='group'?'组题':q.type==='programming'?'程序设计':'单选';}
 function byId(id){return DATA.questions.find(x=>x.id===id);}
 
 function save(){try{localStorage.setItem(STORE,JSON.stringify({answers,submitted,shuffle}));}catch(e){}}
@@ -187,16 +189,28 @@ function card(q){
     });
     h+='</div>';
   }else if(q.type==='blank'){
-    const cur=(answers[q.id]&&answers[q.id][0])||'';
-    h+='<input class="blank" data-id="'+q.id+'" value="'+esc(cur)+'" '+(submitted?'disabled':'')+' oninput="onBlank('+q.id+',this.value)">';
-    if(submitted){
-      if(q.answer&&q.answer.length){
-        const acc=[...q.answer,...(q.accepted||[])].map(s=>String(s).trim().toLowerCase());
-        const ok=acc.includes((cur||'').trim().toLowerCase());
-        h+='<div class="ans '+(ok?'ok':'bad')+'">'+(ok?'✓ ':'✗ ')+'正确答案：'+esc(q.answer.join(' / '))+'</div>';
-      }else{
-        h+='<div class="norep">无标准答案（存疑）</div>';
+    const ans=q.answer||[];
+    const n=Math.max(1,ans.length);
+    const cur=answers[q.id]||[];
+    h+='<div class="blanks">';
+    for(let i=0;i<n;i++){
+      const v=cur[i]||'';
+      h+='<input class="blank" data-id="'+q.id+'" data-bi="'+i+'" value="'+esc(v)+'" '+(submitted?'disabled':'')+' oninput="onBlank('+q.id+','+i+',this.value)">';
+      if(submitted){
+        if(ans.length){
+          const ok=blankMatch(v,ans[i]);
+          h+='<div class="ans '+(ok?'ok':'bad')+'">'+(ok?'✓ ':'✗ ')+'第 '+(i+1)+' 空正确答案：'+esc(ans[i])+'</div>';
+        }else if(i===0){
+          h+='<div class="norep">无标准答案（存疑）</div>';
+        }
       }
+    }
+    h+='</div>';
+  }else if(q.type==='programming'){
+    if(answers[q.id]===undefined){
+      h+='<button type="button" style="margin-top:6px" onclick="revealCode('+q.id+')">查看参考代码</button>';
+    }else{
+      h+='<pre class="code">'+esc((q.answer&&q.answer[0])||'暂无参考代码')+'</pre>';
     }
   }else{
     let keys=Object.keys(q.options||{});
@@ -230,7 +244,12 @@ function onPick(id){
   }
   save();
 }
-function onBlank(id,v){answers[id]=[v];save();}
+function onBlank(id,i,v){const a=answers[id]||[];a[i]=v;answers[id]=a;save();}
+function blankMatch(u,c){
+  const norm=s=>String(s==null?'':s).trim().toLowerCase().replace(/["'“”‘’]/g,'');
+  return norm(u)!==''&&norm(u)===norm(c);
+}
+function revealCode(id){answers[id]=['shown'];save();render();}
 function onGroupPick(id,i){
   const q=byId(id);
   const c=document.querySelector('input[name="q'+id+'_'+i+'"]:checked');
@@ -253,13 +272,18 @@ function grade(){
       if(subs.every((s,i)=>a[i]===s.answer))score++;
       return;
     }
+    if(q.type==='programming'){
+      total++;
+      if(answers[q.id]!==undefined)score++;
+      return;
+    }
     if(!q.answer||!q.answer.length)return;
     total++;
     const a=answers[q.id]||[];
     if(q.type==='blank'){
-      const t=(a[0]||'').trim().toLowerCase();
-      const acc=[...q.answer,...(q.accepted||[])].map(s=>String(s).trim().toLowerCase());
-      if(acc.includes(t))score++;
+      const acc=q.accepted||[];
+      const ok=(q.answer||[]).every((std,i)=>blankMatch(a[i],std)||(i===0&&acc.some(x=>blankMatch(a[0],x))));
+      if(ok)score++;
     }else{
       const norm=x=>[...new Set(x)].sort().join(',');
       if(norm(a)===norm(q.answer))score++;

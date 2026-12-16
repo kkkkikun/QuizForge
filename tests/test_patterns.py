@@ -19,6 +19,8 @@ from quizforge import patterns as P
     "选择题", "单选题", "多选题", "填空题", "判断题",
     "简答题", "计算题", "应用题", "综合题",
     "选择题 后面跟内容",  # 前缀命中
+    "第一部分\u3000单项选择题", "第二部分 程序分析题", "第三部分\u3000程序设计题",
+    "一、单项选择题", "二、程序分析题",
 ])
 def test_section_header_re_matches(text):
     assert P.SECTION_HEADER_RE.match(text)
@@ -49,6 +51,7 @@ def test_en_section_header_re_not_matches(text):
 @pytest.mark.parametrize("text", [
     "参考答案", "标准答案", "试题答案", "答案",
     "1. 答案", "二、标准答案", "参考答案  ",
+    "参考答案与解析", "答案与解析", "一、单项选择题答案与解析", "二、程序分析题答案",
 ])
 def test_answer_key_re_matches(text):
     assert P.ANSWER_KEY_RE.match(text)

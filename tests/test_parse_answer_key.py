@@ -28,6 +28,19 @@ def test_parse_answer_key_text_values():
     assert key == {17: "拥塞控制", 18: "星形拓扑"}
 
 
+def test_parse_answer_key_table_with_explanations():
+    """Word 表格答案区（题号/答案/简要解析）按行抽取，解析列不产生误映射。"""
+    table = Block(
+        "docx", "Table",
+        "题号\t答案\t简要解析\n"
+        "1\tB\tPython 源程序文件通常使用 .py 扩展名。\n"
+        "4\tB\t10 % 4 得 2，括号内为 5，因此结果为 2 × 5² = 50。\n"
+        "5\tB\t10 % 4 得 2，解析里的 3 A 不应误读。\n",
+        "table",
+    )
+    assert parse_answer_key([table]) == {1: "B", 4: "B", 5: "B"}
+
+
 def test_answer_key_section_not_residual():
     """「参考答案」识别为 answer_key 节，内容不进 LLM 残留/噪声计数。"""
     blocks = [

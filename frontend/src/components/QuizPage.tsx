@@ -60,9 +60,11 @@ export default function QuizPage() {
   const computeList = (mode: FilterMode): Question[] => {
     if (mode === 'choice') return QUESTIONS.filter(q => q.type === 'choice' || q.type === 'multiple' || q.type === 'group');
     if (mode === 'blank') return QUESTIONS.filter(q => q.type === 'blank');
+    if (mode === 'programming') return QUESTIONS.filter(q => q.type === 'programming');
     if (mode === 'wrong') return collectWrongQuestions(QUESTIONS, userAnswers);
     return QUESTIONS;
   };
+  const examPool = QUESTIONS.filter(q => q.type !== 'programming');
 
   if (quiz === null) {
     return (
@@ -101,7 +103,7 @@ export default function QuizPage() {
     try { localStorage.setItem(storageKey, JSON.stringify(updated)); } catch { /* ignore */ }
   };
   const handleStartExam = (count: number, durationMin: number) => {
-    setExamQuestions(pickExamQuestions(QUESTIONS, count));
+    setExamQuestions(pickExamQuestions(examPool, count));
     setExamDuration(durationMin);
     setExamAnswers({});
     setActiveState('exam');
@@ -196,7 +198,7 @@ export default function QuizPage() {
           />
         ) : activeState === 'examSetup' ? (
           <ExamSetupView
-            total={QUESTIONS.length}
+            total={examPool.length}
             onStart={handleStartExam}
             onExit={() => setActiveState('dashboard')}
           />

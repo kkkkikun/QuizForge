@@ -34,6 +34,7 @@ _TYPE_MAP = {
     "选择题": "choice", "单选题": "choice", "多选题": "choice", "判断题": "choice",
     "填空题": "blank",
     "简答题": "essay", "计算题": "essay", "应用题": "essay", "综合题": "essay",
+    "程序分析题": "code_fill", "程序设计题": "programming",
 }
 
 
@@ -42,6 +43,7 @@ class Section:
     type: str          # preamble | choice | blank | essay | unknown
     title: str
     blocks: list = field(default_factory=list)
+    level: int = 1     # 节头标题层级（Heading N 的 N；文本标题按 1）
 
 
 @dataclass
@@ -62,6 +64,8 @@ def _section_type(title: str) -> str:
         return _TYPE_MAP[t]
     if ANSWER_KEY_RE.match(t):
         return "answer_key"
+    if "参考代码" in t:
+        return "answer_key"
     if CET_SECTION_RE.match(t):
         return "choice"
     if EN_SECTION_HEADER_RE.match(t):
@@ -72,6 +76,14 @@ def _section_type(title: str) -> str:
         if k in t:
             return v
     return "unknown"
+
+
+def _heading_level(block: Block) -> int:
+    """Heading N 样式 → N；文本型标题按顶层 1。"""
+    if block.kind != "heading":
+        return 1
+    m = re.search(r"(\d+)", block.style or "")
+    return int(m.group(1)) if m else 1
 
 
 def segment(blocks: list[Block]) -> list[Section]:
@@ -86,7 +98,12 @@ def segment(blocks: list[Block]) -> list[Section]:
             or (b.kind == "para" and EN_SECTION_HEADER_RE.match(b.text.strip()))
         )
         if is_header:
-            sections.append(Section(_section_type(b.text), b.text.strip(), []))
+            level = _heading_level(b)
+            cur = sections[-1]
+            if cur.type in ("essay", "answer_key", "code_fill", "programming") and level > cur.level:
+                cur.blocks.append(b)     # 大题/答案区内的子标题，保留在所属节
+                continue
+            sections.append(Section(_section_type(b.text), b.text.strip(), [], level))
         else:
             sections[-1].blocks.append(b)
     if sections[0].type == "preamble" and sections[0].blocks:
@@ -185,7 +202,14 @@ def _detect_choice(section: Section) -> tuple[list[ChoiceCandidate], list[str]]:
                     if bo:
                         hl = bo[0][0]
                         break
-            real_stem_raw = pending[-1] if pending else inline_stem
+            # 带题号的多行题干（代码题）：合并全部 pending 行，不当作篇章分组
+            numbered_multiline = (
+                len(pending) > 1 and bool(QUESTION_NUM_RE.match(pending[0]))
+            )
+            if numbered_multiline:
+                real_stem_raw = "\n".join(pending)
+            else:
+                real_stem_raw = pending[-1] if pending else inline_stem
             real_stem = _strip_number(real_stem_raw).strip() if real_stem_raw else ""
             mnum = re.match(r"\s*(\d+)", real_stem_raw) if real_stem_raw else None
             num = int(mnum.group(1)) if mnum else None
@@ -199,7 +223,7 @@ def _detect_choice(section: Section) -> tuple[list[ChoiceCandidate], list[str]]:
             else:
                 stem = real_stem or (f"第 {cur_num} 题" if cur_num else "")
                 # 段落中断：题前累积 ≥2 段非选项文本（文章正文）→ 开新组，组名取标题行
-                if len(pending) >= 2:
+                if len(pending) >= 2 and not numbered_multiline:
                     current_group = _pick_group_name(pending[:-1])
                     current_group_ctx = False
             cands.append(ChoiceCandidate(section.title, stem, options, answer_letter=hl,
@@ -288,6 +312,161 @@ def _is_unrenderable(q: Question) -> bool:
     return q.type in ("single", "multiple") and (not q.options or len(q.options) < 2)
 
 
+_NUMBERED_TITLE_RE = re.compile(r"^\s*(\d{1,3})\s*[.、．)）]\s*(.+?)\s*$")
+_CIRCLED_NUMS = "①②③④⑤⑥⑦⑧⑨⑩"
+_CIRCLED_ANSWER_RE = re.compile(r"([①②③④⑤⑥⑦⑧⑨⑩])\s*(.*?)(?=\s*[①②③④⑤⑥⑦⑧⑨⑩]|$)")
+
+
+def _numbered_title(text: str) -> tuple[int, str] | None:
+    m = _NUMBERED_TITLE_RE.match(text.strip())
+    return (int(m.group(1)), m.group(2).strip()) if m else None
+
+
+def _is_sub_heading(block: Block, text: str) -> bool:
+    """大题内的小题标题：Heading 样式，或短文本且不含代码特征。"""
+    if block.kind == "heading":
+        return True
+    return len(text) <= 40 and "=" not in text and "______" not in text and not re.search(r"[;(){}[\]]", text)
+
+
+def _raw_line(block: Block) -> str:
+    return (block.raw_text or block.text).rstrip()
+
+
+def _parse_circled_answers(text: str) -> list[str]:
+    """「① len　② lower…」→ 按圈号排序的答案列表。"""
+    found: list[tuple[int, str]] = []
+    for m in _CIRCLED_ANSWER_RE.finditer(text.strip()):
+        val = m.group(2).strip()
+        if val:
+            found.append((_CIRCLED_NUMS.index(m.group(1)), val))
+    found.sort()
+    return [v for _, v in found]
+
+
+def parse_code_fill_answers(blocks: list[Block]) -> dict[int, list[str]]:
+    """答案区「程序分析题答案」子节 → {题号: [空1, 空2, ...]}。"""
+    out: dict[int, list[str]] = {}
+    in_part, cur_num = False, None
+    for b in blocks:
+        t = b.text.strip()
+        if "程序分析题答案" in t:
+            in_part, cur_num = True, None
+            continue
+        if in_part and ("参考代码" in t or "单项选择题答案" in t):
+            in_part, cur_num = False, None
+            continue
+        if not in_part:
+            continue
+        nt = _numbered_title(t)
+        if nt and _is_sub_heading(b, t):
+            cur_num = nt[0]
+            continue
+        if cur_num is not None:
+            vals = _parse_circled_answers(t)
+            if vals:
+                out[cur_num] = vals
+                cur_num = None
+    return out
+
+
+def parse_reference_codes(blocks: list[Block]) -> dict[int, dict]:
+    """答案区「程序设计题参考代码」子节 → {题号: {code, note}}。"""
+    out: dict[int, dict] = {}
+    in_part, cur_num = False, None
+    lines: list[str] = []
+
+    def flush() -> None:
+        if cur_num is None:
+            return
+        code_lines, note_lines = [], []
+        for line in lines:
+            if re.match(r"^(核对要点|解析|说明)[：:]", line.strip()):
+                note_lines.append(line.strip())
+            else:
+                code_lines.append(line)
+        code = "\n".join(code_lines).strip("\n")
+        if code:
+            out[cur_num] = {"code": code, "note": "\n".join(note_lines) or None}
+
+    for b in blocks:
+        t = b.text.strip()
+        if b.kind == "heading" and "参考代码" in t:
+            flush()
+            in_part, cur_num, lines = True, None, []
+            continue
+        if not in_part:
+            continue
+        nt = _numbered_title(t)
+        if nt and _is_sub_heading(b, t):
+            flush()
+            cur_num, lines = nt[0], []
+            continue
+        if cur_num is not None and t:
+            lines.append(_raw_line(b))
+    flush()
+    return out
+
+
+def _parse_code_fill_section(sec: Section, answers: dict[int, list[str]]) -> list[Question]:
+    items: list[dict] = []
+    cur = None
+    for b in sec.blocks:
+        t = b.text.strip()
+        if not t:
+            continue
+        nt = _numbered_title(t)
+        if nt and _is_sub_heading(b, t):
+            if cur is not None:
+                items.append(cur)
+            cur = {"num": nt[0], "title": nt[1], "lines": []}
+            continue
+        if cur is not None and b.kind == "para":
+            cur["lines"].append(_raw_line(b))
+    if cur is not None:
+        items.append(cur)
+    out: list[Question] = []
+    for it in items:
+        ans = list(answers.get(it["num"], []))
+        stem = "\n".join([it["title"], *it["lines"]])
+        out.append(Question(
+            id=0, type="blank", section=sec.title, stem=stem, options=None,
+            answer=ans, tolerant=True, low_confidence=not ans, num=it["num"],
+        ))
+    return out
+
+
+def _parse_programming_section(sec: Section, refs: dict[int, dict]) -> list[Question]:
+    items: list[dict] = []
+    cur = None
+    for b in sec.blocks:
+        t = b.text.strip()
+        if not t:
+            continue
+        nt = _numbered_title(t)
+        if nt and _is_sub_heading(b, t):
+            if cur is not None:
+                items.append(cur)
+            cur = {"num": nt[0], "title": nt[1], "lines": []}
+            continue
+        if cur is not None and b.kind == "para":
+            cur["lines"].append(t)
+    if cur is not None:
+        items.append(cur)
+    out: list[Question] = []
+    for it in items:
+        ref = refs.get(it["num"], {})
+        code = ref.get("code") or ""
+        desc = "\n".join(it["lines"])
+        stem = f'{it["title"]}\n{desc}' if desc else it["title"]
+        out.append(Question(
+            id=0, type="programming", section=sec.title, stem=stem, options=None,
+            answer=[code] if code else [], low_confidence=not code,
+            note=ref.get("note"), num=it["num"],
+        ))
+    return out
+
+
 def parse_blocks(
     blocks: list[Block],
     source_file: str = "",
@@ -305,6 +484,12 @@ def parse_blocks(
     questions: list[Question] = []
     residual: list[tuple[str, str, str]] = []  # (text, section, 归类) 规则未成题的残留
     key_map: dict[int, str] = {}               # 答案 key 区：题号 → 答案
+    code_fill_answers: dict[int, list[str]] = {}
+    reference_codes: dict[int, dict] = {}
+    for sec in sections:
+        if sec.type == "answer_key":
+            code_fill_answers.update(parse_code_fill_answers(sec.blocks))
+            reference_codes.update(parse_reference_codes(sec.blocks))
     qid = 0
 
     for sec in sections:
@@ -324,6 +509,18 @@ def parse_blocks(
             n = sum(1 for b in sec.blocks if QUESTION_NUM_RE.match(b.text.strip()))
             ignored["essay"] = ignored.get("essay", 0) + (n or len(sec.blocks))
             continue
+        if sec.type == "code_fill":
+            for q in _parse_code_fill_section(sec, code_fill_answers):
+                qid += 1
+                q.id = qid
+                questions.append(q)
+            continue
+        if sec.type == "programming":
+            for q in _parse_programming_section(sec, reference_codes):
+                qid += 1
+                q.id = qid
+                questions.append(q)
+            continue
 
         # --llm-parse：整节交 LLM 批量结构化（规则旁路）
         if llm_parse and llm is not None:
@@ -334,7 +531,8 @@ def parse_blocks(
             continue
 
         if sec.type == "answer_key":
-            key_map.update(parse_answer_key(sec.blocks))
+            for num, val in parse_answer_key(sec.blocks).items():
+                key_map.setdefault(num, val)
             continue
         if sec.type == "choice":
             cands, leftover_texts, leftover_imgs = _detect_choice(sec)
@@ -443,7 +641,6 @@ def parse_blocks(
     # 答案 key 区回填（确定性来源，优先于 LLM 兜底）
     if key_map:
         apply_answer_key(questions, key_map)
-
     if llm is not None and not llm_parse:
         # 1) 优先：给规则产出的低置信题补答案（保证已有题先拿到答案）
         for q in questions:
@@ -627,13 +824,43 @@ _KEY_PAIR_RE = re.compile(r"(\d{1,3})\s*[.、．)）:：]?\s*([A-D]{1,4})(?![A-D
 _KEY_TEXT_RE = re.compile(r"^\s*(\d{1,3})\s*[.、．)）:：]\s*(\S.*)$")
 
 
+def _parse_answer_table(block: Block) -> dict[int, str] | None:
+    """题号/答案列构成的 Word 表格 → {题号: 答案}；无表头返回 None 走文本正则。"""
+    lines = [ln for ln in block.text.splitlines() if ln.strip()]
+    if len(lines) < 2:
+        return None
+    header = [c.strip() for c in lines[0].split("\t")]
+    if "答案" not in header:
+        return None
+    ans_idx = header.index("答案")
+    num_idx = header.index("题号") if "题号" in header else 0
+    key: dict[int, str] = {}
+    for line in lines[1:]:
+        cells = line.split("\t")
+        if max(ans_idx, num_idx) >= len(cells):
+            continue
+        m = re.search(r"\d+", cells[num_idx])
+        val = cells[ans_idx].strip()
+        if m and val:
+            key.setdefault(int(m.group()), val)
+    return key
+
+
 def parse_answer_key(blocks: list[Block]) -> dict[int, str]:
     """答案 key 区内容 → {题号: 答案}。字母值为选择/多选，文本值为填空。"""
     key: dict[int, str] = {}
     for b in blocks:
+        if b.kind == "heading":
+            continue
         t = b.text.strip()
         if not t:
             continue
+        if b.kind == "table":
+            table_key = _parse_answer_table(b)
+            if table_key is not None:
+                for num, val in table_key.items():
+                    key.setdefault(num, val)
+                continue
         m = _KEY_RANGE_RE.match(t)
         if m:
             start, end = int(m.group(1)), int(m.group(2))
@@ -746,6 +973,12 @@ def filter_blocks(blocks: list[Block]) -> tuple[list[Block], dict[str, int]]:
                 kept.append(b)          # 题目配图（base64），交给 parse 关联
             else:
                 ignored["image"] = ignored.get("image", 0) + 1
+            continue
+        if b.kind == "para" and (
+            SECTION_HEADER_RE.match(b.text.strip())
+            or ANSWER_KEY_RE.match(b.text.strip())
+        ):
+            kept.append(b)              # 标题段落（可能含「解析」字样）不得当解析噪声滤掉
             continue
         cat = is_noise_block(b.text) if b.kind == "para" else None
         if cat:
@@ -876,6 +1109,9 @@ def validate_question(q: Question) -> str | None:
     elif q.type == "blank":
         if not q.answer:
             return "填空无答案"
+    elif q.type == "programming":
+        if not q.answer or not str(q.answer[0]).strip():
+            return "缺参考代码"
     else:
         return f"未知题型 {q.type!r}"
     return None

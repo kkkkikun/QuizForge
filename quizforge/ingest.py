@@ -98,14 +98,15 @@ def load_docx(path: str) -> list[Block]:
         if isinstance(child, CT_P):
             para = Paragraph(child, doc)
             style = para.style.name if para.style else "Normal"
-            text = para.text.strip()
+            raw_text = para.text
+            text = raw_text.strip()
             images = _para_images(child, doc)
             has_image = bool(child.findall(f".//{{{_W_NS}}}drawing")) or bool(images)
             if has_image:
                 blocks.append(Block("docx", style, "[图片]", "image", images=images))
             if text:
                 blocks.append(Block("docx", style, text, _para_kind(style),
-                                    highlight=_para_highlight(para)))
+                                    highlight=_para_highlight(para), raw_text=raw_text))
         elif isinstance(child, CT_Tbl):
             tbl = Table(child, doc)
             blocks.append(Block("docx", "Table", _table_text(tbl), "table"))

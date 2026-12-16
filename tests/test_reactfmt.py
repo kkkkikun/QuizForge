@@ -51,6 +51,29 @@ def test_blank_multi_accepted_joined():
     assert r["answer"] == ["S/N/信噪比"]
 
 
+def test_blank_multiple_blanks_keep_answer_list():
+    """多空填空（代码补全）：按顺序保留答案数组，空位逐个注入 [答案]；代码里的 () 不受影响。"""
+    stem = "length = ______①______(text)\nprint(text.______②______())\nprint(______③______ in text)"
+    q = Question(5, "blank", "程序分析题", stem, None, answer=["len", '"Py"', "x"], tolerant=True)
+    r = to_react_questions(_quiz(q))[0]
+    assert r["type"] == "blank"
+    assert r["answer"] == ["len", '"Py"', "x"]
+    assert "①[len]" in r["question"]
+    assert '②["Py"]()' in r["question"]
+    assert "③[x]" in r["question"]
+    assert "______" not in r["question"]
+
+
+def test_programming_question_to_react():
+    q = Question(6, "programming", "程序设计题", "出租车费用计算\n某市出租车计费规则",
+                 None, answer=["if distance <= 2:\n    return 10"], note="核对要点：略")
+    r = to_react_questions(_quiz(q))[0]
+    assert r["type"] == "programming"
+    assert r["question"].startswith("出租车费用计算")
+    assert r["answer"] == "if distance <= 2:\n    return 10"
+    assert "核对要点" in r["explanation"]
+
+
 def test_tags_section_and_llm_source():
     q = Question(5, "single", "选择题", "x", {"A": "1", "B": "2"}, answer=["A"], source="llm")
     r = to_react_questions(_quiz(q))[0]

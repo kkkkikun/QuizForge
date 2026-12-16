@@ -13,6 +13,7 @@ def test_block_defaults():
     assert b.kind == "para"
     assert b.highlight == ""
     assert b.images == []
+    assert b.raw_text == ""
 
 
 def test_block_kind_and_highlight():

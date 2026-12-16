@@ -72,6 +72,11 @@ def _blank_issues(q: Question, out: list[Issue]) -> None:
         out.append(Issue("warning", q.id, f"匹配答案序号重复：{ans}"))
 
 
+def _programming_issues(q: Question, out: list[Issue]) -> None:
+    if not any(str(a).strip() for a in q.answer):
+        out.append(Issue("warning", q.id, "编程题缺参考代码（存疑题）"))
+
+
 def validate_quiz(quiz: Quiz) -> list[Issue]:
     """发布级校验：返回 Issue 列表（可能为空）。"""
     issues: list[Issue] = []
@@ -92,6 +97,8 @@ def validate_quiz(quiz: Quiz) -> list[Issue]:
             _choice_issues(q, issues)
         elif q.type == "blank":
             _blank_issues(q, issues)
+        elif q.type == "programming":
+            _programming_issues(q, issues)
         else:
             issues.append(Issue("error", q.id, f"未知题型 {q.type!r}"))
     return issues

@@ -18,12 +18,13 @@ class Block:
     kind: str = "para"     # heading | para | table | image
     highlight: str = ""    # 被高亮（如黄色）的文本，用于标记答案
     images: list = field(default_factory=list)  # image 块携带的图片 base64（浏览器可渲染格式）
+    raw_text: str = ""     # 段落原始文本（保留代码缩进；空则由 text 推断）
 
 
 @dataclass
 class Question:
     id: int
-    type: str = ""                          # single | multiple | blank
+    type: str = ""                          # single | multiple | blank | group | programming
     section: str = ""
     stem: str = ""
     options: dict[str, str] | None = None   # blank 题为 None

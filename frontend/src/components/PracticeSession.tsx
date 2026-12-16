@@ -16,6 +16,7 @@ import ChoiceQuestion from './question/ChoiceQuestion';
 import MultipleQuestion from './question/MultipleQuestion';
 import BlankQuestion from './question/BlankQuestion';
 import GroupQuestion from './question/GroupQuestion';
+import ProgrammingQuestion from './question/ProgrammingQuestion';
 
 interface PracticeSessionProps {
   questionsList: Question[];
@@ -29,7 +30,7 @@ interface PracticeSessionProps {
 }
 
 const typeBadge = (t: string) =>
-  t === 'choice' ? '单选题' : t === 'multiple' ? '多选题' : t === 'group' ? '组题' : '核心填空题';
+  t === 'choice' ? '单选题' : t === 'multiple' ? '多选题' : t === 'group' ? '组题' : t === 'programming' ? '程序设计' : '核心填空题';
 
 export default function PracticeSession({
   questionsList,
@@ -159,7 +160,9 @@ export default function PracticeSession({
             <span className={`inline-flex items-center gap-1 text-xs font-bold px-2.5 py-1 rounded-md ${
               isCorrect ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700'
             }`}>
-              {isCorrect ? (
+              {activeQuestion.type === 'programming' ? (
+                <><CheckCircle2 size={13} /> 已查看参考代码</>
+              ) : isCorrect ? (
                 <><CheckCircle2 size={13} /> 答对了!</>
               ) : (
                 <><XCircle size={13} /> 答错了!</>
@@ -214,6 +217,13 @@ export default function PracticeSession({
             savedAnswer={savedAnswer}
             onAnswer={(v) => onAnswer(qId, v)}
             onRedo={() => onRedo?.(qId)}
+          />
+        ) : activeQuestion.type === 'programming' ? (
+          <ProgrammingQuestion
+            key={qId}
+            question={activeQuestion}
+            isAnswered={isAnswered}
+            onAnswer={(v) => onAnswer(qId, v)}
           />
         ) : (
           <BlankQuestion
