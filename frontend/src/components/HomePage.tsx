@@ -1,9 +1,12 @@
-import { Link } from 'react-router-dom';
+import DemoPage from './DemoPage';
+import { Link, useSearchParams } from 'react-router-dom';
 import { QUIZZES } from '../data';
 import { BookOpen, ArrowRight, FileQuestion } from 'lucide-react';
 import ThemeToggle from './ThemeToggle';
 
 export default function HomePage() {
+  const [params] = useSearchParams();
+  if (params.has('demo')) return <DemoPage />;
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 font-sans flex flex-col justify-between">
       <nav className="bg-white border-b border-slate-200 py-4 px-6 sticky top-0 z-30 shadow-sm">
@@ -12,7 +15,8 @@ export default function HomePage() {
             <BookOpen className="w-5 h-5 text-white" />
           </div>
           <span className="font-bold text-base tracking-tight text-slate-950">QuizForge 题库</span>
-          <div className="ml-auto">
+          <div className="ml-auto flex items-center gap-3">
+            <Link to="/?demo" className="text-sm font-semibold text-blue-600">English demo →</Link>
             <ThemeToggle />
           </div>
         </div>

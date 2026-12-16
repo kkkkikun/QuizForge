@@ -43,3 +43,25 @@ test('在线转换页可达', async ({ page }) => {
   await page.goto('/QuizForge/convert');
   await expect(page.getByText('把复习资料变成刷题网页')).toBeVisible();
 });
+
+test('English demo shows the limits of validation and uses independent grading', async ({ page }) => {
+  await page.goto('/QuizForge/');
+  await page.getByRole('link', { name: /English demo/ }).click();
+  await page.getByRole('button', { name: '2', exact: true }).click();
+  const reply = page.getByRole('combobox');
+  await expect(reply).toBeDisabled();
+  await expect(page.getByText('Structural validation · Warning')).toBeVisible();
+  await page.getByRole('button', { name: '3', exact: true }).click();
+  await reply.selectOption('1');
+  await expect(page.getByText('Structural validation · Blocked')).toBeVisible();
+  await reply.selectOption('2');
+  await expect(page.getByText('Structural validation · Passed')).toBeVisible();
+  await page.getByRole('button', { name: /D\s*8/ }).click();
+  await expect(page.getByText(/Correct. A byte/)).toBeVisible();
+  await page.getByRole('button', { name: 'Next question' }).click();
+  await expect(page.getByRole('heading', { name: /Which database key/ })).toBeVisible();
+  await page.setViewportSize({ width: 375, height: 812 });
+  expect(await page.evaluate(() => document.body.scrollWidth)).toBeLessThanOrEqual(375);
+  await page.getByRole('link', { name: /Convert your own/ }).click();
+  await expect(page.getByRole('heading', { name: 'Turn a document into a quiz' })).toBeVisible();
+});

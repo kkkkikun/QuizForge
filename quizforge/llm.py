@@ -97,6 +97,20 @@ class LLMClient:
     def __init__(self, config: LLMConfig):
         self.config = config
         self._calls = 0
+        self.token_usage: list[tuple[int, int] | None] = []
+
+    @property
+    def calls(self) -> int:
+        return self._calls
+
+    def _record_usage(self, response, input_field: str, output_field: str) -> None:
+        usage = getattr(response, "usage", None)
+        incoming = getattr(usage, input_field, None)
+        outgoing = getattr(usage, output_field, None)
+        if isinstance(incoming, int) and isinstance(outgoing, int):
+            self.token_usage.append((incoming, outgoing))
+        else:
+            self.token_usage.append(None)
 
     def adjudicate(self, block_text: str) -> dict | None:
         """让 LLM 判定一段原文；返回结构化 dict 或 None（不可用/超上限/解析失败）。"""
@@ -134,6 +148,7 @@ class LLMClient:
             messages=[{"role": "user", "content": prompt}],
             temperature=0,
         )
+        self._record_usage(resp, "prompt_tokens", "completion_tokens")
         return resp.choices[0].message.content or ""
 
     def _complete_anthropic(self, prompt: str) -> str:
@@ -143,6 +158,7 @@ class LLMClient:
             max_tokens=1024,
             messages=[{"role": "user", "content": prompt}],
         )
+        self._record_usage(resp, "input_tokens", "output_tokens")
         return resp.content[0].text
 
     def _make_anthropic(self):

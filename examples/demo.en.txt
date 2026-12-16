@@ -1,0 +1,21 @@
+Single Choice
+1. Which database key uniquely identifies each row? (A)
+A. Primary key
+B. View
+C. Trigger
+D. Stored procedure
+2. Which data structure follows first in, first out?
+A. Stack
+B. Queue
+C. Set
+D. Heap
+3. Which SQL clause filters groups after aggregation?
+A. WHERE
+B. FROM
+C. HAVING
+D. ORDER BY
+4. How many bits are typically in a byte?
+A. 2
+B. 4
+C. 16
+D. 8
