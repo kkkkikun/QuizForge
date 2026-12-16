@@ -11,3 +11,6 @@ quizzes:
 - id: thermal
   title: 热物理在工程技术中的应用
   source: ../data/thermal-src.json
+- id: python
+  title: Python程序基础期末复习
+  source: ../data/Python程序基础期末复习题(1).docx

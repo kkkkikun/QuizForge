@@ -1,0 +1,646 @@
+{
+  "id": "python",
+  "title": "Python程序基础期末复习",
+  "questions": [
+    {
+      "id": 1,
+      "type": "choice",
+      "question": "下列哪个文件可以直接作为 Python 源程序文件保存并运行？（　）",
+      "options": [
+        "A. notes.txt",
+        "B. main.py",
+        "C. photo.jpg",
+        "D. report.docx"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 2,
+      "type": "choice",
+      "question": "安装官方 Python 后，不安装其他第三方软件，可以使用哪个自带工具编写和运行程序？（　）",
+      "options": [
+        "A. IDLE",
+        "B. PyCharm",
+        "C. Visual Studio Code",
+        "D. Eclipse"
+      ],
+      "answer": "A",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 3,
+      "type": "choice",
+      "question": "执行 score = input(\"请输入成绩：\") 后，若输入 90，score 的值及类型是（　）。",
+      "options": [
+        "A. 90，int",
+        "B. 90，float",
+        "C. \"90\"，str",
+        "D. [\"90\"]，list"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 4,
+      "type": "choice",
+      "question": "希望随机生成 1 到 6（包含 1 和 6）的整数来模拟掷骰子，应使用（　）。",
+      "options": [
+        "A. random.random() * 6",
+        "B. random.randint(1, 6)",
+        "C. random.choice(1, 6)",
+        "D. random.shuffle(1, 6)"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "choice",
+      "question": "表达式 2 * (3 + 10 % 4) ** 2 的计算结果是（　）。",
+      "options": [
+        "A. 40",
+        "B. 50",
+        "C. 64",
+        "D. 100"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "choice",
+      "question": "执行以下代码，输出结果是（　）。\nx = 10\nwhile x < 5:\nprint(x)\nprint(\"结束\")",
+      "options": [
+        "A. 10",
+        "B. 5",
+        "C. 结束",
+        "D. 没有任何输出"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 7,
+      "type": "choice",
+      "question": "执行以下代码，输出结果是（　）。\nfor i in range(1, 6):\nif i == 3:\ncontinue\nprint(i, end=\" \")",
+      "options": [
+        "A. 1 2 3 4 5",
+        "B. 1 2 4 5",
+        "C. 1 2",
+        "D. 4 5"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 8,
+      "type": "choice",
+      "question": "某系统需要按消费金额划分普通、银卡、金卡三个等级，最适合使用的结构是（　）。",
+      "options": [
+        "A. while",
+        "B. for",
+        "C. if-elif-else",
+        "D. try-except"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 9,
+      "type": "choice",
+      "question": "下列选项中，属于合法 Python 标识符的是（　）。",
+      "options": [
+        "A. total-score",
+        "B. 3rd_score",
+        "C. total_score",
+        "D. class"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 10,
+      "type": "choice",
+      "question": "下列关于 Python 缩进的说法中，正确的是（　）。",
+      "options": [
+        "A. 同一代码块中的语句通常应保持相同缩进",
+        "B. 缩进只影响美观，不影响语法",
+        "C. 所有语句都必须缩进四个空格",
+        "D. 代码块由注释决定"
+      ],
+      "answer": "A",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 11,
+      "type": "choice",
+      "question": "执行 nums = (7, 8, 9) 后，print(type(nums)) 的输出结果是（　）。",
+      "options": [
+        "A. <class 'list'>",
+        "B. <class 'tuple'>",
+        "C. <class 'dict'>",
+        "D. <class 'set'>"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 12,
+      "type": "choice",
+      "question": "语句 print(\"PyThOn\".lower()) 的输出结果是（　）。",
+      "options": [
+        "A. PYTHON",
+        "B. Python",
+        "C. pythoN",
+        "D. python"
+      ],
+      "answer": "D",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 13,
+      "type": "choice",
+      "question": "已知 colors = [\"red\", \"green\", \"blue\", \"black\"]，colors[-2] 的值是（　）。",
+      "options": [
+        "A. green",
+        "B. black",
+        "C. blue",
+        "D. red"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 14,
+      "type": "choice",
+      "question": "已知 d = {\"name\": \"小林\", \"score\": 86}，可以获取 86 的表达式是（　）。",
+      "options": [
+        "A. d.name",
+        "B. d[\"score\"]",
+        "C. d[1]",
+        "D. d.get[\"score\"]"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 15,
+      "type": "choice",
+      "question": "下列函数定义语句中，语法正确的是（　）。",
+      "options": [
+        "A. def show_info():",
+        "B. function show_info():",
+        "C. define show_info():",
+        "D. func show_info():"
+      ],
+      "answer": "A",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 16,
+      "type": "choice",
+      "question": "语句 print(type({2, 4, 6})) 的输出结果是（　）。",
+      "options": [
+        "A. <class 'list'>",
+        "B. <class 'tuple'>",
+        "C. <class 'dict'>",
+        "D. <class 'set'>"
+      ],
+      "answer": "D",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 17,
+      "type": "choice",
+      "question": "已知 msg = \"hello\"，语句 print(msg.upper()) 的输出结果是（　）。",
+      "options": [
+        "A. HELLO",
+        "B. Hello",
+        "C. hello",
+        "D. HeLLo"
+      ],
+      "answer": "A",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 18,
+      "type": "choice",
+      "question": "已知 nums = [12, 25, 36, 48]，语句 print(nums[1]) 的输出结果是（　）。",
+      "options": [
+        "A. 12",
+        "B. 25",
+        "C. 36",
+        "D. 48"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 19,
+      "type": "choice",
+      "question": "已知 d = {}，要向字典中添加键 \"age\"、值 18，正确的语句是（　）。",
+      "options": [
+        "A. d{\"age\": 18}",
+        "B. d.append(\"age\", 18)",
+        "C. d[\"age\"] = 18",
+        "D. d.add(\"age\", 18)"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 20,
+      "type": "choice",
+      "question": "执行以下代码，输出结果是（　）。\ndef f(x):\nreturn x * 2\nprint(f(4) + 1)",
+      "options": [
+        "A. 8",
+        "B. 10",
+        "C. 9",
+        "D. 5"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 21,
+      "type": "choice",
+      "question": "表达式 list(range(2, 9, 3)) 的结果是（　）。",
+      "options": [
+        "A. [2, 5]",
+        "B. [2, 5, 8]",
+        "C. [2, 4, 6, 8]",
+        "D. [3, 6]"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 22,
+      "type": "choice",
+      "question": "已知 text = \"program\"，语句 print(len(text)) 的输出结果是（　）。",
+      "options": [
+        "A. 5",
+        "B. 6",
+        "C. 7",
+        "D. 8"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 23,
+      "type": "choice",
+      "question": "执行以下代码后，nums 的值是（　）。\nnums = [1, 2]\nnums.append(3)",
+      "options": [
+        "A. [1, 2, 3]",
+        "B. [3, 1, 2]",
+        "C. [1, 2]",
+        "D. [1, 2, [3]]"
+      ],
+      "answer": "A",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 24,
+      "type": "choice",
+      "question": "语句 print(\"a\" in \"banana\") 的输出结果是（　）。",
+      "options": [
+        "A. False",
+        "B. True",
+        "C. 1",
+        "D. a"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 25,
+      "type": "choice",
+      "question": "执行以下代码，输出结果是（　）。\nfor i in range(3):\nprint(i, end=\" \")",
+      "options": [
+        "A. 1 2 3",
+        "B. 0 1 2 3",
+        "C. 1 2",
+        "D. 0 1 2"
+      ],
+      "answer": "D",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 26,
+      "type": "choice",
+      "question": "语句 print(17 // 5, 17 % 5) 的输出结果是（　）。",
+      "options": [
+        "A. 3 2",
+        "B. 3.4 2",
+        "C. 2 3",
+        "D. 3 0"
+      ],
+      "answer": "A",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 27,
+      "type": "choice",
+      "question": "已知 price = 12.345，要将其格式化为字符串 \"12.35\"，应使用（　）。",
+      "options": [
+        "A. f\"{price:.2}\"",
+        "B. f\"{price:2f}\"",
+        "C. f\"{price:.2f}\"",
+        "D. str(price, 2)"
+      ],
+      "answer": "C",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 28,
+      "type": "choice",
+      "question": "执行 import random 后，下列哪个值可能是 random.random() 的返回值？（　）",
+      "options": [
+        "A. -0.2",
+        "B. 0.35",
+        "C. 1.0",
+        "D. 1.2"
+      ],
+      "answer": "B",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 29,
+      "type": "choice",
+      "question": "要将字符串 \"25\" 转换为整数并加 5，正确的表达式是（　）。",
+      "options": [
+        "A. int(\"25\") + 5",
+        "B. str(\"25\") + 5",
+        "C. \"25\" + 5",
+        "D. float(\"25\") + \"5\""
+      ],
+      "answer": "A",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 30,
+      "type": "choice",
+      "question": "下列关于 break 的说法中，正确的是（　）。",
+      "options": [
+        "A. 只跳过本次循环，进入下一次循环",
+        "B. 暂停程序并等待输入",
+        "C. 直接结束整个程序",
+        "D. 立即结束当前所在的循环"
+      ],
+      "answer": "D",
+      "tags": [
+        "第一部分　单项选择题"
+      ]
+    },
+    {
+      "id": 31,
+      "type": "blank",
+      "question": "字符串处理\n补全代码，接收一个非空字符串，输出其长度、全小写形式、首字符、末字符，并判断是否包含子串 \"Py\"。\ntext = input(\"请输入一个非空字符串：\")\nlength = ①[len](text)\nprint(\"字符串长度：\", length)\nprint(\"转换为小写：\", text.②[lower]())\nprint(\"首字符：\", text[③[0]])\nprint(\"末字符：\", text[④[-1]])\nprint(\"是否包含Py：\", ⑤[\"Py\"] in text)",
+      "answer": [
+        "len",
+        "lower",
+        "0",
+        "-1",
+        "\"Py\""
+      ],
+      "tags": [
+        "第二部分　程序分析题"
+      ]
+    },
+    {
+      "id": 32,
+      "type": "blank",
+      "question": "while 循环计算阶乘\n补全代码，使用 while 循环计算 6!，即 1×2×3×4×5×6。\nn = 6\nresult = ①[1]\ni = ②[1]\nwhile i ③[<=] n:\n    result ④[*=] i\n    i ⑤[+=] 1\nprint(\"6的阶乘为：\", result)",
+      "answer": [
+        "1",
+        "1",
+        "<=",
+        "*=",
+        "+="
+      ],
+      "tags": [
+        "第二部分　程序分析题"
+      ]
+    },
+    {
+      "id": 33,
+      "type": "blank",
+      "question": "函数定义与调用\n补全代码，定义函数接收两个数值参数，返回它们的平均值，并接收用户输入后调用该函数。\ndef average(x, y):\n    total = ①[x] + ②[y]\n    result = total / 2\n    return ③[result]\na = float(input())\nb = float(input())\nprint(\"平均值：\", average(④[a], ⑤[b]))",
+      "answer": [
+        "x",
+        "y",
+        "result",
+        "a",
+        "b"
+      ],
+      "tags": [
+        "第二部分　程序分析题"
+      ]
+    },
+    {
+      "id": 34,
+      "type": "blank",
+      "question": "for 循环累加\n补全代码，使用 for 循环计算 2～20（含 20）中所有偶数的累加和。\ns = ①[0]\nfor i in range(2, ②[21], ③[2]):\n    s = s + ④[i]\nprint(\"偶数累加和：\", ⑤[s])",
+      "answer": [
+        "0",
+        "21",
+        "2",
+        "i",
+        "s"
+      ],
+      "tags": [
+        "第二部分　程序分析题"
+      ]
+    },
+    {
+      "id": 35,
+      "type": "blank",
+      "question": "随机数与列表统计\n补全代码，生成 6 个 1～20 的随机整数并保存到列表，求列表的最小值和平均值，平均值保留两位小数。\n①[import] random\nlst = []\nfor _ in range(②[6]):\n    lst.append(random.randint(1, 20))\nmin_val = ③[min](lst)\navg = ④[sum](lst) / len(lst)\nprint(\"最小值：\", min_val)\nprint(\"平均值：\", f\"{avg:⑤[.2f]}\")",
+      "answer": [
+        "import",
+        "6",
+        "min",
+        "sum",
+        ".2f"
+      ],
+      "tags": [
+        "第二部分　程序分析题"
+      ]
+    },
+    {
+      "id": 36,
+      "type": "blank",
+      "question": "列表去重\n补全代码，删除列表中的重复单词，并保留各单词第一次出现的顺序。\nwords = [\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"pear\"]\nresult = ①[[]]\nfor word ②[in] words:\n    if word ③[not in] result:\n        result.④[append](word)\nprint(\"去重后的列表：\", ⑤[result])",
+      "answer": [
+        "[]",
+        "in",
+        "not in",
+        "append",
+        "result"
+      ],
+      "tags": [
+        "第二部分　程序分析题"
+      ]
+    },
+    {
+      "id": 37,
+      "type": "programming",
+      "question": "出租车费用计算\n某市出租车计费规则：行程不超过 2 km 收费 10 元；超过 2 km 的部分按 2.4 元/km 收费。输入行程（km，可为小数），计算并输出应付车费，保留两位小数。分别用 1.5 km 和 5 km 测试。",
+      "answer": "distance = float(input(\"请输入行程（km）：\"))\nif distance <= 2:\n    fare = 10\nelse:\n    fare = 10 + (distance - 2) * 2.4\nprint(f\"应付车费：{fare:.2f}元\")",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：1.5 km 对应 10.00 元；5 km 对应 17.20 元。"
+    },
+    {
+      "id": 38,
+      "type": "programming",
+      "question": "身份证号部分掩码\n输入 18 位身份证号，将第 7～14 位替换为 8 个“*”，保留前 6 位和后 4 位。例如 110105199003078888 应显示为 110105********8888。编写程序实现，并用该示例测试。",
+      "answer": "id_number = input(\"请输入18位身份证号：\").strip()\nmasked = id_number[:6] + \"********\" + id_number[14:]\nprint(\"掩码结果：\", masked)",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：切片时，id_number[14:] 从第 15 位开始取到末尾。"
+    },
+    {
+      "id": 39,
+      "type": "programming",
+      "question": "统计步数达标时段\n创建某日 7 个时段的步数列表 steps = [6200, 8500, 7900, 10200, 5600, 9000, 7300]。步数不少于 8000 为达标，统计并输出达标时段数量。",
+      "answer": "steps = [6200, 8500, 7900, 10200, 5600, 9000, 7300]\ncount = 0\nfor value in steps:\n    if value >= 8000:\n        count += 1\nprint(\"达标时段数量：\", count)",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：8500、10200、9000 共 3 个时段达标。"
+    },
+    {
+      "id": 40,
+      "type": "programming",
+      "question": "商品价格查询\n创建商品价格字典 prices = {\"钢笔\": 12.5, \"笔记本\": 6.0, \"订书机\": 18.0, \"文件夹\": 4.5}。输入商品名称，若存在则输出其价格（保留两位小数），否则提示“未找到该商品”。分别用“笔记本”和“尺子”测试。",
+      "answer": "prices = {\"钢笔\": 12.5, \"笔记本\": 6.0, \"订书机\": 18.0, \"文件夹\": 4.5}\nname = input(\"请输入商品名称：\")\nif name in prices:\n    print(f\"商品价格：{prices[name]:.2f}元\")\nelse:\n    print(\"未找到该商品\")",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：“笔记本”输出 6.00 元；“尺子”输出“未找到该商品”。"
+    },
+    {
+      "id": 41,
+      "type": "programming",
+      "question": "函数计算客户折扣价\n定义函数 get_price(price, level)：level 为 \"A\" 时按 85 折计算，为 \"B\" 时按 9 折计算，为 \"C\" 时按 95 折计算，其他等级不打折。函数返回折后金额并保留两位小数。以原价 200 元调用函数，测试 A、B、C、D 四种等级。",
+      "answer": "def get_price(price, level):\n    if level == \"A\":\n        discount = 0.85\n    elif level == \"B\":\n        discount = 0.90\n    elif level == \"C\":\n        discount = 0.95\n    else:\n        discount = 1.0\n    return round(price * discount, 2)\nfor level in [\"A\", \"B\", \"C\", \"D\"]:\n    result = get_price(200, level)\n    print(f\"等级{level}：{result:.2f}元\")",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：四种等级对应的金额依次为 170.00、180.00、190.00、200.00 元。"
+    },
+    {
+      "id": 42,
+      "type": "programming",
+      "question": "订单满减计算\n某网店订单优惠规则：订单金额满 100 元减 10 元，满 300 元减 30 元；不满 100 元不优惠。输入订单原价，输出优惠后金额，保留两位小数。注意按较高优惠档优先判断，分别用 80 元、150 元和 360 元测试。",
+      "answer": "amount = float(input(\"请输入订单原价：\"))\nif amount >= 300:\n    payment = amount - 30\nelif amount >= 100:\n    payment = amount - 10\nelse:\n    payment = amount\nprint(f\"优惠后金额：{payment:.2f}元\")",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：三次测试的结果依次为 80.00、140.00、330.00 元。"
+    },
+    {
+      "id": 43,
+      "type": "programming",
+      "question": "阶梯型加法表\n使用嵌套循环和 print 格式化输出，打印 1～9 的阶梯型加法表：第 i 行显示 i 个算式。例如第 3 行为“1+3=4　2+3=5　3+3=6”。",
+      "answer": "for i in range(1, 10):\n    for j in range(1, i + 1):\n        print(f\"{j}+{i}={j + i}\", end=\"\\t\")\n    print()",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：共 9 行；第 1 行 1 个算式，第 9 行 9 个算式，内层循环结束后换行。"
+    },
+    {
+      "id": 44,
+      "type": "programming",
+      "question": "BMI 计算与判断\n输入身高（米）和体重（千克），计算 BMI＝体重÷身高的平方。BMI＜18.5 为“偏瘦”，18.5≤BMI＜24 为“正常”，BMI≥24 为“超重”。输出 BMI（保留两位小数）及判断结果。分别用身高 1.75 米、体重 65 千克和身高 1.70 米、体重 85 千克测试。",
+      "answer": "height = float(input(\"请输入身高（米）：\"))\nweight = float(input(\"请输入体重（千克）：\"))\nbmi = weight / height ** 2\nif bmi < 18.5:\n    result = \"偏瘦\"\nelif bmi < 24:\n    result = \"正常\"\nelse:\n    result = \"超重\"\nprint(f\"BMI：{bmi:.2f}，判断结果：{result}\")",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：两次测试分别得到 BMI 21.22（正常）和 BMI 29.41（超重）。"
+    },
+    {
+      "id": 45,
+      "type": "programming",
+      "question": "课程名称出现次数统计\n输入一行以空格分隔的课程名称，统计每门课程出现的次数。要求使用 split() 和字典，逐门输出课程名称及次数。用“python java python c java python”测试。",
+      "answer": "line = input(\"请输入课程名称：\")\ncourses = line.split()\ncounts = {}\nfor course in courses:\n    if course in counts:\n        counts[course] += 1\n    else:\n        counts[course] = 1\nfor course, count in counts.items():\n    print(course, count)",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：测试输入的统计结果为 python 3、java 2、c 1。"
+    },
+    {
+      "id": 46,
+      "type": "programming",
+      "question": "函数与素数输出\n定义函数 is_prime(n) 判断一个整数是否为素数，并输出 50～150（含两端）之间的所有素数。要求每行最多输出 8 个素数，素数之间用空格分隔，最后输出素数总个数。",
+      "answer": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n ** 0.5) + 1):\n        if n % i == 0:\n            return False\n    return True\ncount = 0\nfor num in range(50, 151):\n    if is_prime(num):\n        print(num, end=\" \")\n        count += 1\n        if count % 8 == 0:\n            print()\nif count % 8 != 0:\n    print()\nprint(\"素数总个数：\", count)",
+      "tags": [
+        "第三部分　程序设计题"
+      ],
+      "explanation": "核对要点：素数依次为 53、59、61、67、71、73、79、83、89、97、101、103、107、109、113、127、131、137、139、149，共 20 个。"
+    }
+  ]
+}
