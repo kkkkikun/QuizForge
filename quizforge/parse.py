@@ -162,6 +162,7 @@ def _detect_choice(section: Section) -> tuple[list[ChoiceCandidate], list[str]]:
     """
     cands: list[ChoiceCandidate] = []
     pending: list[str] = []
+    pending_raw: list[str] = []
     pending_images: list[str] = []
     cur_unit = None
     cur_passage = None
@@ -207,7 +208,7 @@ def _detect_choice(section: Section) -> tuple[list[ChoiceCandidate], list[str]]:
                 len(pending) > 1 and bool(QUESTION_NUM_RE.match(pending[0]))
             )
             if numbered_multiline:
-                real_stem_raw = "\n".join(pending)
+                real_stem_raw = "\n".join(pending_raw)
             else:
                 real_stem_raw = pending[-1] if pending else inline_stem
             real_stem = _strip_number(real_stem_raw).strip() if real_stem_raw else ""
@@ -230,6 +231,7 @@ def _detect_choice(section: Section) -> tuple[list[ChoiceCandidate], list[str]]:
                                          group=current_group, group_ctx=current_group_ctx,
                                          num=num, images=pending_images))
             pending = []
+            pending_raw = []
             pending_images = []
             cur_num = None
             j = k
@@ -245,6 +247,7 @@ def _detect_choice(section: Section) -> tuple[list[ChoiceCandidate], list[str]]:
                 cur_num = int(re.match(r"(\d+)", t).group(1))
             elif b.kind == "para" and t:
                 pending.append(t)
+                pending_raw.append(_raw_line(b))
             j += 1
     return cands, pending, pending_images
 

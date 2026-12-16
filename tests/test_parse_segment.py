@@ -103,7 +103,7 @@ def test_prefixed_parts_table_answers_and_multiline_code():
         P.Block("docx", "Normal", "2. 执行以下代码，输出结果是（\u3000）。", "para"),
         P.Block("docx", "Normal", "x = 10", "para"),
         P.Block("docx", "Normal", "while x < 5:", "para"),
-        P.Block("docx", "Normal", "print(x)", "para"),
+        P.Block("docx", "Normal", "print(x)", "para", raw_text="    print(x)"),
         P.Block("docx", "Normal", 'print("结束")', "para"),
         P.Block("docx", "Normal", "A. 10", "para"),
         P.Block("docx", "Normal", "B. 5", "para"),
@@ -145,6 +145,7 @@ def test_prefixed_parts_table_answers_and_multiline_code():
     assert code_q.num == 2
     assert code_q.stem.startswith("执行以下代码")
     assert "x = 10" in code_q.stem and "print(x)" in code_q.stem
+    assert "    print(x)" in code_q.stem
     assert "\n" in code_q.stem
     assert singles[2].num == 3
     # 第二部分代码补全、第三部分程序设计题也纳入（无答案/参考代码时标存疑）

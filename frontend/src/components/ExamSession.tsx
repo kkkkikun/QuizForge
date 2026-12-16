@@ -93,7 +93,7 @@ export default function ExamSession({ questions, durationMin, onSubmit, onExit }
         <span className="text-xs font-bold text-violet-600 bg-violet-50 px-2.5 py-1 rounded-md">
           {q.type === 'group' ? '组题' : q.type === 'multiple' ? '多选题' : q.type === 'blank' ? '填空题' : '单选题'}
         </span>
-        <h2 className="text-base md:text-lg font-bold text-slate-900 leading-relaxed whitespace-pre-line">{q.question}</h2>
+        <h2 className="text-base md:text-lg font-bold text-slate-900 leading-relaxed whitespace-pre-wrap">{q.question}</h2>
         {q.images && q.images.length > 0 && (
           <div className="space-y-3">
             {q.images.map((src, i) => (

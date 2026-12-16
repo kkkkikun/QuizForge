@@ -80,7 +80,7 @@
     {
       "id": 6,
       "type": "choice",
-      "question": "执行以下代码，输出结果是（　）。\nx = 10\nwhile x < 5:\nprint(x)\nprint(\"结束\")",
+      "question": "执行以下代码，输出结果是（　）。\nx = 10\nwhile x < 5:\n    print(x)\nprint(\"结束\")",
       "options": [
         "A. 10",
         "B. 5",
@@ -95,7 +95,7 @@
     {
       "id": 7,
       "type": "choice",
-      "question": "执行以下代码，输出结果是（　）。\nfor i in range(1, 6):\nif i == 3:\ncontinue\nprint(i, end=\" \")",
+      "question": "执行以下代码，输出结果是（　）。\nfor i in range(1, 6):\n    if i == 3:\n        continue\n    print(i, end=\" \")",
       "options": [
         "A. 1 2 3 4 5",
         "B. 1 2 4 5",
@@ -290,7 +290,7 @@
     {
       "id": 20,
       "type": "choice",
-      "question": "执行以下代码，输出结果是（　）。\ndef f(x):\nreturn x * 2\nprint(f(4) + 1)",
+      "question": "执行以下代码，输出结果是（　）。\ndef f(x):\n    return x * 2\nprint(f(4) + 1)",
       "options": [
         "A. 8",
         "B. 10",
@@ -365,7 +365,7 @@
     {
       "id": 25,
       "type": "choice",
-      "question": "执行以下代码，输出结果是（　）。\nfor i in range(3):\nprint(i, end=\" \")",
+      "question": "执行以下代码，输出结果是（　）。\nfor i in range(3):\n    print(i, end=\" \")",
       "options": [
         "A. 1 2 3",
         "B. 0 1 2 3",

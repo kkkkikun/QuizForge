@@ -172,7 +172,7 @@ export default function PracticeSession({
         </div>
 
         {/* Stem */}
-        <h2 className="text-base md:text-lg font-bold text-slate-900 leading-relaxed font-sans whitespace-pre-line">
+        <h2 className="text-base md:text-lg font-bold text-slate-900 leading-relaxed font-sans whitespace-pre-wrap">
           {renderQuestionStem(activeQuestion.question, activeQuestion.type, isAnswered)}
         </h2>
 
