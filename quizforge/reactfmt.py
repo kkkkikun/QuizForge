@@ -42,17 +42,17 @@ _TYPE_MAP = {"single": "choice", "multiple": "multiple", "blank": "blank",
 
 
 def _inject_code_blanks(stem: str, answers: list[str]) -> str:
-    """代码补全题干：只替换 ______①______ 形态的空位，保留代码里的 ()。"""
+    """代码补全题干：只替换 ______①______ 形态的空位，用 ⟦⟧ 标记避免与代码里的 [] 冲突。"""
     if not answers:
-        return _CODE_BLANK_RE.sub(lambda m: f"{m.group(1)}[ ]", stem)
+        return _CODE_BLANK_RE.sub(lambda m: f"{m.group(1)}⟦ ⟧", stem)
     it = iter(answers)
 
     def repl(m):
         label = m.group(1)
         try:
-            return f"{label}[{next(it)}]"
+            return f"{label}⟦{next(it)}⟧"
         except StopIteration:
-            return f"{label}[ ]"
+            return f"{label}⟦ ⟧"
 
     return _CODE_BLANK_RE.sub(repl, stem)
 

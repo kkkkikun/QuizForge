@@ -455,7 +455,7 @@
     {
       "id": 31,
       "type": "blank",
-      "question": "字符串处理\n补全代码，接收一个非空字符串，输出其长度、全小写形式、首字符、末字符，并判断是否包含子串 \"Py\"。\ntext = input(\"请输入一个非空字符串：\")\nlength = ①[len](text)\nprint(\"字符串长度：\", length)\nprint(\"转换为小写：\", text.②[lower]())\nprint(\"首字符：\", text[③[0]])\nprint(\"末字符：\", text[④[-1]])\nprint(\"是否包含Py：\", ⑤[\"Py\"] in text)",
+      "question": "字符串处理\n补全代码，接收一个非空字符串，输出其长度、全小写形式、首字符、末字符，并判断是否包含子串 \"Py\"。\ntext = input(\"请输入一个非空字符串：\")\nlength = ①⟦len⟧(text)\nprint(\"字符串长度：\", length)\nprint(\"转换为小写：\", text.②⟦lower⟧())\nprint(\"首字符：\", text[③⟦0⟧])\nprint(\"末字符：\", text[④⟦-1⟧])\nprint(\"是否包含Py：\", ⑤⟦\"Py\"⟧ in text)",
       "answer": [
         "len",
         "lower",
@@ -470,7 +470,7 @@
     {
       "id": 32,
       "type": "blank",
-      "question": "while 循环计算阶乘\n补全代码，使用 while 循环计算 6!，即 1×2×3×4×5×6。\nn = 6\nresult = ①[1]\ni = ②[1]\nwhile i ③[<=] n:\n    result ④[*=] i\n    i ⑤[+=] 1\nprint(\"6的阶乘为：\", result)",
+      "question": "while 循环计算阶乘\n补全代码，使用 while 循环计算 6!，即 1×2×3×4×5×6。\nn = 6\nresult = ①⟦1⟧\ni = ②⟦1⟧\nwhile i ③⟦<=⟧ n:\n    result ④⟦*=⟧ i\n    i ⑤⟦+=⟧ 1\nprint(\"6的阶乘为：\", result)",
       "answer": [
         "1",
         "1",
@@ -485,7 +485,7 @@
     {
       "id": 33,
       "type": "blank",
-      "question": "函数定义与调用\n补全代码，定义函数接收两个数值参数，返回它们的平均值，并接收用户输入后调用该函数。\ndef average(x, y):\n    total = ①[x] + ②[y]\n    result = total / 2\n    return ③[result]\na = float(input())\nb = float(input())\nprint(\"平均值：\", average(④[a], ⑤[b]))",
+      "question": "函数定义与调用\n补全代码，定义函数接收两个数值参数，返回它们的平均值，并接收用户输入后调用该函数。\ndef average(x, y):\n    total = ①⟦x⟧ + ②⟦y⟧\n    result = total / 2\n    return ③⟦result⟧\na = float(input())\nb = float(input())\nprint(\"平均值：\", average(④⟦a⟧, ⑤⟦b⟧))",
       "answer": [
         "x",
         "y",
@@ -500,7 +500,7 @@
     {
       "id": 34,
       "type": "blank",
-      "question": "for 循环累加\n补全代码，使用 for 循环计算 2～20（含 20）中所有偶数的累加和。\ns = ①[0]\nfor i in range(2, ②[21], ③[2]):\n    s = s + ④[i]\nprint(\"偶数累加和：\", ⑤[s])",
+      "question": "for 循环累加\n补全代码，使用 for 循环计算 2～20（含 20）中所有偶数的累加和。\ns = ①⟦0⟧\nfor i in range(2, ②⟦21⟧, ③⟦2⟧):\n    s = s + ④⟦i⟧\nprint(\"偶数累加和：\", ⑤⟦s⟧)",
       "answer": [
         "0",
         "21",
@@ -515,7 +515,7 @@
     {
       "id": 35,
       "type": "blank",
-      "question": "随机数与列表统计\n补全代码，生成 6 个 1～20 的随机整数并保存到列表，求列表的最小值和平均值，平均值保留两位小数。\n①[import] random\nlst = []\nfor _ in range(②[6]):\n    lst.append(random.randint(1, 20))\nmin_val = ③[min](lst)\navg = ④[sum](lst) / len(lst)\nprint(\"最小值：\", min_val)\nprint(\"平均值：\", f\"{avg:⑤[.2f]}\")",
+      "question": "随机数与列表统计\n补全代码，生成 6 个 1～20 的随机整数并保存到列表，求列表的最小值和平均值，平均值保留两位小数。\n①⟦import⟧ random\nlst = []\nfor _ in range(②⟦6⟧):\n    lst.append(random.randint(1, 20))\nmin_val = ③⟦min⟧(lst)\navg = ④⟦sum⟧(lst) / len(lst)\nprint(\"最小值：\", min_val)\nprint(\"平均值：\", f\"{avg:⑤⟦.2f⟧}\")",
       "answer": [
         "import",
         "6",
@@ -530,7 +530,7 @@
     {
       "id": 36,
       "type": "blank",
-      "question": "列表去重\n补全代码，删除列表中的重复单词，并保留各单词第一次出现的顺序。\nwords = [\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"pear\"]\nresult = ①[[]]\nfor word ②[in] words:\n    if word ③[not in] result:\n        result.④[append](word)\nprint(\"去重后的列表：\", ⑤[result])",
+      "question": "列表去重\n补全代码，删除列表中的重复单词，并保留各单词第一次出现的顺序。\nwords = [\"apple\", \"banana\", \"apple\", \"orange\", \"banana\", \"pear\"]\nresult = ①⟦[]⟧\nfor word ②⟦in⟧ words:\n    if word ③⟦not in⟧ result:\n        result.④⟦append⟧(word)\nprint(\"去重后的列表：\", ⑤⟦result⟧)",
       "answer": [
         "[]",
         "in",

@@ -16,6 +16,13 @@ const answerText = (q: Question, a: string | string[] | undefined): string => {
   return Array.isArray(a) ? a.join('、') : a;
 };
 
+const stemPreview = (q: Question): string => {
+  const blankMarked = q.question.includes('⟦')
+    ? q.question.replace(/⟦.*?⟧/g, '(___)')
+    : q.question.replace(/\[.*?\]/g, '(___)');
+  return blankMarked.slice(0, 80);
+};
+
 const correctText = (q: Question): string => {
   if (q.type === 'choice') return String(q.answer);
   if (q.type === 'multiple') return (q.answer as string[]).join('、');
@@ -73,7 +80,7 @@ export default function ExamResult({ questions, answers, usedSec, onRetry, onExi
           }`}>
             <div className="flex items-start justify-between gap-3">
               <p className="text-sm font-bold text-slate-800 leading-relaxed">
-                {i + 1}. {q.question.replace(/\[.*?\]/g, '(___)').slice(0, 80)}
+                {i + 1}. {stemPreview(q)}
               </p>
               {done ? (
                 ok ? <CheckCircle2 size={18} className="text-emerald-500 shrink-0 mt-0.5" />

@@ -1,11 +1,13 @@
 import type { ReactNode } from 'react';
 
-// 填空题题干渲染：作答前隐藏 [答案] 为空位占位，作答后揭示
+// 填空题题干渲染：作答前隐藏空位为空位占位，作答后揭示
+// 代码补全题干用 ⟦答案⟧ 标记（避免与 Python 代码里的 [] 字面量冲突），普通填空仍兼容 [答案]
 export function renderQuestionStem(question: string, type: string, isAnswered: boolean): ReactNode {
   if (type !== 'blank') {
     return question;
   }
-  const parts = question.split(/\[(.*?)\]/g);
+  const marker = question.includes('⟦') ? /⟦(.*?)⟧/g : /\[(.*?)\]/g;
+  const parts = question.split(marker);
   return (
     <>
       {parts.map((part, index) => {

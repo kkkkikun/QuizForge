@@ -76,4 +76,20 @@ describe('renderQuestionStem 填空空位渲染', () => {
     render(<>{renderQuestionStem('1+[答案] 等于几？', 'choice', false)}</>);
     expect(screen.getByText('1+[答案] 等于几？')).toBeInTheDocument();
   });
+
+  it('代码补全题干：方括号字面量原样显示，只隐藏 ⟦⟧ 空位', () => {
+    const q = 'words = ["apple", "pear"]\nresult = ①⟦[]⟧\nprint(text[③⟦0⟧])';
+    const { container, rerender } = render(<>{renderQuestionStem(q, 'blank', false)}</>);
+    const unanswered = container.textContent || '';
+    expect(unanswered).toContain('words = ["apple", "pear"]');
+    expect(unanswered).toContain('text[③');
+    expect(unanswered).not.toContain('[]');
+    expect(unanswered).not.toContain('⟦');
+    expect(screen.getAllByText(/\(\s+\)/)).toHaveLength(2);
+
+    rerender(<>{renderQuestionStem(q, 'blank', true)}</>);
+    expect(screen.getByText('[]')).toBeInTheDocument();
+    expect(screen.getByText('0')).toBeInTheDocument();
+    expect(container.textContent || '').toContain('words = ["apple", "pear"]');
+  });
 });

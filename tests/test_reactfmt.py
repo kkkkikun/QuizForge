@@ -52,15 +52,21 @@ def test_blank_multi_accepted_joined():
 
 
 def test_blank_multiple_blanks_keep_answer_list():
-    """多空填空（代码补全）：按顺序保留答案数组，空位逐个注入 [答案]；代码里的 () 不受影响。"""
-    stem = "length = ______①______(text)\nprint(text.______②______())\nprint(______③______ in text)"
-    q = Question(5, "blank", "程序分析题", stem, None, answer=["len", '"Py"', "x"], tolerant=True)
+    """多空填空（代码补全）：按顺序保留答案数组，空位逐个注入 ⟦答案⟧；代码里的 () 与 [] 不受影响。"""
+    stem = (
+        "length = ______①______(text)\n"
+        "words = [\"apple\"]\n"
+        "print(text.______②______())\n"
+        "print(______③______ in text)"
+    )
+    q = Question(5, "blank", "程序分析题", stem, None, answer=["len", '"Py"', "[]"], tolerant=True)
     r = to_react_questions(_quiz(q))[0]
     assert r["type"] == "blank"
-    assert r["answer"] == ["len", '"Py"', "x"]
-    assert "①[len]" in r["question"]
-    assert '②["Py"]()' in r["question"]
-    assert "③[x]" in r["question"]
+    assert r["answer"] == ["len", '"Py"', "[]"]
+    assert "①⟦len⟧" in r["question"]
+    assert '②⟦"Py"⟧()' in r["question"]
+    assert "③⟦[]⟧" in r["question"]
+    assert '["apple"]' in r["question"]
     assert "______" not in r["question"]
 
 
