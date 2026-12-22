@@ -41,3 +41,9 @@ quizzes:
 - id: maogai-09
   title: 毛概·第八章测试题
   source: ../data/maogai-09.json
+- id: software
+  title: 软件工程习题一
+  source: ../data/software.json
+- id: compiler
+  title: 编译原理复习资料整理
+  source: ../data/compiler.json

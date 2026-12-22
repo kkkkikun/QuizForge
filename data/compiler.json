@@ -1,0 +1,2951 @@
+{
+  "title": "编译原理复习资料整理",
+  "source_file": "编译原理复习资料整理_含答案解析.docx",
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "计算机唯一能够直接识别并接受的语言是（  ）。",
+      "options": {
+        "A": "汇编语言",
+        "B": "高级语言",
+        "C": "机器语言",
+        "D": "C语言"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "汇编语言是（  ）的符号化形式。",
+      "options": {
+        "A": "高级语言",
+        "B": "机器语言",
+        "C": "自然语言",
+        "D": "目标语言"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "编译程序的主要功能是将（  ）转换成与之在逻辑上等价的低级语言形式的目标程序。",
+      "options": {
+        "A": "汇编语言源程序",
+        "B": "机器语言源程序",
+        "C": "高级语言源程序",
+        "D": "中间代码"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "一个高级语言程序的执行通常分为两个阶段，即（  ）。",
+      "options": {
+        "A": "编辑阶段和调试阶段",
+        "B": "编译阶段和运行阶段",
+        "C": "链接阶段和加载阶段",
+        "D": "词法分析阶段和语法分析阶段"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "解释程序与编译程序的主要区别在于（  ）。",
+      "options": {
+        "A": "解释程序不产生目标程序，而是逐条解释执行源程序",
+        "B": "编译程序不产生目标程序，而是逐条解释执行源程序",
+        "C": "解释程序执行效率更高",
+        "D": "编译程序不能处理高级语言"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "编译过程中，词法分析的任务是（  ）。",
+      "options": {
+        "A": "将源程序翻译成汇编语言",
+        "B": "识别出一个个单词符号",
+        "C": "检查程序的语义是否正确",
+        "D": "生成最终的目标代码"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "语法分析所遵循的是语言的（  ）。",
+      "options": {
+        "A": "构词规则",
+        "B": "语义规则",
+        "C": "语法规则",
+        "D": "等价变换规则"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "优化的任务是对前阶段产生的中间代码进行等价变换，以期获得（  ）的目标代码。",
+      "options": {
+        "A": "更短",
+        "B": "更高效（节省时间和空间）",
+        "C": "更易读",
+        "D": "更通用"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "编译程序的绝大部分时间都用在（  ）的事务上。",
+      "options": {
+        "A": "词法分析",
+        "B": "语法分析",
+        "C": "表格管理",
+        "D": "出错处理"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "section": "第1章 程序设计语言与编译程序·选择题",
+      "stem": "用某种高级语言编写自己的编译程序称为（  ）。",
+      "options": {
+        "A": "交叉编译",
+        "B": "自展",
+        "C": "移植",
+        "D": "自编译"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 11,
+      "type": "blank",
+      "section": "第1章 程序设计语言与编译程序·填空题",
+      "stem": "用高级语言编写的程序通过编译程序转换成目标程序后，还需要与 ______①______（如数据空间分配子程序、标准函数程序等）一同进入运行阶段。",
+      "options": null,
+      "answer": [
+        "运行系统"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 12,
+      "type": "blank",
+      "section": "第1章 程序设计语言与编译程序·填空题",
+      "stem": "如果编译生成的目标程序是汇编语言形式的，那么在编译与运行阶段之间还需要添加一个 ______①______ 阶段。",
+      "options": null,
+      "answer": [
+        "汇编"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 13,
+      "type": "blank",
+      "section": "第1章 程序设计语言与编译程序·填空题",
+      "stem": "典型的解释型高级语言是 ______①______ 语言。",
+      "options": null,
+      "answer": [
+        "BASIC"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 14,
+      "type": "blank",
+      "section": "第1章 程序设计语言与编译程序·填空题",
+      "stem": "编译过程的五个阶段中，______①______ 的任务是把中间代码变换成特定机器上的机器语言程序或汇编语言程序。",
+      "options": null,
+      "answer": [
+        "目标代码生成"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 15,
+      "type": "blank",
+      "section": "第1章 程序设计语言与编译程序·填空题",
+      "stem": "常用的优化措施有删除冗余运算、删除无用赋值、合并已知量和 ______①______ 等。",
+      "options": null,
+      "answer": [
+        "循环优化"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 16,
+      "type": "blank",
+      "section": "第1章 程序设计语言与编译程序·填空题",
+      "stem": "一个编译过程可分为一遍、两遍或多遍完成，分多遍可以使编译程序的 ______①______ 更清晰。",
+      "options": null,
+      "answer": [
+        "逻辑结构"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 17,
+      "type": "blank",
+      "section": "第1章 程序设计语言与编译程序·填空题",
+      "stem": "编译程序自动生成软件工具的理想状态是，只要输入源程序的定义和 ______①______ 的描述，就能自动生成编译程序。",
+      "options": null,
+      "answer": [
+        "目标机器（机器语言）"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "词法分析器依据的是（  ）。",
+      "options": {
+        "A": "语义规则",
+        "B": "构词规则",
+        "C": "语法规则",
+        "D": "等价变换规则"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "词法分析器的输入是（  ）。",
+      "options": {
+        "A": "单词符号串",
+        "B": "源程序",
+        "C": "语法单位",
+        "D": "目标程序"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "词法分析器的输出是（  ）。",
+      "options": {
+        "A": "单词的种别编码",
+        "B": "单词的种别编码和自身的值",
+        "C": "单词在符号表中的位置",
+        "D": "单词自身值"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "单词符号通常可分为以下哪五种？（  ）",
+      "options": {
+        "A": "关键字、标识符、常数、运算符、界符",
+        "B": "关键字、标识符、表达式、运算符、界符",
+        "C": "保留字、标识符、常量、表达式、语句",
+        "D": "标识符、常量、运算符、界符、注释"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "在状态转换图的实现中，不含回路的分支状态一般对应（  ）。",
+      "options": {
+        "A": "循环语句",
+        "B": "switch语句或一组if-else语句",
+        "C": "goto语句",
+        "D": "子程序调用"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "在状态转换图的实现中，含回路的状态一般对应（  ）。",
+      "options": {
+        "A": "switch语句",
+        "B": "一个循环语句",
+        "C": "顺序语句",
+        "D": "递归调用"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "关于终态上标记“*”的含义，正确的是（  ）。",
+      "options": {
+        "A": "该状态可以省略",
+        "B": "到达该状态时多读入了一个符号，识别出单词后应将多读入的符号回退",
+        "C": "该状态是初态",
+        "D": "该状态可以接收任意字符"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "识别“>、>=、>>、>>=”这类双界符时采用的技术是（  ）。",
+      "options": {
+        "A": "回溯技术",
+        "B": "超前搜索技术",
+        "C": "贪心技术",
+        "D": "子集法"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "对于任一给定的NFA M，（  ）一个DFA M′，使 L(M)=L(M′)。",
+      "options": {
+        "A": "一定不存在",
+        "B": "一定存在",
+        "C": "可能存在",
+        "D": "可能不存在"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "DFA适用于（  ）。",
+      "options": {
+        "A": "定理证明",
+        "B": "语法分析",
+        "C": "词法分析",
+        "D": "语义加工"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "下面关于用正规表达式描述词法的论述中，不正确的是（  ）。",
+      "options": {
+        "A": "词法规则简单，采用正规表达式已足以描述",
+        "B": "正规表达式的表示比上下文无关文法更加简洁、直观和易于理解",
+        "C": "正规表达式描述能力强于上下文无关文法",
+        "D": "有限自动机的构造比下推自动机简单且分析效率高"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "下列正规式中与 (a|b)* 等价的是（  ）。",
+      "options": {
+        "A": "a*|b*",
+        "B": "a*b*",
+        "C": "(a*b*)*",
+        "D": "(ab)*"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "已知DFA M=({s0,s1,s2},{a,b},f,s0,{s2})，且：f(s0,a)=s1，f(s0,b)=s2；f(s1,a)=s1，f(s1,b)=s2；f(s2,a)=s2，f(s2,b)=s1。该DFA所接受的语言可用正规表达式表示为（  ）。",
+      "options": {
+        "A": "(a|b)*",
+        "B": "aa(a|b)*",
+        "C": "(a|b)*aa",
+        "D": "a(a|b)*a"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "NFA与DFA的区别在于（  ）。",
+      "options": {
+        "A": "NFA可以有多个初态且转换函数为多值映射，DFA仅有一个初态且转换函数为单值映射",
+        "B": "NFA不能识别正规集",
+        "C": "DFA可以有ε边而NFA不能",
+        "D": "两者的描述能力不同"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "对NFA确定化时采用的算法是（  ）。",
+      "options": {
+        "A": "递归下降法",
+        "B": "子集法",
+        "C": "分治法",
+        "D": "动态规划法"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "DFA化简中，两个状态等价的含义是（  ）。",
+      "options": {
+        "A": "两个状态完全相同",
+        "B": "从两状态出发能识别的字符串集合完全相同",
+        "C": "两个状态都是终态",
+        "D": "两个状态经过任意字符到达同一状态"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "section": "第2章 词法分析·选择题",
+      "stem": "Lex源程序的三部分用符号“%%”分隔，其中必需的部分是（  ）。",
+      "options": {
+        "A": "辅助定义式",
+        "B": "识别规则",
+        "C": "用户子程序",
+        "D": "辅助定义式和用户子程序"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 35,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "词法分析程序的输入是 ______①______，输出是与源程序等价的 ______②______，输出形式为 ______③______。",
+      "options": null,
+      "answer": [
+        "源程序字符串",
+        "单词符号序列",
+        "（单词种别，单词自身的值）"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 36,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "程序语言的单词符号通常分为五种：保留字（关键字）、标识符、______①______、______②______ 和 ______③______。",
+      "options": null,
+      "answer": [
+        "常数",
+        "运算符",
+        "界符"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 37,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "状态转换图中，初态用 ______①______ 表示，终态用 ______②______ 表示，终态上的“*”表示 ______③______。",
+      "options": null,
+      "answer": [
+        "单箭头（=>）",
+        "双圈",
+        "多读入了一个符号，识别出单词后应回退"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 38,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "正规表达式中，“|”表示 ______①______，“·”表示 ______②______，“*”表示 ______③______。",
+      "options": null,
+      "answer": [
+        "或",
+        "连接",
+        "闭包"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 39,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "Σ* 表示 ______①______；Σ+（正闭包）与 Σ* 的关系为 Σ+ = ΣΣ* = Σ* − {ε}。",
+      "options": null,
+      "answer": [
+        "Σ 上所有字的全体（包括 ε）"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 40,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "DFA是一个五元组 M=(S, Σ, f, s0, Z)，其中 f 是 ______①______ 到 ______②______ 的 ______③______ 映射。",
+      "options": null,
+      "answer": [
+        "S×Σ",
+        "S",
+        "单值"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 41,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "NFA确定化时，对状态子集 I，定义 Ia = ______①______，其中 J 是从 I 中某状态出发经过一条 a 弧所能到达的状态集。",
+      "options": null,
+      "answer": [
+        "ε_CLOSURE(J)"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 42,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "DFA化简的目标是使化简后的DFA满足两个条件：没有多余状态；没有两个 ______①______ 的状态。",
+      "options": null,
+      "answer": [
+        "相互等价"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 43,
+      "type": "blank",
+      "section": "第2章 词法分析·填空题",
+      "stem": "一个Lex源程序由三部分组成：______①______、______②______ 和 ______③______。",
+      "options": null,
+      "answer": [
+        "辅助定义式",
+        "识别规则",
+        "用户子程序"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "section": "第2章 词法分析·判断题",
+      "stem": "几乎所有程序语言都允许用户使用保留字作为标识符。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "section": "第2章 词法分析·判断题",
+      "stem": "一个程序语言的保留字、运算符和界符的个数是确定的，而标识符或常数的使用不限定个数。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "section": "第2章 词法分析·判断题",
+      "stem": "如果一个种别只含一个单词符号，那么它的种别编码就完全代表了它自身的值。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "section": "第2章 词法分析·判断题",
+      "stem": "DFA的转换函数 f 是单值映射，而NFA的转换函数是多值映射。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "section": "第2章 词法分析·判断题",
+      "stem": "NFA中不允许出现ε边。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "section": "第2章 词法分析·判断题",
+      "stem": "对任一给定的NFA M，都存在一个与之等价的DFA M′，即两者描述能力相同。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "section": "第2章 词法分析·判断题",
+      "stem": "DFA化简时，先将状态集划分为终态集与非终态集，因为终态可以接收空字 ε 而非终态不能。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 51,
+      "type": "single",
+      "section": "第3章 语法分析·选择题",
+      "stem": "语法分析器的输入是（  ）",
+      "options": {
+        "A": "源程序文本",
+        "B": "Token 单词序列",
+        "C": "中间代码",
+        "D": "目标代码"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 52,
+      "type": "single",
+      "section": "第3章 语法分析·选择题",
+      "stem": "下面哪一项不属于上下文无关文法四元组 G=(V_N, V_T, P, S) 的组成部分（  ）",
+      "options": {
+        "A": "非终结符集合 V_N",
+        "B": "终结符集合 V_T",
+        "C": "状态集合 Q",
+        "D": "开始符号 S"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 53,
+      "type": "single",
+      "section": "第3章 语法分析·选择题",
+      "stem": "下列会造成自上而下分析无限循环的是（  ）",
+      "options": {
+        "A": "公共左因子",
+        "B": "左递归",
+        "C": "二义文法",
+        "D": "ε 产生式"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 54,
+      "type": "single",
+      "section": "第3章 语法分析·选择题",
+      "stem": "LL(1) 文法的判别条件不包括（  ）",
+      "options": {
+        "A": "文法不含左递归",
+        "B": "同一非终结符各候选式的 First 集合两两不相交",
+        "C": "若某候选式含 ε，则 First(A) ∩ Follow(A) = ∅",
+        "D": "文法不能含有 ε 产生式"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 55,
+      "type": "single",
+      "section": "第3章 语法分析·选择题",
+      "stem": "预测分析器的组成部分不包括（  ）",
+      "options": {
+        "A": "分析栈",
+        "B": "预测分析表",
+        "C": "总控程序",
+        "D": "语义子程序"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 56,
+      "type": "single",
+      "section": "第3章 语法分析·选择题",
+      "stem": "if 语句“悬空 else”的二义性，通常采用的解决方案是（  ）",
+      "options": {
+        "A": "改写文法",
+        "B": "规定 else 匹配最近的未匹配 if",
+        "C": "消除左递归",
+        "D": "提取左因子"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 57,
+      "type": "single",
+      "section": "第3章 语法分析·选择题",
+      "stem": "算符优先分析中，可归约串称为（  ）",
+      "options": {
+        "A": "句柄",
+        "B": "最左素短语",
+        "C": "短语",
+        "D": "直接短语"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 58,
+      "type": "blank",
+      "section": "第3章 语法分析·填空题",
+      "stem": "自下而上分析的两大主要方法是 ______①______、______②______。",
+      "options": null,
+      "answer": [
+        "算符优先分析",
+        "LR 分析"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 59,
+      "type": "blank",
+      "section": "第3章 语法分析·填空题",
+      "stem": "句型是由文法开始符号经过若干步推导得到的符号串；句子则要求其中的符号全部由 ______①______ 符号组成。",
+      "options": null,
+      "answer": [
+        "终结"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 60,
+      "type": "blank",
+      "section": "第3章 语法分析·填空题",
+      "stem": "Follow 集合针对的是 ______①______ 符号；对文法的开始符号 S，Follow(S) 一定包含符号 ______②______。",
+      "options": null,
+      "answer": [
+        "非终结",
+        "#"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 61,
+      "type": "blank",
+      "section": "第3章 语法分析·填空题",
+      "stem": "移进—归约分析过程中常用的四种动作是：移进、______①______、接受、______②______。",
+      "options": null,
+      "answer": [
+        "归约",
+        "出错"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 62,
+      "type": "blank",
+      "section": "第3章 语法分析·填空题",
+      "stem": "若一个文法存在某个句型对应两棵不同的语法树，则称该文法是 ______①______。",
+      "options": null,
+      "answer": [
+        "二义文法"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 63,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "下列问题中，属于静态语义检查内容的是（  ）",
+      "options": {
+        "A": "除数为零",
+        "B": "数组下标越界",
+        "C": "空指针访问",
+        "D": "变量未声明就使用"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 64,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "动态语义问题通常在哪一阶段检查（  ）",
+      "options": {
+        "A": "词法分析阶段",
+        "B": "语法分析阶段",
+        "C": "程序运行阶段",
+        "D": "目标代码生成阶段"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 65,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "从数据结构的角度看，符号表的实质是（  ）",
+      "options": {
+        "A": "一张目标代码清单",
+        "B": "存放中间代码的存储区",
+        "C": "只记录标识符名字的字符串表",
+        "D": "保存名字及其属性信息的数据结构"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 66,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "下列各项中，不属于符号表功能的是（  ）",
+      "options": {
+        "A": "收集源程序中标识符的有关信息",
+        "B": "直接生成目标机器的机器指令",
+        "C": "查询标识符属性，检查标识符使用的合法性",
+        "D": "对符号信息进行插入、查找与更新"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 67,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "在嵌套作用域中，内层作用域定义了与外层同名的变量，则（  ）",
+      "options": {
+        "A": "内层与外层变量同时生效",
+        "B": "编译程序直接报错，禁止同名",
+        "C": "外层变量覆盖内层同名变量",
+        "D": "内层变量覆盖外层同名变量"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 68,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "switch 语句中 case 标号不允许重复，这类检查属于（  ）",
+      "options": {
+        "A": "一致性检查",
+        "B": "名字检查",
+        "C": "控制流检查",
+        "D": "运行阶段的动态检查"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 69,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "属性文法是在哪类文法的基础上，为符号增加属性并给出语义规则而形成的（  ）",
+      "options": {
+        "A": "正规文法",
+        "B": "上下文有关文法",
+        "C": "上下文无关文法",
+        "D": "短语文法"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 70,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "综合属性的计算方式是（  ）",
+      "options": {
+        "A": "由产生式左部符号的属性计算右部符号的属性",
+        "B": "由产生式右部符号的属性计算左部符号的属性",
+        "C": "只能由父结点传给子结点",
+        "D": "终结符不能拥有综合属性"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 71,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "在语法树上，继承属性的信息传递方向是（  ）",
+      "options": {
+        "A": "自下而上",
+        "B": "自上而下",
+        "C": "只能由叶子结点传向根结点",
+        "D": "只能由兄弟结点传向根结点"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 72,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "下列不属于中间代码生成阶段优点的是（  ）",
+      "options": {
+        "A": "提高编译速度，不再需要后端翻译",
+        "B": "便于进行与具体机器无关的代码优化",
+        "C": "便于把程序移植到不同的目标机器",
+        "D": "使编译程序的前端与后端接口清晰"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 73,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "表达式 a+b*c 的逆波兰表示（后缀式）为（  ）",
+      "options": {
+        "A": "ab+c*",
+        "B": "abc*+",
+        "C": "abc+*",
+        "D": "a*bc+"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 74,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "四元式四个组成部分的排列顺序是（  ）",
+      "options": {
+        "A": "运算符、对象1、对象2、结果",
+        "B": "结果、运算符、对象1、对象2",
+        "C": "对象1、运算符、对象2、结果",
+        "D": "运算符、结果、对象1、对象2"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 75,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "三元式中，每个三元式的编号代表（  ）",
+      "options": {
+        "A": "所分配临时变量的名字",
+        "B": "该运算结果存放的位置",
+        "C": "仅表示序号，没有实际含义",
+        "D": "符号表的入口地址"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 76,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "与抽象语法树相比，DAG（有向无环图）最突出的特点是（  ）",
+      "options": {
+        "A": "不保存运算符结点",
+        "B": "只能表示布尔表达式",
+        "C": "公共子表达式只保存一份结点，可被多个父结点引用",
+        "D": "结点只能是叶子结点"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 77,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "回填技术中，backpatch(P,t) 的功能是（  ）",
+      "options": {
+        "A": "把目标地址 t 回填到以 P 为链首的全部四元式的第四分量",
+        "B": "把两条链 P1、P2 合并为一条链",
+        "C": "生成一个新的临时变量",
+        "D": "生成一条条件转移四元式"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 78,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·选择题",
+      "stem": "do-while 语句的执行顺序是（  ）",
+      "options": {
+        "A": "先判断条件表达式 E，再执行循环体 S",
+        "B": "直接无条件退出循环",
+        "C": "先执行循环体 S，再计算条件表达式 E",
+        "D": "先执行增量表达式，再判断条件"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 79,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "编译程序只进行 ______①______ 语义检查；除数为零属于 ______②______ 语义问题，需在运行阶段检查。",
+      "options": null,
+      "answer": [
+        "静态",
+        "动态"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 80,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "符号表是记录源程序名字及其 ______①______ 的数据结构。",
+      "options": null,
+      "answer": [
+        "属性（属性信息）"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 81,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "在嵌套作用域中，内层声明同名变量会 ______①______ 外层同名变量。",
+      "options": null,
+      "answer": [
+        "覆盖"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 82,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "符号表的常见操作包括插入、______①______、更新和删除。",
+      "options": null,
+      "answer": [
+        "查找"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 83,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "静态语义检查一般分为名字检查、______①______、控制流检查和一致性检查。",
+      "options": null,
+      "answer": [
+        "类型检查"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 84,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "属性文法中的属性分为综合属性和 ______①______ 两类。",
+      "options": null,
+      "answer": [
+        "继承属性"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 85,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "只含有综合属性的属性文法称为 ______①______ -属性文法。",
+      "options": null,
+      "answer": [
+        "S"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 86,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "终结符只拥有 ______①______ 属性，其属性值由词法分析提供。",
+      "options": null,
+      "answer": [
+        "综合"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 87,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "常见的中间代码形式有逆波兰表示、三地址代码、抽象语法树和 ______①______。",
+      "options": null,
+      "answer": [
+        "DAG（有向无环图）"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 88,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "三地址代码的实现形式有四元式、______①______ 和间接三元式。",
+      "options": null,
+      "answer": [
+        "三元式"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 89,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "语义函数 ______①______ 用于生成新的临时变量 Ti。",
+      "options": null,
+      "answer": [
+        "NewTemp( )"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 90,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "布尔表达式的优化翻译采用 ______①______ 技术，转移地址未知时先填 0，待确定后再填入。",
+      "options": null,
+      "answer": [
+        "回填"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 91,
+      "type": "blank",
+      "section": "第4章 语义分析与中间代码生成·填空题",
+      "stem": "do-while 语句中，条件表达式为真时转移到 ______①______ 位置继续执行循环体。",
+      "options": null,
+      "answer": [
+        "循环体开始（循环体入口）"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 92,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "数组下标越界问题可以在编译阶段检查出来。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 93,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "外层作用域的变量在内层嵌套作用域中默认可见。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 94,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "内层作用域中定义的变量，在外层作用域中仍然可见。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 95,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "综合属性由产生式右部符号的属性计算得到左部符号的属性。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 96,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "继承属性在语法树上是自底向上传递信息的。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 97,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "中间代码生成是编译的必需阶段，编译程序不能跳过它直接生成目标代码。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 98,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "利用栈结构即可完成逆波兰表示表达式的求值。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 99,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "三元式的编号既是序号，又代表该运算结果存放的位置。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 100,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "DAG 能够消除公共子表达式，因而可用于代码优化。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 101,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "do-while 循环先执行循环体，再计算条件表达式。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 102,
+      "type": "single",
+      "section": "第4章 语义分析与中间代码生成·判断题",
+      "stem": "for 语句的翻译中，先执行初始化表达式，再判断循环条件。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 103,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "下列不属于动态数据区的是（  ）",
+      "options": {
+        "A": "栈",
+        "B": "堆",
+        "C": "静态全局变量区",
+        "D": "共享区"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 104,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "活动记录中不包含下面哪一项（  ）",
+      "options": {
+        "A": "返回地址",
+        "B": "局部变量",
+        "C": "目标程序代码",
+        "D": "临时变量"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 105,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "下面哪种参数传递方式，被调函数修改形参会直接改变实参本身（  ）",
+      "options": {
+        "A": "传值",
+        "B": "传地址",
+        "C": "传名",
+        "D": "得结果"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 106,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "传值调用中，对形参的修改（  ）实参。",
+      "options": {
+        "A": "会改变",
+        "B": "不会改变",
+        "C": "可能改变",
+        "D": "只有数组才改变"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 107,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "得结果参数传递方式中，形参单元个数为（  ）",
+      "options": {
+        "A": "1个",
+        "B": "2个",
+        "C": "3个",
+        "D": "0个"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 108,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "传名调用等价于（  ）",
+      "options": {
+        "A": "实参计算一次传给形参",
+        "B": "把实参文本替换函数体内形参",
+        "C": "传递实参内存地址",
+        "D": "只传递实参返回结果"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 109,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "静态存储分配不能够支持（  ）",
+      "options": {
+        "A": "全局变量",
+        "B": "常量",
+        "C": "递归函数",
+        "D": "普通全局子程序"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 110,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "栈式存储分配策略，活动记录释放时机是（  ）",
+      "options": {
+        "A": "程序结束",
+        "B": "函数调用结束返回时",
+        "C": "变量离开作用域",
+        "D": "malloc调用free"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 111,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "下列哪种分配策略释放顺序可以任意，不要求先进后出（  ）",
+      "options": {
+        "A": "静态分配",
+        "B": "栈式分配",
+        "C": "堆式分配",
+        "D": "以上都不对"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 112,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "“摇摆引用（悬空指针）”一般出现在（  ）",
+      "options": {
+        "A": "栈上返回局部变量地址",
+        "B": "全局变量引用",
+        "C": "常量访问",
+        "D": "传值调用"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 113,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "堆内存管理中，初始化把堆分成大小相等块的是（  ）",
+      "options": {
+        "A": "变长块管理",
+        "B": "定长块管理",
+        "C": "最佳匹配",
+        "D": "最差匹配"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 114,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "空闲块链表，找到第一个满足大小的块就分配，该算法是（  ）",
+      "options": {
+        "A": "最佳匹配",
+        "B": "最先匹配",
+        "C": "最差匹配",
+        "D": "复制回收"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 115,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "最佳匹配分配算法的缺点是（  ）",
+      "options": {
+        "A": "容易产生大量很小内存碎片",
+        "B": "分配查找最快",
+        "C": "回收不需要遍历链表",
+        "D": "完全不会产生碎片"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 116,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "垃圾回收中标记—清扫属于（  ）",
+      "options": {
+        "A": "引用计数回收",
+        "B": "可达性分析回收",
+        "C": "静态分配",
+        "D": "栈内存回收"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 117,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "BP（基址指针）在栈式分配中主要作用（  ）",
+      "options": {
+        "A": "指向栈顶",
+        "B": "指向当前活动记录栈底",
+        "C": "指向堆首",
+        "D": "指向代码段"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 118,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "SP栈指针指向（  ）",
+      "options": {
+        "A": "当前栈栈顶位置",
+        "B": "全局数据起始",
+        "C": "堆起始",
+        "D": "代码入口"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 119,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "名字的作用域是（  ）",
+      "options": {
+        "A": "变量运行时内存地址",
+        "B": "声明起作用的那部分程序文本",
+        "C": "变量存活时间",
+        "D": "活动记录偏移"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 120,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "流图的结点是（  ）",
+      "options": {
+        "A": "每一条三地址语句",
+        "B": "基本块",
+        "C": "变量",
+        "D": "运算符"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 121,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "下面不属于基本块内局部优化的是（  ）",
+      "options": {
+        "A": "代码外提",
+        "B": "删除公共子表达式",
+        "C": "复写传播",
+        "D": "删除无用赋值"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 122,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "DAG图的全称是（  ）",
+      "options": {
+        "A": "有向图",
+        "B": "无向无环图",
+        "C": "有向无环图",
+        "D": "控制流程图"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 123,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "将乘法运算替换为加减法运算，该优化叫（  ）",
+      "options": {
+        "A": "代码外提",
+        "B": "强度削弱",
+        "C": "复写传播",
+        "D": "合并已知量"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 124,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "删除归纳变量优化的目的是（  ）",
+      "options": {
+        "A": "删除多余循环控制变量，减少计算",
+        "B": "把循环内计算移到循环外面",
+        "C": "把乘法改成加法",
+        "D": "删除公共子表达式"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 125,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "目标代码生成器输入不包含（  ）",
+      "options": {
+        "A": "中间三地址代码",
+        "B": "符号表",
+        "C": "源程序源代码",
+        "D": "变量地址信息"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 126,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "寄存器描述器的作用是（  ）",
+      "options": {
+        "A": "记录每个寄存器当前存放哪些变量",
+        "B": "记录变量内存地址",
+        "C": "构建DAG图",
+        "D": "划分基本块"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 127,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "地址描述器记录（  ）",
+      "options": {
+        "A": "寄存器编号",
+        "B": "变量当前值存放位置（寄存器或内存）",
+        "C": "循环必经结点",
+        "D": "流图边信息"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 128,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "寄存器分配指（  ）",
+      "options": {
+        "A": "决定哪些变量驻留在寄存器",
+        "B": "挑选具体哪个物理寄存器",
+        "C": "释放所有寄存器",
+        "D": "把寄存器内容写回磁盘"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 129,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "寄存器指派指（  ）",
+      "options": {
+        "A": "给变量选定具体物理寄存器",
+        "B": "确定哪些变量放寄存器",
+        "C": "划分基本块",
+        "D": "计算偏移地址"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 130,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·选择题",
+      "stem": "在为运算结果指派寄存器时，优先选择（  ）",
+      "options": {
+        "A": "空闲寄存器",
+        "B": "随便抢占寄存器",
+        "C": "直接使用内存",
+        "D": "堆单元"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 131,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "运行时内存划分为 ______①______、静态全局数据区、栈、堆。",
+      "options": null,
+      "answer": [
+        "代码区"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 132,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "______①______ 是函数一次调用执行，在栈上分配的一块连续存储区域。",
+      "options": null,
+      "answer": [
+        "活动记录（栈帧）"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 133,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "参数传递的四种方式分别为传值、传地址、______①______、传名。",
+      "options": null,
+      "answer": [
+        "得结果"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 134,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "存储分配的三大策略：静态存储分配、栈式存储分配、______①______。",
+      "options": null,
+      "answer": [
+        "堆式存储分配"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 135,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "C语言中 malloc 申请的内存存储在 ______①______ 区。",
+      "options": null,
+      "answer": [
+        "堆"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 136,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "栈式分配中两个重要指针分别是基址指针 BP 和 ______①______。",
+      "options": null,
+      "answer": [
+        "栈指针 SP"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 137,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "堆管理的三种常见分配算法：最先匹配、最佳匹配、______①______。",
+      "options": null,
+      "answer": [
+        "最差匹配"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 138,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "垃圾回收的基础思想是 ______①______ 分析，判断对象是否可达。",
+      "options": null,
+      "answer": [
+        "可达性"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 139,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "______①______ 表示程序执行期间所有函数调用活动之间的树形调用关系。",
+      "options": null,
+      "answer": [
+        "活动树"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 140,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "______①______ 是顺序执行的语句序列，仅有一个入口和一个出口。",
+      "options": null,
+      "answer": [
+        "基本块"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 141,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "循环的三大优化技术：代码外提、强度削弱、______①______。",
+      "options": null,
+      "answer": [
+        "删除归纳变量"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 142,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "把循环不变的计算移动到循环之外的优化叫作 ______①______。",
+      "options": null,
+      "answer": [
+        "代码外提"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 143,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "目标代码的三种输出形式：绝对机器代码、可重定位机器代码、______①______。",
+      "options": null,
+      "answer": [
+        "汇编代码"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 144,
+      "type": "blank",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·填空题",
+      "stem": "寄存器的两大子问题是寄存器分配和 ______①______。",
+      "options": null,
+      "answer": [
+        "寄存器指派"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 145,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "静态全局变量存放在栈区。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 146,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "每一次函数调用，栈上都会生成一个新的活动记录。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 147,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "传值调用中修改形参，可以改变实参变量的值。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 148,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "传地址方式下，形参得到的是实参的内存地址。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 149,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "静态存储分配策略支持递归函数调用。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 150,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "栈式存储分配的释放顺序满足先进后出。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 151,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "堆式分配的内存释放顺序必须先进后出。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 152,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "最先匹配的空闲块分配算法，回收时一般把空闲块插入链表头部。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 153,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "最佳匹配算法不容易产生小的内存碎片。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 154,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "BP是栈基址指针，SP是栈顶指针，二者用于栈式存储分配。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 155,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "流图的结点代表一条条三地址中间代码语句。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 156,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "DAG图可以用于基本块的局部优化。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 157,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "代码外提属于局部优化，只在基本块内部完成。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 158,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "强度削弱就是把耗时运算替换成代价更小的运算。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 159,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "循环不变运算一定可以无条件地进行代码外提。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 160,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "目标代码生成器的输入包含四元式中间代码。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 161,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "寄存器描述器记录的是变量存放的内存地址。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 162,
+      "type": "single",
+      "section": "第5-7章 代码优化、运行时存储组织与目标代码生成·判断题",
+      "stem": "地址描述器记录变量当前存放位置，可以是寄存器，也可以是内存。（  ）",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    }
+  ],
+  "ignored_summary": {}
+}

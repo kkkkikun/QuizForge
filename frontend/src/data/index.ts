@@ -122,6 +122,22 @@ export const QUIZZES: QuizMeta[] = [
     "choice": 63,
     "blank": 0,
     "programming": 0
+  },
+  {
+    "id": "software",
+    "title": "软件工程习题一",
+    "questionCount": 20,
+    "choice": 20,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "compiler",
+    "title": "编译原理复习资料整理",
+    "questionCount": 162,
+    "choice": 114,
+    "blank": 48,
+    "programming": 0
   }
 ];
 
