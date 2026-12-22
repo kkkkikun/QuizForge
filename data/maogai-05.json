@@ -1,0 +1,1084 @@
+{
+  "title": "毛概·第四章测试题",
+  "source_file": "第四章.txt",
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "section": "单选题",
+      "stem": "为了走中国工业化道路，党的八大提出( )的方针。",
+      "options": {
+        "A": "统筹兼顾的方针",
+        "B": "以阶级斗争为中心的方针",
+        "C": "既反保守又反冒进、在综合平衡中稳步前进的方针",
+        "D": "以经济建设为中心的方针"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1956年苏共二十大之后，毛泽东提出要\"以苏为鉴\"，探索自己的建设道路。这表明中国共产党( )。",
+      "options": {
+        "A": "已经突破社会主义苏联模式的束缚",
+        "B": "找到了中国进行社会主义建设的正确道路",
+        "C": "开始了马克思主义同中国实际的\"第二次结合\"的探索",
+        "D": "实现了马克思主义同中国实际的\"第二次结合"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1956年毛泽东在《论十大关系》的报告中，从十个方面论述了我国社会主义建设需要重点把握的重大关系。其中前三条讲重工业和轻工业、农业的关系，沿海工业和内地工业的关系，经济建设和国防建设的关系。这里涉及的问题的实质是( )。",
+      "options": {
+        "A": "实现社会主义工业化要照抄照搬苏联模式",
+        "B": "如何开辟一条和苏联有所不同的中国工业化道路问题",
+        "C": "建设社会主义要努力发展经济，提高生产力水平",
+        "D": "优先发展工业，特别是优先发展重工业"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东探索中国社会主义建设道路第一个标志性的重要理论成果是( )。",
+      "options": {
+        "A": "《论人民民主专政》",
+        "B": "《论十大关系》",
+        "C": "《关于正确处理人民内部矛盾的问题》",
+        "D": "《关于目前的形势与任务》"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "section": "单选题",
+      "stem": "对共产党和民主党派的矛盾，毛泽东提出了实行在坚持社会主义道路和共产党领导的前提下( )的方针。",
+      "options": {
+        "A": "\"长期共存、互相监督\"",
+        "B": "统筹兼顾、适当安排",
+        "C": "绝对领导",
+        "D": "坚持民主集中制"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东提出，对于政治思想领域的人民内部矛盾，实行( )的方针。",
+      "options": {
+        "A": "\"长期共存、互相监督\"",
+        "B": "\"团结-批评-团结\"",
+        "C": "民族平等、团结互助",
+        "D": "\"百花齐放，百家争鸣\""
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1956年4月和5月，毛泽东在《论十大关系》的报告中初步总结了我国社会主义建设的经验，明确提出了( )。",
+      "options": {
+        "A": "党在过渡时期的总路线",
+        "B": "多快好省地建设社会主义",
+        "C": "以苏为鉴，独立自主地探索适合中国情况的社会主义建设道路",
+        "D": "建设有中国特色的社会主义"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东在《关于正确处理人民内部矛盾的问题》中提出解决社会主义社会基本矛盾的途径是( )。",
+      "options": {
+        "A": "进行新民主主义革命",
+        "B": "经过社会主义制度本身，不断地得到解决",
+        "C": "进行无产阶级专政下的继续革命",
+        "D": "在合理的范围内尽最大可能解决个人需要解决的问题"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "section": "单选题",
+      "stem": "20世纪70年代前期，毛泽东针对当时国际形势的变化逐渐形成了关于( )的战略思想。",
+      "options": {
+        "A": "\"三个世界划分\"",
+        "B": "低调外交",
+        "C": "\"两个转变\"",
+        "D": "争取\"中间地带\""
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东在《论十大关系》中论述的第一大关系是( )。",
+      "options": {
+        "A": "经济建设和国防建设的关系",
+        "B": "沿海工业和内地工业的关系",
+        "C": "重工业、轻工业和农业的关系",
+        "D": "革命和反革命的关系"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "section": "单选题",
+      "stem": "社会主义建设开始后，党对我国社会的主要矛盾有了较为正确的认识，据此提出我国的根本任务是( )。",
+      "options": {
+        "A": "继续进行无产阶级革命",
+        "B": "阶级斗争",
+        "C": "为实现中华民族伟大复兴提供充满新的活力体制保证和快速发展的物质条件",
+        "D": "在新的生产关系下保护和发展生产力"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1957年2月,毛泽东发表( )的重要讲话,提出了社会主义社会的基本矛盾和社会主义社会两类不同性质的社会矛盾学说。",
+      "options": {
+        "A": "《矛盾论》",
+        "B": "《论十大关系》",
+        "C": "《论人民民主专政》",
+        "D": "《关于正确处理人民内部矛盾的问题》"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东提出要实现马克思主义与中国实际的\"第二次结合\"，其目的是( )。",
+      "options": {
+        "A": "进行阶级斗争",
+        "B": "进行社会主义革命",
+        "C": "探索中国自己的社会主义建设道路",
+        "D": "进行民主革命"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东认为，要大兴( )之风，总结正反两方面经验教训，找出社会主义建设的客观规律，制定适合中国情况的方针和政策。",
+      "options": {
+        "A": "改革建设",
+        "B": "调整巩固",
+        "C": "调查整顿",
+        "D": "调查研究"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1956年9月，党的八大集中讨论了执政党的建设问题，根据苏联社会主义建设的经验教训，强调坚持( )和集体领导制度。",
+      "options": {
+        "A": "健全党内民主",
+        "B": "民主集中制",
+        "C": "人民民主专政",
+        "D": "少数服从多数"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "section": "单选题",
+      "stem": "社会主义改造的任务完成后，国内社会矛盾和阶级关系发生了重大变化，社会主义国家政治生活的主题是( )。",
+      "options": {
+        "A": "关于正确处理人民内部矛盾的问题",
+        "B": "关于正确处理工人阶级同民族资产阶级的矛盾的问题",
+        "C": "关于正确处理党的领导干部与人民群众的矛盾的问题",
+        "D": "关于正确处理民族矛盾的问题"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )以后，国内的社会矛盾和阶级关系发生重大变化，无产阶级同资产阶级之间的矛盾已经基本解决。",
+      "options": {
+        "A": "新中国成立",
+        "B": "\"一五\"计划完成后",
+        "C": "\"三反\"\"五反\"",
+        "D": "社会主义改造的任务完成"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东指出，用( )的方法解决人民内部矛盾，这是一个总方针。",
+      "options": {
+        "A": "集中",
+        "B": "中立",
+        "C": "民主",
+        "D": "专制"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "section": "单选题",
+      "stem": "在探索社会主义建设道路的过程中，在文化工作方面，党提出了( )这一促进我国社会主义文化繁荣的方针。",
+      "options": {
+        "A": "统筹兼顾",
+        "B": "\"长期共存、互相监督\"",
+        "C": "\"百花齐放、百家争鸣\"",
+        "D": "大鸣大放"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "section": "单选题",
+      "stem": "在社会主义建设道路初步探索的过程中，毛泽东提出了( )的发展国民经济的总方针。",
+      "options": {
+        "A": "以农业为基础，以工业为主导，以农轻重为序",
+        "B": "以工业为基础，以农业为主导，以农轻重为序",
+        "C": "以农业为基础，以现代化为主导，以农轻重为序",
+        "D": "全面发展，综合平衡"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"中国的改革和建设靠我们来领导。如果我们把作风整顿好了，我们在工作中就会更加主动，我们的本事就会更大，工作就会做得更好。\"毛泽东这是在讲( )问题。",
+      "options": {
+        "A": "党的建设",
+        "B": "经济建设",
+        "C": "文化建设",
+        "D": "军队建设"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )提出，\"我们的目标，是想造成一个又有集中又有民主，又有纪律又有自由，又有统一意志、又有个人心情舒畅、生动活泼，那样一种政治局面，以利于社会主义革命和社会主义建设\"。",
+      "options": {
+        "A": "毛泽东",
+        "B": "周恩来",
+        "C": "刘少奇",
+        "D": "邓小平"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党的八大在探索社会主义建设道路方面的重大贡献是( )。",
+      "options": {
+        "A": "对当时我国的国情、阶级状况、主要矛盾及党的主要任务的分析基本是正确的",
+        "B": "提出党的工作重心转移到社会主义现代化建设中来",
+        "C": "提出要正确处理两类不同性质的矛盾",
+        "D": "提出大力加强执政党建设的思想"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党在初步探索社会主义建设道路的过程中，提出\"三个主体，三个补充\"设想的是( )。",
+      "options": {
+        "A": "刘少奇",
+        "B": "陈云",
+        "C": "邓子恢",
+        "D": "邓小平"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1957年，毛泽东提出的社会主义现代化的战略目标是( )。",
+      "options": {
+        "A": "实现经济、政治、文化的现代化",
+        "B": "把我国建设成为\"一个具有现代工业、现代农业和现代科学文化的社会主义国家\"",
+        "C": "把我国建设成为富强、民主、文明、和谐的社会主义现代化国家",
+        "D": "实现工业化和经济的社会化、市场化和现代化"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1956年社会主义改造完成后，中国进入社会主义社会。社会主义社会的基本矛盾是( )。",
+      "options": {
+        "A": "人民内部矛盾",
+        "B": "人民日益增长的物质文化需要同落后的社会生产之间的矛盾",
+        "C": "人民对于经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾",
+        "D": "无产阶级与资产阶级的矛盾"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "section": "单选题",
+      "stem": "社会主义建设阶段，毛泽东确立的建设社会主义的根本思想是( )。",
+      "options": {
+        "A": "根据本国情况走自己的道路",
+        "B": "根据马列主义现成理论建设",
+        "C": "依据东欧国家的经验建设",
+        "D": "依据苏联的建设经验建设"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "section": "单选题",
+      "stem": "社会主义社会基本矛盾运动的特点是( )。",
+      "options": {
+        "A": "又相适应又相矛盾",
+        "B": "敌我矛盾",
+        "C": "对抗性矛盾",
+        "D": "普遍充满矛盾且无法解决"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东强调，关于正确处理人民内部矛盾的问题是( )的主题。",
+      "options": {
+        "A": "建设社会主义现代化国家",
+        "B": "建设创新型国家",
+        "C": "社会主义国家政治生活",
+        "D": "社会主义初级阶段"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "section": "单选题",
+      "stem": "在社会主义初步探索时期，在科技工作方面，我们党提出了( )的口号。",
+      "options": {
+        "A": "\"深入实施科教兴国战略\"",
+        "B": "\"科技创造未来\"",
+        "C": "\"向科学进军\"",
+        "D": "\"科技是第一生产力\""
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 31,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "下列关于党在二十世纪五六十年代探索社会主义的发展阶段的说法中正确的是( )。",
+      "options": {
+        "A": "调动一切积极因素为社会主义事业服务的思想",
+        "B": "我国还处于并将长期处于社会主义初级阶段的思想",
+        "C": "走中国工业化道路的思想",
+        "D": "正确认识和处理社会主义社会矛盾的思想"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 32,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "党在探索社会主义建设道路过程中，在所有制结构调整和完善方面的理论成果包括( )。",
+      "options": {
+        "A": "把资本主义经济作为社会主义经济的补充的思想",
+        "B": "建立适合我国情况和人民需要的社会主义市场的思想",
+        "C": "注意发展手工业和农业多种经营的思想",
+        "D": "\"三个主体，三个补充\"的设想"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 33,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "在社会主义初步探索阶段，毛泽东就执政党建设问题提出了一系列独创性的思想，包括( )等。",
+      "options": {
+        "A": "党必须坚持马克思主义的指导并使马克思主义中国化时代化",
+        "B": "必须坚持理论联系实际、密切联系群众、批评和自我批评",
+        "C": "党的建设要密切联系党的政治路线",
+        "D": "必须坚持民主集中制的组织原则"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 34,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "党领导人民探索社会主义建设道路的意义包括( )。",
+      "options": {
+        "A": "丰富了科学社会主义的理论和实践",
+        "B": "完成了社会主义现代化国家建设",
+        "C": "为开创中国特色社会主义提供了宝贵经验、理论准备、物质基础",
+        "D": "巩固和发展了我国的社会主义制度"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 35,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "毛泽东对适合中国国情的社会主义建设道路的探索，集中在《论十大关系》和《关于正确处理人民内部矛盾的问题》中，他提出的关于社会主义建设的重要理论观点是( )。",
+      "options": {
+        "A": "调动国内外一切积极因素为社会主义事业服务",
+        "B": "正确处理人民内部矛盾",
+        "C": "社会主义社会基本矛盾和两类矛盾的学说",
+        "D": "把党和国家的工作重点转移到政治革命和社会主义建设上来"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 36,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "关于正确处理人民内部矛盾的方针，用民主的方法解决人民内部矛盾，这是一个总方针。毛泽东提出的一系列具体方针、原则，下列属于这些方针、原则的有( )。",
+      "options": {
+        "A": "对于共产党和民主党派之间的矛盾，实行\"长期共存、互相监督、肝胆相照、荣辱与共\"的方针",
+        "B": "政治思想领域的人民内部矛盾，实行\"团结-批评-团结\"的方针，坚持说服教育、讨论的方法",
+        "C": "对于物质利益、分配方面的人民内部矛盾，实行统筹兼顾、适当安排的方针，兼顾国家、集体和个人三方面的利益",
+        "D": "对于人民群众和政府机关的矛盾，要坚持民主集中制原则，克服政府机关的官僚主义，也要加强对群众的思想教育"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 37,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "关于社会主义社会矛盾，毛泽东( )。",
+      "options": {
+        "A": "指出矛盾是普遍存在的，社会主义社会同样充满着矛盾，正是这些矛盾推动着社会主义社会不断地向前发展",
+        "B": "指出我国的主要矛盾是人民日益增长的美好生活需要和不平衡不充分的发展之间的矛盾",
+        "C": "指出在社会主义社会中，基本的矛盾仍然是生产关系和生产力之间的矛盾，上层建筑和经济基础之间的矛盾",
+        "D": "提倡运用对立统一规律深刻分析社会主义社会的矛盾"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 38,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "1956年召开的中共八大正确分析了社会主义改造完成后我国社会主要矛盾的变化，指出社会主义制度在我国已经基本上建立起来了，我国国内的主要矛盾是( )。",
+      "options": {
+        "A": "人民对建立先进的工业国的要求同落后的农业国的现实之间的矛盾",
+        "B": "工人阶级同民族资产阶级之间的矛盾",
+        "C": "人民对于经济文化迅速发展的需要同当前经济文化不能满足人民需要的状况之间的矛盾",
+        "D": "发展重工业和发展农业、轻工业之间的矛盾"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 39,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "毛泽东强调要走一条有别于苏联的中国工业化道路，其内容包括:走中国工业化道路必须( )。",
+      "options": {
+        "A": "采取正确的经济建设方针",
+        "B": "调整和完善所有制结构",
+        "C": "坚持对外开放政策",
+        "D": "积极探索适合我国情况的经济体制和运行机制"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 40,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "以下属于社会主义建设道路初步探索的重要理论成果的是 ( )。",
+      "options": {
+        "A": "调动一切积极因素为社会主义事业服务",
+        "B": "走中国工业化道路",
+        "C": "\"一个中心，两个基本点\"",
+        "D": "国防建设和军队建设"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 41,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "我们党对建设社会主义现代化国家在认识上不断深入、在战略上不断成熟、在实践上不断丰富，对此，下列表述正确的有( )。",
+      "options": {
+        "A": "社会主义革命和建设时期，我们党提出实现农业、工业、国防、科学技术现代化的目标",
+        "B": "改革开放和社会主义现代化建设新时期，我们党提出\"中国式的现代化\"论断，制定了\"三步走\"战略",
+        "C": "党的十九大提出全面建成社会主义现代化强国\"两步走\"战略安排",
+        "D": "党的二十大提出:从2020年到2035年基本实现社会主义现代化;从2035年到本世纪中叶把我国建成富强民主文明和谐美丽的社会主义现代化强国"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 42,
+      "type": "single",
+      "section": "判断题",
+      "stem": "实现工业化是中国近代以来历史发展的必然要求，也是民族独立和国家富强的必要条件。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 43,
+      "type": "single",
+      "section": "判断题",
+      "stem": "调动一切积极因素为社会主义事业服务，必须坚持中国共产党的领导。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 44,
+      "type": "single",
+      "section": "判断题",
+      "stem": "社会主义建设开始后，党对我国社会的主要矛盾有了较为正确的认识，据此提出我国的根本任务是在新的生产关系下保护和发展生产力。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 45,
+      "type": "single",
+      "section": "判断题",
+      "stem": "在中国这样一个有着几亿人口、经济文化比较落后的东方大国建设社会主义，其艰巨性、复杂性在世界社会主义发展史上都是没有先例的。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "section": "判断题",
+      "stem": "党领导人民探索社会主义建设道路汲取了苏联模式的经验教训，根据自己的实践形成了许多独创性成果，深化了对社会主义的认识。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "section": "判断题",
+      "stem": "《关于正确处理人民内部矛盾的问题》标志着党探索中国社会主义建设道路的良好开端。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "section": "判断题",
+      "stem": "实践证明，在社会主义初级阶段，要科学把握我国社会主要矛盾，以改革开放为中心，不断提高人民物质文化生活水平，不断满足人们对美好生活的向往。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "section": "判断题",
+      "stem": "调动一切积极因素为社会主义事业服务，必须发展社会主义民主政治。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "section": "判断题",
+      "stem": "由于中国经济落后，物质基础薄弱，社会主义建设开始后，全党全国人民都有大力发展生产、迅速改变落后面貌的强烈愿望。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 51,
+      "type": "single",
+      "section": "判断题",
+      "stem": "社会主义改造完成，为我国实现工业化提供了根本的政治前提。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 52,
+      "type": "single",
+      "section": "判断题",
+      "stem": "毛泽东指出:\"工、农、商、学、兵、政、党这七个方面，党是领导一切的。\"( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 53,
+      "type": "single",
+      "section": "判断题",
+      "stem": "我国社会主义初级阶段的主要矛盾是生产力和生产关系的矛盾。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 54,
+      "type": "single",
+      "section": "判断题",
+      "stem": "在社会主义改造基本完成以后怎样建设社会主义的道路问题上，需要把马克思列宁主义基本原理同中国具体实际进行\"第二次结合\"，努力找到适合中国特点的社会主义建设道路。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    }
+  ],
+  "ignored_summary": {}
+}

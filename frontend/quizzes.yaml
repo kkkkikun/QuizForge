@@ -14,3 +14,30 @@ quizzes:
 - id: python
   title: Python程序基础期末复习
   source: ../data/Python程序基础期末复习题(1).docx
+- id: maogai-01
+  title: 毛概·导论测试题
+  source: ../data/maogai-01.json
+- id: maogai-02
+  title: 毛概·第一章测试题
+  source: ../data/maogai-02.json
+- id: maogai-03
+  title: 毛概·第二章习题
+  source: ../data/maogai-03.json
+- id: maogai-04
+  title: 毛概·第三章测试题
+  source: ../data/maogai-04.json
+- id: maogai-05
+  title: 毛概·第四章测试题
+  source: ../data/maogai-05.json
+- id: maogai-06
+  title: 毛概·第五章测试题
+  source: ../data/maogai-06.json
+- id: maogai-07
+  title: 毛概·第六章
+  source: ../data/maogai-07.json
+- id: maogai-08
+  title: 毛概·第七章测试题
+  source: ../data/maogai-08.json
+- id: maogai-09
+  title: 毛概·第八章测试题
+  source: ../data/maogai-09.json

@@ -50,6 +50,78 @@ export const QUIZZES: QuizMeta[] = [
     "choice": 30,
     "blank": 6,
     "programming": 10
+  },
+  {
+    "id": "maogai-01",
+    "title": "毛概·导论测试题",
+    "questionCount": 58,
+    "choice": 58,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "maogai-02",
+    "title": "毛概·第一章测试题",
+    "questionCount": 55,
+    "choice": 55,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "maogai-03",
+    "title": "毛概·第二章习题",
+    "questionCount": 57,
+    "choice": 57,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "maogai-04",
+    "title": "毛概·第三章测试题",
+    "questionCount": 59,
+    "choice": 59,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "maogai-05",
+    "title": "毛概·第四章测试题",
+    "questionCount": 54,
+    "choice": 54,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "maogai-06",
+    "title": "毛概·第五章测试题",
+    "questionCount": 62,
+    "choice": 62,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "maogai-07",
+    "title": "毛概·第六章",
+    "questionCount": 74,
+    "choice": 74,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "maogai-08",
+    "title": "毛概·第七章测试题",
+    "questionCount": 63,
+    "choice": 63,
+    "blank": 0,
+    "programming": 0
+  },
+  {
+    "id": "maogai-09",
+    "title": "毛概·第八章测试题",
+    "questionCount": 63,
+    "choice": 63,
+    "blank": 0,
+    "programming": 0
   }
 ];
 

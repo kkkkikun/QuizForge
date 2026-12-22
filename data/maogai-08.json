@@ -1,0 +1,1282 @@
+{
+  "title": "毛概·第七章测试题",
+  "source_file": "第七章.txt",
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是我们党一贯坚持的根本组织制度和领导制度。",
+      "options": {
+        "A": "人民代表大会制度",
+        "B": "人民政协制度",
+        "C": "民主集中制",
+        "D": "集体领导制度"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"三个代表\"重要思想强调领导干部一定要做到\"三讲\"，其中( )是前提。",
+      "options": {
+        "A": "讲纪律",
+        "B": "讲学习",
+        "C": "讲政治",
+        "D": "讲正气"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "section": "单选题",
+      "stem": "江泽民紧紧把握经济全球化加快的趋势，强调中国要发展、要进步、要富强，就必须( )，加强与世界各国的经济、科技、文化的交流和合作，吸收和借鉴一切先进的东西。",
+      "options": {
+        "A": "深化改革",
+        "B": "坚持高质量发展",
+        "C": "对外开放",
+        "D": "融入全球产业链"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是第一生产力，是先进生产力的集中体现和主要标志。",
+      "options": {
+        "A": "科学技术",
+        "B": "改革开放",
+        "C": "人才培养",
+        "D": "创新发展"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"三个代表\"重要思想强调社会主义社会是全面发展、( )的社会。",
+      "options": {
+        "A": "全面巩固",
+        "B": "全面完善",
+        "C": "全面进步",
+        "D": "全面提高"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "section": "单选题",
+      "stem": "做好( )工作是发展先进文化的重要任务。",
+      "options": {
+        "A": "哲学社会科学",
+        "B": "文艺繁荣",
+        "C": "新闻媒体",
+        "D": "思想政治"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )通过的《中共中央关于建立社会主义市场经济体制若干问题的决定》，勾画了建立社会主义市场经济体制的蓝图和基本框架。",
+      "options": {
+        "A": "党的十四届三中全会",
+        "B": "党的十四大",
+        "C": "党的十三大",
+        "D": "党的十五大"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "section": "单选题",
+      "stem": "社会主义的根本任务是( )。",
+      "options": {
+        "A": "发展社会生产力",
+        "B": "消灭剥削",
+        "C": "消除两极分化",
+        "D": "实现共同富裕"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是社会主义民主政治的本质要求。",
+      "options": {
+        "A": "依法治国",
+        "B": "人民当家作主",
+        "C": "党的领导",
+        "D": "建设政治文明"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "section": "单选题",
+      "stem": "我们党领导人民进行革命、建设和改革，都是为了促进( )的解放和发展。",
+      "options": {
+        "A": "先进文化",
+        "B": "科学技术",
+        "C": "先进思想",
+        "D": "生产力"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是全党一项重大的政治任务，是关系党和国家生死存亡的严重政治斗争。",
+      "options": {
+        "A": "驾驭市场经济的能力",
+        "B": "坚决反对和防止腐败",
+        "C": "维护党中央的决定",
+        "D": "讲学习、讲政治、讲正气"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "section": "单选题",
+      "stem": "建设社会主义( )，是我国改革开放和社会主义现代化建设发展的必然要求。",
+      "options": {
+        "A": "精神文明",
+        "B": "共享文明",
+        "C": "政治文明",
+        "D": "物质文明"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党的( )将\"三个代表\"重要思想与马克思列宁主义、毛泽东思想和邓小平理论一道确立为党必须长期坚持的指导思想，并写入党章。",
+      "options": {
+        "A": "十六大",
+        "B": "十四大",
+        "C": "十五大",
+        "D": "十七大"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"三个代表\"重要思想提出，( )是党的全部工作和战斗力的基础。",
+      "options": {
+        "A": "党的地方组织",
+        "B": "党的基层组织",
+        "C": "党的委员会",
+        "D": "党小组"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "section": "单选题",
+      "stem": "江泽民在党的十五大报告中明确指出:\"( )，是党领导人民治理国家的基本方略，是发展社会主义市场经济的客观需要，是社会文明进步的重要标志，是国家长治久安的重要保障。\"",
+      "options": {
+        "A": "依法执政",
+        "B": "从严治党",
+        "C": "以德治国",
+        "D": "依法治国"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "section": "单选题",
+      "stem": "江泽民强调，( )，是决定一个政党、一个政权兴亡的根本性因素。",
+      "options": {
+        "A": "民族昌盛",
+        "B": "人心向背",
+        "C": "科技发展",
+        "D": "文化进步"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "section": "单选题",
+      "stem": "坚持中国共产党的领导，核心是坚持党的( )。",
+      "options": {
+        "A": "政治性",
+        "B": "组织性",
+        "C": "纯洁性",
+        "D": "先进性"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "section": "单选题",
+      "stem": "江泽民同志提出本世纪头二十年是( )的阶段，形成了\"两个一百年\"的奋斗目标。",
+      "options": {
+        "A": "全面建成总体小康社会",
+        "B": "全面建设小康社会",
+        "C": "实现现代化",
+        "D": "全面建设社会主义现代化"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"三个代表\"重要思想是在( )实践基础上形成的。",
+      "options": {
+        "A": "建设中国特色社会主义",
+        "B": "改革开放",
+        "C": "发展社会主义市场经济",
+        "D": "推进政治体制改革"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "section": "单选题",
+      "stem": "广大工人、农民和知识分子始终是推动我国先进生产力发展和社会全面进步的( )。",
+      "options": {
+        "A": "力量源泉",
+        "B": "真正动力",
+        "C": "根本力量",
+        "D": "核心力量"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "section": "单选题",
+      "stem": "推进党的建设新的伟大工程，重点是加强党的( )建设。",
+      "options": {
+        "A": "理论创新",
+        "B": "思想水平",
+        "C": "民主作风",
+        "D": "执政能力"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"三个代表\"重要思想强调，必须树立( )是第一资源的思想。",
+      "options": {
+        "A": "科技资源",
+        "B": "物质资源",
+        "C": "人才资源",
+        "D": "知识资源"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "section": "单选题",
+      "stem": "社会主义现代化必须建立在( )的基础之上。",
+      "options": {
+        "A": "先进意识形态",
+        "B": "先进生产关系",
+        "C": "发达生产力",
+        "D": "先进文化"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党要承担起推动中国社会进步的历史责任，必须始终紧紧抓住( )这个执政兴国的第一要务。",
+      "options": {
+        "A": "创新",
+        "B": "稳定",
+        "C": "发展",
+        "D": "改革"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "section": "单选题",
+      "stem": "加强和改进党的作风建设，核心问题是( )。",
+      "options": {
+        "A": "保持思想上的坚定性",
+        "B": "保持原则问题上的坚定性",
+        "C": "保持党同人民群众的血肉联系",
+        "D": "保持理论联系实际的优良作风"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )，大力促进先进生产力的发展，是我们党站在时代前列、保持先进性的根本体现和根本要求。",
+      "options": {
+        "A": "始终代表中国先进生产力的发展要求",
+        "B": "始终代表中国先进文化的前进方向",
+        "C": "始终代表最中国最先锋阶级的根本诉求",
+        "D": "始终代表中国最广大人民的根本利益"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"三个代表\"重要思想提出了( )的新要求。",
+      "options": {
+        "A": "文化建设",
+        "B": "政治建设",
+        "C": "经济建设",
+        "D": "党的建设"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "section": "单选题",
+      "stem": "加强( )是发展先进文化的重要内容和中心环节。",
+      "options": {
+        "A": "社会主义思想道德建设",
+        "B": "社会主义政治建设",
+        "C": "社会主义法治文明建设",
+        "D": "社会主义精神文明建设"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是生产力中最活跃的因素。",
+      "options": {
+        "A": "人",
+        "B": "改革",
+        "C": "科技",
+        "D": "创新"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"三个代表\"重要思想坚持把( )作为出发点和归宿。",
+      "options": {
+        "A": "提高生产力水平",
+        "B": "人民的根本利益",
+        "C": "党的领导",
+        "D": "改变生产关系"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "section": "单选题",
+      "stem": "我国社会主义政治文明区别于资本主义政治文明的本质特征是( )。",
+      "options": {
+        "A": "建立在公有制的基础上",
+        "B": "坚持依法治国与以德治国相结合",
+        "C": "物质文明、精神文明、政治文明的协调发展",
+        "D": "坚持党的领导、人民当家作主和依法治国的有机统一"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )，是凝聚和激励全国各族人民的重要力量，是综合国力的重要标志。",
+      "options": {
+        "A": "中国特色社会主义文化",
+        "B": "世界各国先进文化",
+        "C": "马克思主义经典著作",
+        "D": "中华优秀传统文化"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 33,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "改革越深入，越要正确认识和处理各种利益关系，把( )正确地统一和结合起来。",
+      "options": {
+        "A": "当前利益与长远利益",
+        "B": "局部利益与整体利益",
+        "C": "个人利益与集体利益",
+        "D": "社会利益和经济利益"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 34,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "江泽民指出，坚持正确的用人导向，要按照( )方针，建设一支能够担当重任、经得起风浪考验的高素质的领导干部队伍，是党和国家长治久安的根本大计。",
+      "options": {
+        "A": "专业化",
+        "B": "革命化",
+        "C": "知识化",
+        "D": "年轻化"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 35,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "发展社会主义先进文化，必须弘扬民族精神。在五千多年的发展中，中华民族形成了以爱国主义为核心的( )的伟大民族精神。",
+      "options": {
+        "A": "自强不息",
+        "B": "爱好和平",
+        "C": "团结统一",
+        "D": "勤劳勇敢"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 36,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "江泽民同志强调，我们想事情，做工作，想得对不对，做得好不好，根本的衡量尺度，就是( )。",
+      "options": {
+        "A": "人民答应不答应",
+        "B": "人民赞成不赞成",
+        "C": "人民高兴不高兴",
+        "D": "人民拥护不拥护"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 37,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "\"三个代表\"重要思想的核心观点包括( )。",
+      "options": {
+        "A": "始终代表中国先进生产力的发展要求",
+        "B": "始终代表中国先进文化的发展要求",
+        "C": "始终代表中国先进文化的前进方向",
+        "D": "始终代表中国最广大人民的根本利益"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 38,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "\"三个代表\"重要思想是中国特色社会主义理论体系的重要组成部分，是我们党的( )。",
+      "options": {
+        "A": "建党之本",
+        "B": "力量之源",
+        "C": "立党之本",
+        "D": "执政之基"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 39,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "江泽民深刻指出，要不断丰富对外开放的形式和内容，不断提高对外开放的质量和水平，继续推进( )的对外开放。",
+      "options": {
+        "A": "多层次",
+        "B": "全方位",
+        "C": "宽领域",
+        "D": "多维度"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 40,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "建设社会主义政治文明，( )。",
+      "options": {
+        "A": "注重加强经济社会发展的薄弱环节，实现发展的均衡和协调",
+        "B": "进一步深化了我们党对中国特色社会主义事业的规律性认识",
+        "C": "是我们党领导人民坚持和发展人民民主长期实践的必然结论",
+        "D": "是我国改革开放和社会主义现代化建设发展的必然要求"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 41,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "\"三个代表\"重要思想强调，任何时候都必须坚持( )的一致性。",
+      "options": {
+        "A": "尊重社会发展规律与尊重人民历史主体地位",
+        "B": "符合各阶层人民的根本利益与社会发展程度",
+        "C": "为崇高理想奋斗与为最广大人民谋利益",
+        "D": "完成党的各项工作与实现人民利益"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 42,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "面对世界范围各种思想文化的相互激荡，要求我们( )。",
+      "options": {
+        "A": "使全体人民始终保持昂扬向上的精神状态",
+        "B": "必须把弘扬和培育民族精神作为文化建设极为重要的任务，纳入国民教育全过程，纳入精神文明建设全过程",
+        "C": "继承优秀传统文化，自觉抵制外来文化",
+        "D": "将外来文化融入传统文化之中"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 43,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "江泽民指出，发展是硬道理，中国解决所有问题的关键在于依靠自己的发展。( )，都要靠发展。",
+      "options": {
+        "A": "实现全面建设小康社会的宏伟目标",
+        "B": "促进世界和平与发展的崇高事业",
+        "C": "实现祖国的完全统一",
+        "D": "增强我国的综合国力"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 44,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "\"三个代表\"重要思想所要回答和解决的正是( )的重大问题。",
+      "options": {
+        "A": "怎样建设党",
+        "B": "什么是中国特色社会主义",
+        "C": "建设什么样的党",
+        "D": "怎样建设中国特色社会主义"
+      },
+      "answer": [
+        "A",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 45,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "江泽民同志指出:\"不断提高( )以及全体人民的思想道德素质和科学文化素质，不断提高他们的劳动技能和创造才能，充分发挥他们的积极性、主动性、创造性，始终是我们党代表中国先进生产力发展要求必须履行的第一要务。\"",
+      "options": {
+        "A": "其他劳动群众",
+        "B": "工人",
+        "C": "农民",
+        "D": "知识分子"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 46,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "江泽民同志强调推进党的建设新的伟大工程，重点是加强党的执政能力建设，不断提高( )、总揽全局的能力。",
+      "options": {
+        "A": "依法执政的能力",
+        "B": "科学判断形势的能力",
+        "C": "应对复杂局面的能力",
+        "D": "驾驭市场经济的能力"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 47,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "改革的根本目的，就是要在各方面都形成与社会主义初级阶段基本国情相适应的比较成熟、比较定型的制度，( )。",
+      "options": {
+        "A": "使上层建筑适应经济基础的发展",
+        "B": "使社会矛盾得到根本化解",
+        "C": "使生产关系适应生产力的发展",
+        "D": "使中国特色社会主义充满生机和活力"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 48,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "弘扬爱国主义精神，要( )，广泛开展群众性精神文明创建活动，引导人们树立中国特色社会主义共同理想，树立正确的世界观、人生观和价值观，建立与社会主义市场经济相适应、与社会主义法律规范相协调、与中华民族传统美德相承接的社会主义思想道德体系。",
+      "options": {
+        "A": "以诚实守信为重点",
+        "B": "加强社会公德、职业道德和家庭美德教育",
+        "C": "以集体主义为原则",
+        "D": "以为人民服务为核心"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 49,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "加强国家创新体系建设，要抓住那些对我国经济、科技、国防和社会发展具有( )作用的重大科技课题。",
+      "options": {
+        "A": "推动性",
+        "B": "战略性",
+        "C": "基础性",
+        "D": "关键性"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 50,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "在党的十六大报告中，江泽民同志把社会主义( )一起确立为社会主义现代化全面发展的三大基本目标。",
+      "options": {
+        "A": "精神文明",
+        "B": "物质文明",
+        "C": "政治文明",
+        "D": "生态文明"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 51,
+      "type": "single",
+      "section": "判断题",
+      "stem": "发展社会主义先进文化，必须加强社会主义科学文化建设，这是发展先进文化的重要内容和中心环节。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 52,
+      "type": "single",
+      "section": "判断题",
+      "stem": "坚决反对和防止腐败是全党一项重大的政治任务，是关系党和国家生死存亡的严重政治斗争。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 53,
+      "type": "single",
+      "section": "判断题",
+      "stem": "我们党作为执政党，面临的最根本的课题，是能不能始终代表最广大人民的根本利益，始终全心全意为人民服务。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 54,
+      "type": "single",
+      "section": "判断题",
+      "stem": "坚持党的领导，核心是坚持党的纯洁性。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 55,
+      "type": "single",
+      "section": "判断题",
+      "stem": "进一步提高党的领导水平和执政水平、提高拒腐防变和抵御风险的能力，是我们党必须解决好的两大历史性课题。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 56,
+      "type": "single",
+      "section": "判断题",
+      "stem": "\"三个代表\"重要思想，创造性地回答了建设什么样的党、怎样建设党的问题。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 57,
+      "type": "single",
+      "section": "判断题",
+      "stem": "\"三个代表\"重要思想从新的高度提出必须不断改进党的领导方式和执政方式。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 58,
+      "type": "single",
+      "section": "判断题",
+      "stem": "在\"三个代表\"重要思想的指导下，党和国家推进社会主义市场经济改革，不断完善社会主义市场经济体制。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 59,
+      "type": "single",
+      "section": "判断题",
+      "stem": "党内民主是党的生命，对人民民主具有重要的示范和带动作用。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 60,
+      "type": "single",
+      "section": "判断题",
+      "stem": "关于大力弘扬与时俱进的精神和社会主义初级阶段的基本纲领也属于\"三个代表\"重要思想的一部分。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 61,
+      "type": "single",
+      "section": "判断题",
+      "stem": "党的十五届五中全会进一步提出，从新世纪开始，我国将进入全面建设小康社会、加快推进社会主义现代化的新的发展阶段。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 62,
+      "type": "single",
+      "section": "判断题",
+      "stem": "\"三个代表\"重要思想创造性地运用了马克思列宁主义、毛泽东思想特别是邓小平理论，形成了富有独创性的新的理论成果。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 63,
+      "type": "single",
+      "section": "判断题",
+      "stem": "建设社会主义政治文明涉及政治思想、政治制度、行政管理、法制建设等方面，是一个系统工程。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    }
+  ],
+  "ignored_summary": {}
+}

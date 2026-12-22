@@ -1,0 +1,1523 @@
+{
+  "title": "毛概·第六章",
+  "source_file": "第六章.txt",
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1987年党的十三大召开前夕，邓小平指出:\"我们党的十三大阐述中国社会主义是处在一个什么阶段，就是处在初级阶段，是初级阶段的社会主义。社会主义本身是共产主义的初级阶段，而我们中国又处在社会主义的初级阶段，就是不发达的阶段。\"以上论述表明，社会主义初级阶段是( )。",
+      "options": {
+        "A": "新民主主义向社会主义过渡的阶段",
+        "B": "资本主义向社会主义的过渡阶段",
+        "C": "我国生产力落后、商品经济不发达条件下建设社会主义必然要经历的特定历史阶段",
+        "D": "任何国家进入社会主义都必须经历的起始阶段"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"一个中心、两个基本点\"是实现社会主义现代化奋斗目标的( )。",
+      "options": {
+        "A": "根本保证",
+        "B": "基本途径",
+        "C": "基本方针",
+        "D": "依靠力量"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平指出，社会主义的本质，是解放生产力，发展生产力，消灭剥削，消除两极分化，最终达到( )。",
+      "options": {
+        "A": "发达国家水平",
+        "B": "小康社会",
+        "C": "共同富裕",
+        "D": "现代化"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是我们党明确阶段性中心任务、制定路线方针政策的根本依据。",
+      "options": {
+        "A": "正确认识和把握我国发展重大理论和实践问题",
+        "B": "正确认识党和人民事业所处的历史方位和发展阶段",
+        "C": "正确认识和处理社会矛盾",
+        "D": "正确认识和把握物质与意识的辩证关系"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是社会主义社会发展的直接动力。",
+      "options": {
+        "A": "科技",
+        "B": "改革",
+        "C": "阶级斗争",
+        "D": "解放生产力"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "section": "单选题",
+      "stem": "台湾问题性质不同于香港问题和澳门问题，台湾问题的实质是( )。",
+      "options": {
+        "A": "中国与日本的关系问题",
+        "B": "历史上殖民主义侵略遗留下来的问题",
+        "C": "中国的内政问题",
+        "D": "中国与美国的关系问题"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "section": "单选题",
+      "stem": "社会主义的根本任务是(    )。",
+      "options": {
+        "A": "促进社会和谐",
+        "B": "发展生产力",
+        "C": "实现共同富裕",
+        "D": "维护社会公平正义"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平曾深刻指出，\"任何一个领导集体都要有一个核心，没有核心的领导是靠不住的\"。因此，民主集中制的基本原则中最重要的就是( )。",
+      "options": {
+        "A": "下级组织服从上级组织",
+        "B": "党员个人服从党组织",
+        "C": "少数服从多数",
+        "D": "全党服从中央"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平理论指导了改革开放的伟大实践。下列哪一项不属于邓小平理论的重要内容( )。",
+      "options": {
+        "A": "明确提出和平与发展是当代世界的两大主题",
+        "B": "制定了现代化建设\"三步走\"发展战略",
+        "C": "强调加强党的领导必须改善党的领导",
+        "D": "全面建设小康社会"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "section": "单选题",
+      "stem": "为了更好地实现现代化发展战略，邓小平提出了( )发展的思想，要求抓住机遇，加快发展，争取隔几年使国民经济上一个新台阶。",
+      "options": {
+        "A": "\"台阶式\"",
+        "B": "\"渐进式\"",
+        "C": "\"螺旋式\"",
+        "D": "\"平稳式\""
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是立国之本，是我们党和国家生存发展的政治基石。",
+      "options": {
+        "A": "四项基本原则",
+        "B": "改革开放",
+        "C": "\"一国两制\"",
+        "D": "计划生育"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "section": "单选题",
+      "stem": "社会主义市场经济理论认为，计划经济与市场经济属于( )。",
+      "options": {
+        "A": "不同的生产关系的范畴",
+        "B": "不同的经济制度的范畴",
+        "C": "不同的经济增长方式",
+        "D": "不同的资源配置方式"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1979年3月30日，邓小平在党的理论工作务虚会上指出，实现四个现代化的根本前提是( )。",
+      "options": {
+        "A": "以经济建设为中心",
+        "B": "坚持党的领导",
+        "C": "坚持改革开放",
+        "D": "坚持四项基本原则"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是党的根本组织制度和领导制度，是最便利、最合理的制度。",
+      "options": {
+        "A": "民主集中制",
+        "B": "多党合作制",
+        "C": "基层群众自治制度",
+        "D": "人民代表大会制度"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "section": "单选题",
+      "stem": "关于\"改革是中国的第二次革命\"的论述，以下说法错误的是( )。",
+      "options": {
+        "A": "改革的实质和目标是要从根本上改变束缚我国生产力发展的经济体制",
+        "B": "改革不是原有经济体制的细枝末节的修补",
+        "C": "改革不允许否定和抛弃我们建立起来的社会主义基本制度",
+        "D": "改革就是一个阶级推翻另一个阶级的革命"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平曾说过:\"我们马克思主义者过去闹革命，就是为了社会主义、共产主义理想而奋斗。现在我们搞经济改革，仍然要坚持社会主义道路，坚持共产主义的理想，年轻一代尤其要懂得这一点。\"\"我们的经验教训有很多条，最重要的一条，就是要搞清楚这个问题。\"\"这个问题\"是指( )。",
+      "options": {
+        "A": "发展才是硬道理",
+        "B": "什么是社会主义、怎样建设社会主义",
+        "C": "解放生产力，发展生产力",
+        "D": "\"两个文明一起抓\""
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1985年，邓小平在会见日本自由民主党副总裁二阶堂进时提出，\"改革是中国的第二次革命\"。这里的\"革命\"是指( )。",
+      "options": {
+        "A": "把社会主义国家变成共产主义国家",
+        "B": "把一个半殖民地半封建的旧中国变成一个社会主义新中国",
+        "C": "把新民主主义国家变成社会主义国家",
+        "D": "把一个经济文化比较落后的社会主义中国变成一个现代化的社会主义国家"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1984年，党的十二届三中全会通过的《中共中央关于经济体制改革的决定》明确，( )的充分发展，是社会经济发展的不可逾越的阶段，是实现我国经济现代化的必要条件。",
+      "options": {
+        "A": "计划经济",
+        "B": "集体经济",
+        "C": "商品经济",
+        "D": "民营经济"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平理论的精髓是( )。",
+      "options": {
+        "A": "坚持四项基本原则",
+        "B": "坚持改革开放",
+        "C": "解放思想、实事求是",
+        "D": "解放生产力，发展生产力"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是社会发展的最根本的决定性因素。",
+      "options": {
+        "A": "国防力量",
+        "B": "生产力",
+        "C": "科学技术",
+        "D": "生产关系"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "section": "单选题",
+      "stem": "越是集中力量发展经济，越是加快改革开放的步伐，就越需要社会主义( )提供强大的精神动力和智力支持，以保证物质文明建设的顺利进行。",
+      "options": {
+        "A": "社会文明",
+        "B": "生态文明",
+        "C": "政治文明",
+        "D": "精神文明"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平明确指出:\"改革是中国的第二次革命。\"所谓第二次革命，是与中国共产党领导的第一次革命相对而言的。社会主义改革的性质是(    )。",
+      "options": {
+        "A": "社会主义制度的自我完善和发展",
+        "B": "社会主义经济运行方式的改变",
+        "C": "社会主义原有体制的修补",
+        "D": "政治制度的改革"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党的十四大之所以能够明确地把建立社会主义市场经济体制作为我国经济体制改革目标，是因为在社会主义可以实行市场经济的理论上有了重大突破，这个重大突破是认识到( )。",
+      "options": {
+        "A": "市场经济本身不具有制度属性",
+        "B": "市场经济是法治经济",
+        "C": "市场经济是有国家宏观调控的经济",
+        "D": "市场经济与计划经济是可以结合的"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平指出:\"在中国建设社会主义这样的事，马克思的本本上找不出来，列宁的本本上也找不出来，每个国家都有自己的情况，各自的经历也不同，所以要( )。\"",
+      "options": {
+        "A": "改革开放",
+        "B": "学习借鉴",
+        "C": "独立思考",
+        "D": "加强交流"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党在社会主义初级阶段的基本路线中，( )是实现奋斗目标的根本立足点。",
+      "options": {
+        "A": "坚持四项基本原则",
+        "B": "领导和团结各族人民",
+        "C": "自力更生，艰苦创业",
+        "D": "以经济建设为中心"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党在社会主义初级阶段的基本路线中，\"坚持四项基本原则\"回答了( )问题。",
+      "options": {
+        "A": "社会主义的根本任务",
+        "B": "社会主义的发展动力和外部条件",
+        "C": "解放和发展生产力的政治保证",
+        "D": "解放和发展生产力的经济保证"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平在( )中对社会主义本质作出了总结性的理论概括。",
+      "options": {
+        "A": "党的十三大",
+        "B": "党的十四大",
+        "C": "南方谈话",
+        "D": "党的十一届三中全会"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "section": "单选题",
+      "stem": "在领导改革开放和现代化建设这一新的革命过程中，邓小平不断提出和反复思考的首要的基本的理论问题是( )。",
+      "options": {
+        "A": "什么是社会主义、怎样建设社会主义",
+        "B": "实现什么样的发展、怎样发展",
+        "C": "怎样解放生产力、发展生产力",
+        "D": "建设什么样的党、怎样建设党"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "section": "单选题",
+      "stem": "我国的社会主义脱胎于( )社会，生产力水平远远落后于发达资本主义国家，这就决定了我们必须经历一个很长的初级阶段，去实现别的许多国家在资本主义条件下实现的工业化。",
+      "options": {
+        "A": "资本主义",
+        "B": "半殖民地半封建",
+        "C": "封建",
+        "D": "奴隶制"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "section": "单选题",
+      "stem": "恩格斯指出:\"所谓'社会主义社会'不是一种一成不变的东西，而应当和任何其他社会制度一样，把它看成是经常变化和改革的社会。\"中国特色社会主义就是在直面新情况、解决新问题中与时俱进的。第一次比较系统地初步回答了建设中国特色社会主义的一系列基本问题的是( )。",
+      "options": {
+        "A": "\"三个代表\"重要思想",
+        "B": "邓小平理论",
+        "C": "习近平新时代中国特色社会主义思想",
+        "D": "科学发展观"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 31,
+      "type": "single",
+      "section": "单选题",
+      "stem": "加强领导班子建设，( )，是加强党的建设，保证党的路线的连续性和国家长治久安的根本大计。",
+      "options": {
+        "A": "加强制度建设",
+        "B": "重视马克思主义理论学习",
+        "C": "坚持和健全民主集中制",
+        "D": "培养和选拔德才兼备的各级领导干部"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 32,
+      "type": "single",
+      "section": "单选题",
+      "stem": "\"和平统一、一国两制\"的核心是坚持( )。",
+      "options": {
+        "A": "一个中国",
+        "B": "和平统一",
+        "C": "两制并存",
+        "D": "高度自治"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 33,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党在社会主义初级阶段的基本路线中，( )是实现奋斗目标的领导力量和依靠力量。",
+      "options": {
+        "A": "以经济建设为中心",
+        "B": "领导和团结各族人民",
+        "C": "自力更生，艰苦创业",
+        "D": "坚持四项基本原则"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 34,
+      "type": "single",
+      "section": "单选题",
+      "stem": "中国特色社会主义理论体系的开篇之作是( )。",
+      "options": {
+        "A": "邓小平理论",
+        "B": "毛泽东思想",
+        "C": "\"三个代表\"重要思想",
+        "D": "科学发展观"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 35,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平指出:\"切不要以为香港的事情全由香港人来管，中央一点都不管，就万事大吉了。这是不行的，这种想法不实际。\"邓小平在这里重点强调的是( )。",
+      "options": {
+        "A": "香港必须驻军",
+        "B": "\"一国两制\"是因香港问题提出的，可以搞一点特殊",
+        "C": "香港是中央管理下的特别行政区，中央对香港拥有全面管治权",
+        "D": "必须确保香港地区的稳定和繁荣"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 36,
+      "type": "single",
+      "section": "单选题",
+      "stem": "邓小平提出的\"三个有利于\"是判断我们一切工作是非得失的根本标准。其中( )是首要的也是最根本的一条。",
+      "options": {
+        "A": "是否有利于提高人民生活水平",
+        "B": "是否有利于增强社会主义国家的综合国力",
+        "C": "是否有利于发展社会主义社会的生产力",
+        "D": "是否有利于满足人民精神文化需求"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 37,
+      "type": "single",
+      "section": "单选题",
+      "stem": "党在社会主义初级阶段的基本路线中，\"以经济建设为中心\"回答了( )问题。",
+      "options": {
+        "A": "解放和发展生产力的经济保证",
+        "B": "社会主义的根本任务",
+        "C": "解放和发展生产力的政治保证",
+        "D": "社会主义的发展动力和外部条件"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 38,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1987年，党的十三大确认了( )是当今世界的两大主题这一深刻论断。",
+      "options": {
+        "A": "稳定与发展",
+        "B": "战争与冲突",
+        "C": "和平与发展",
+        "D": "和平与稳定"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 39,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1978年3月，邓小平在全国科学大会上指出:\"四个现代化，关键是( )的现代化。",
+      "options": {
+        "A": "工业",
+        "B": "国防",
+        "C": "科学技术",
+        "D": "农业"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 40,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "关于中国农业的长远发展战略，邓小平提出了两个飞跃的思想，分别是( )。",
+      "options": {
+        "A": "发展适度规模经营，发展集体经济",
+        "B": "废除人民公社，实行家庭联产承包为主的责任制",
+        "C": "推动区域产业结构调整和经济发展方式转变",
+        "D": "建立农村集体经营性建设用地制度"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 41,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "1992年，邓小平在南方谈话中指出:\"改革开放迈不开步子，不敢闯，说来说去就是怕资本主义的东西多了，走了资本主义道路。要害是姓'资'还是姓'社'的问题。\"因此，判断改革和各方面工作是非得失的标准有( )。",
+      "options": {
+        "A": "是否有利于提高人民生活水平",
+        "B": "是否有利于坚持和加强党的全面领导",
+        "C": "是否有利于发展社会主义社会的生产力",
+        "D": "是否有利于增强社会主义国家的综合国力"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 42,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "在推进经济体制改革的进程中，邓小平提出社会主义也可以搞市场经济的思想，创立了社会主义市场经济理论。邓小平的社会主义市场经济理论( )。",
+      "options": {
+        "A": "标志着关于社会主义本质和社会主义发展道路理论的统一与创新",
+        "B": "是中国特色社会主义政治经济学的重要组成部分",
+        "C": "为社会主义市场经济体制改革目标的确立和中国特色社会主义经济建设提供了指南",
+        "D": "实现了马克思主义政治经济学的重大创新"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 43,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "坚持解放思想、实事求是为改革开放提供了( )的理论指导，开辟了马克思主义新境界。",
+      "options": {
+        "A": "调动积极性",
+        "B": "把握规律性",
+        "C": "富于创新性",
+        "D": "体现时代性"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 44,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "1992年，邓小平在南方谈话中明确指出:\"计划多一点还是市场多一点，不是社会主义与资本主义的本质区别。计划经济不等于社会主义，资本主义也有计划;市场经济不等于资本主义，社会主义也有市场。计划和市场都是经济手段。\"这一精辟论述( )。",
+      "options": {
+        "A": "从理论上突破了计划经济和市场经济是制度属性的观念",
+        "B": "从根本上解除了把计划经济和市场经济看做属于社会基本制度范畴的思想束缚",
+        "C": "标志着邓小平的社会主义市场经济理论的形成",
+        "D": "标志着社会主义市场经济体制的确立"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 45,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "坚持解放思想、实事求是的思想路线，解决了一系列重大理论和实践问题，包括( )。",
+      "options": {
+        "A": "破除了僵化的社会主义模式观念，坚持走自己的路",
+        "B": "破除了在改革开放进程中离开发展生产力抽象谈论姓\"社\"姓\"资\"的思维定势",
+        "C": "有力推动和保证了拨乱反正的进行",
+        "D": "一切从社会主义初级阶段的实际出发"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 46,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "坚持对外开放这一基本国策的依据有( )。",
+      "options": {
+        "A": "它是为了适应社会主义现代化建设的需要",
+        "B": "它是对中国停滞落后的历史教训深刻总结的结果",
+        "C": "它是对当代世界经济、科技发展和国际形势敏锐观察的结果",
+        "D": "它是为了借鉴和吸收人类文明的一切优秀成果"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 47,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "\"一国两制\"伟大构想( )。",
+      "options": {
+        "A": "把和平共处的原则用之于解决一个国家的统一问题",
+        "B": "既体现了坚持祖国统一、维护国家主权的原则性，又体现了照顾历史实际和现实可能的灵活性",
+        "C": "是中国的一个伟大创举",
+        "D": "是对马克思主义国家学说的创造性发展"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 48,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "邓小平回答了\"什么是社会主义、怎样建设社会主义\"这一重大问题意味着( )。",
+      "options": {
+        "A": "我们已经完全掌握了对社会主义的认识",
+        "B": "提出了新的世界观和方法论",
+        "C": "对建设有中国特色社会主义有重大的实践指导意义",
+        "D": "继承、丰富和发展了马克思列宁主义、毛泽东思想"
+      },
+      "answer": [
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 49,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "关于邓小平理论的历史地位，下列说法正确的是( )。",
+      "options": {
+        "A": "科学回答了建设中国特色社会主义的一系列基本问题，成功开创了中国特色社会主义",
+        "B": "是指导中国人民建设中国特色社会主义、保证中国在改革开放中实现国家繁荣富强和人民共同富裕的系统的科学理论",
+        "C": "在邓小平理论指导下，改革开放后的中国迎来了思想的解放、经济的发展、政治的昌明、教育的勃兴、文艺的繁荣、科学的春天",
+        "D": "是指引中国共产党和国家新世纪伟大进军的行动指南"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 50,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "我国实行的对外开放包括( )。",
+      "options": {
+        "A": "科技、教育、文化等领域的开放",
+        "B": "对发达国家的开放",
+        "C": "对发展中国家的开放",
+        "D": "经济领域的开放"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 51,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "邓小平指出:\"我想有一点最重要，就是任何大党、中党、小党，都要相互尊重对方的选择和经验，对别的党、别的国家的事情不应该随便指手划脚。\"因此，我国坚持以( )原则处理同各国共产党和其他政党的关系。",
+      "options": {
+        "A": "互不干涉内部事务",
+        "B": "完全平等",
+        "C": "互相尊重",
+        "D": "独立自主"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 52,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "邓小平主张，坚持在和平共处五项原则的基础上，建立( )的国际新秩序。",
+      "options": {
+        "A": "和平",
+        "B": "稳定",
+        "C": "合理",
+        "D": "公正"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 53,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "精神文明建设在\"三位一体\"的总体布局中的战略地位，决定了它必须是( )的精神文明建设。",
+      "options": {
+        "A": "全面建设小康社会",
+        "B": "促进全面改革和实行对外开放",
+        "C": "坚持四项基本原则",
+        "D": "推动社会主义现代化"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 54,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "党的基层组织是党的全部工作和战斗力的基础。( )是组织建设的重要问题。",
+      "options": {
+        "A": "培养和选拔德才兼备的领导干部",
+        "B": "加强和改进党的基层组织建设",
+        "C": "坚持和健全民主集中制",
+        "D": "纵深推进党风廉政建设"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 55,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "1992年，邓小平在南方谈话中对社会主义本质作了总结性理论概括:\"社会主义的本质，是解放生产力，发展生产力，消灭剥削，消除两极分化，最终达到共同富裕。\"这一论断的意义在于( )。",
+      "options": {
+        "A": "廓清了不合乎时代进步和社会发展规律的模糊观念",
+        "B": "反映了人民的利益和时代的要求",
+        "C": "把对社会主义的认识提高到新的科学水平",
+        "D": "摆脱了长期以来拘泥于具体模式而忽略社会主义本质的错误倾向"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 56,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "邓小平提出，科学技术是第一生产力。关于科学技术的论述，以下说法正确的是( )。",
+      "options": {
+        "A": "邓小平关于\"科学技术是第一生产力\"的重大论断，反映了科学技术在当代发展的新形势和对我国现代化建设的新要求",
+        "B": "科学技术是社会发展的决定性力量和社会形态更替的根本标志",
+        "C": "四个现代化，关键是科学技术的现代化",
+        "D": "发展生产力离不开科学技术"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 57,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "香港、澳门相继回归祖国对于解决台湾问题的示范作用是( )。",
+      "options": {
+        "A": "标志着中国人民在完成祖国统一大业的道路上取得了重要进展",
+        "B": "表明中国人民实现祖国统一的坚强意志和决心",
+        "C": "表现中国共产党治国理政和处理国际关系的卓越能力",
+        "D": "和平统一是实现两岸统一的唯一方式"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 58,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "坚持解放思想和实事求是的统一，要注意克服( )，掌握唯物辩证法，按客观规律办事。",
+      "options": {
+        "A": "盲目性",
+        "B": "片面性",
+        "C": "绝对化",
+        "D": "主观主义"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 59,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "属于邓小平理论中\"两手抓\"思想的是( )。",
+      "options": {
+        "A": "\"一手抓物质文明，一手抓精神文明\"",
+        "B": "\"一手抓生态文明，一手抓经济建设\"",
+        "C": "\"一手抓建设，一手抓法制\"",
+        "D": "\"一手抓改革开放，一手抓惩治腐败\""
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 60,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "社会主义初级阶段的科学含义是( )。",
+      "options": {
+        "A": "初级阶段的社会主义即高级的新民主主义社会",
+        "B": "初级阶段的社会主义是过渡时期的社会",
+        "C": "我国社会已经是社会主义社会",
+        "D": "我国的社会主义社会还处在初级阶段"
+      },
+      "answer": [
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 61,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "1979年3月，邓小平在党的理论工作务虚会上发表讲话。他指出，必须在思想上政治上坚持( )这四项基本原则。",
+      "options": {
+        "A": "社会主义道路",
+        "B": "共产党的领导",
+        "C": "无产阶级专政",
+        "D": "马列主义毛泽东思想"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 62,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "对社会主义市场经济体制认识正确的有( )。",
+      "options": {
+        "A": "它是同社会主义基本制度结合在一起的市场经济体制",
+        "B": "它在所有制结构上，以公有制为主体、多种所有制经济共同发展",
+        "C": "它是与资本主义市场经济体制毫无共同点的经济体制",
+        "D": "它是只运用市场调节手段的经济体制"
+      },
+      "answer": [
+        "A",
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 63,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "邓小平开创性地提出了社会主义本质、( )等一系列具有浓厚中国特色的新概念新范畴，建构了中国特色社会主义理论的基本框架。",
+      "options": {
+        "A": "改革开放",
+        "B": "\"一国两制\"",
+        "C": "党的基本路线",
+        "D": "社会主义初级阶段"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 64,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "坚持反腐败斗争，是密切党同人民联系的重大问题。要充分认识这个斗争的( )，把反腐败斗争摆在党风建设的突出位置。",
+      "options": {
+        "A": "长期性",
+        "B": "紧迫性",
+        "C": "反复性",
+        "D": "艰巨性"
+      },
+      "answer": [
+        "A",
+        "B",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 65,
+      "type": "single",
+      "section": "判断题",
+      "stem": "为了更好地实现现代化发展战略，邓小平提出了\"螺旋式\"发展的思想，要求抓住机遇，加快发展。(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 66,
+      "type": "single",
+      "section": "判断题",
+      "stem": "我国社会主义的初级阶段，泛指任何国家进入社会主义都会经历的起始阶段。(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 67,
+      "type": "single",
+      "section": "判断题",
+      "stem": "社会主义的根本任务是发展先进文化，党和国家的工作重点是文化建设，这是党对我国社会主义建设经验教训和社会主要矛盾进行科学分析得出的最重要的结论。(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 68,
+      "type": "single",
+      "section": "判断题",
+      "stem": "邓小平强调:\"在改革中，我们始终坚持两条根本原则，一是以社会主义公有制经济为主体，一是实现共产主义。\"(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 69,
+      "type": "single",
+      "section": "判断题",
+      "stem": "国家必须统一，任何制造\"两个中国\"\"一国两府\"\"一中一台\"\"台湾独立\"的图谋都是包括台湾人民在内的全体中国人民坚决反对的。(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 70,
+      "type": "single",
+      "section": "判断题",
+      "stem": "中国主张国与国之间通过协商和平解决彼此的纠纷和争端，不应诉诸武力或以武力相威胁，更不能恃强凌弱，侵略、欺负和颠覆别的国家。(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 71,
+      "type": "single",
+      "section": "判断题",
+      "stem": "开放也是改革，对外开放是建设中国特色社会主义的一项基本国策，和改革一起成为新时期最鲜明的特征。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 72,
+      "type": "single",
+      "section": "判断题",
+      "stem": "要坚持和健全民主集中制，加强和改进党的基层组织建设，按照\"革命化、年轻化、知识化、专业化\"的方针培养和选拔德才兼备的领导干部。(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 73,
+      "type": "single",
+      "section": "判断题",
+      "stem": "关于地区的\"先富\"和\"共富\"，邓小平提出\"两个大局\"思想，即沿海先发展起来，从而带动内地更好地发展，这是一个事关大局的问题。反过来，发展到一定的时候，又要求沿海拿出更多力量来帮助内地发展，这也是个大局。(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 74,
+      "type": "single",
+      "section": "判断题",
+      "stem": "要完善党内监督制度，把党内监督同群众监督、舆论监督、民主党派和无党派人士的监督结合起来，把自上而下和自下而上的监督结合起来，逐步形成强有力的监督体系。(  )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    }
+  ],
+  "ignored_summary": {}
+}

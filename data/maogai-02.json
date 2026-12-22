@@ -1,0 +1,1120 @@
+{
+  "title": "毛概·第一章测试题",
+  "source_file": "第一章.txt",
+  "questions": [
+    {
+      "id": 1,
+      "type": "single",
+      "section": "单选题",
+      "stem": "下列关于毛泽东和毛泽东思想的评价正确的是( )。",
+      "options": {
+        "A": "毛泽东晚年的错误同经过长期历史检验形成科学理论的毛泽东思想不能区别开来",
+        "B": "毛泽东终其一生为党和国家立下丰功伟绩，不应该谈论其过失",
+        "C": "毛泽东思想是被实践证明了的关于中国革命和建设的正确的理论原则和经验总结",
+        "D": "毛泽东晚年的错误足以否定他所建立的功绩"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 2,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东提出经济工作和其他一切工作的生命线是( )。",
+      "options": {
+        "A": "思想政治工作",
+        "B": "统一战线工作",
+        "C": "武装斗争",
+        "D": "人民民主专政"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 3,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东思想初步形成于( )。",
+      "options": {
+        "A": "土地革命战争时期",
+        "B": "新中国成立后",
+        "C": "抗日战争时期",
+        "D": "解放战争时期"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 4,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东思想初步形成的主要标志是( )。",
+      "options": {
+        "A": "提出并深入阐述农村包围城市、武装夺取政权的思想",
+        "B": "革命统一战线政策的制定",
+        "C": "政策和策略的理论的提出",
+        "D": "社会主义革命和建设理论的提出"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 5,
+      "type": "single",
+      "section": "单选题",
+      "stem": "大革命时期，毛泽东以马克思列宁主义为指导，深入实际调查研究，在《中国社会各阶级的分析》《湖南农民运动考察报告》等著作中，分析了中国社会各阶级在革命中的地位和作用，明确指出( )。",
+      "options": {
+        "A": "新民主主义革命的总路线",
+        "B": "无产阶级领导农民斗争的极端重要性",
+        "C": "把党的工作重点由城市转入农村",
+        "D": "枪杆子里面出政权"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 6,
+      "type": "single",
+      "section": "单选题",
+      "stem": "群众路线，就是一切为了群众，一切依靠群众，从群众中来，到群众中去。这是党的( )。",
+      "options": {
+        "A": "根本工作路线",
+        "B": "根本思想路线",
+        "C": "根本制度保证",
+        "D": "根本政治原则"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 7,
+      "type": "single",
+      "section": "单选题",
+      "stem": "中国共产党区别于其他一切政党的根本标志是( )。",
+      "options": {
+        "A": "坚持理论联系实际的优良作风",
+        "B": "实事求是",
+        "C": "全心全意为人民服务",
+        "D": "独立自主"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 8,
+      "type": "single",
+      "section": "单选题",
+      "stem": "1927年9月至10月，毛泽东领导秋收起义的部队完成( )，由此开始改变了起义军中旧军队的习气和不良作风，从组织上确立了党对军队的领导，是建设无产阶级领导的新型人民军队的重要开端。",
+      "options": {
+        "A": "八七会议",
+        "B": "战略转移",
+        "C": "四渡赤水",
+        "D": "\"三湾改编\""
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 9,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东思想形成和发展时期，时代的主题是( )。",
+      "options": {
+        "A": "战争与革命",
+        "B": "和平与发展",
+        "C": "竞争与垄断",
+        "D": "多极化与全球化"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 10,
+      "type": "single",
+      "section": "单选题",
+      "stem": "下列著作中，属于体现毛泽东思想走向成熟阶段的著作是( )。",
+      "options": {
+        "A": "《中国革命和中国共产党》",
+        "B": "《论十大关系》",
+        "C": "《论人民民主专政》",
+        "D": "《反对本本主义》"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 11,
+      "type": "single",
+      "section": "单选题",
+      "stem": "群众路线本质上体现的是马克思主义关于( )这一基本原理。",
+      "options": {
+        "A": "人民群众是社会发展的动力",
+        "B": "人民群众是社会的首创者",
+        "C": "人民群众是历史的创造者",
+        "D": "人民群众是社会发展的主体"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 12,
+      "type": "single",
+      "section": "单选题",
+      "stem": "在毛泽东思想的( )阶段，实现了马克思主义与中国革命实践相结合的历史性飞跃。",
+      "options": {
+        "A": "丰富和发展",
+        "B": "成熟",
+        "C": "形成",
+        "D": "萌芽"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 13,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东指出:我们共产党人好比种子，人民好比土地。我们到了一个地方，就要同那里的人民结合起来，在人民中间生根、开花。这体现了中国共产党在工作中始终坚持( )。",
+      "options": {
+        "A": "以人为本",
+        "B": "独立自主",
+        "C": "实事求是",
+        "D": "群众路线"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 14,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东提出的把对人民内部的民主和对敌人的专政互相结合起来就是( )，丰富了马克思列宁主义关于无产阶级专政的学说。",
+      "options": {
+        "A": "军事战略的理论",
+        "B": "政策和策略的理论",
+        "C": "人民民主专政的理论",
+        "D": "党的建设理论"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 15,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东提出了以人民军队为骨干，依靠广大人民群众，建立农村根据地，进行( )的思想。",
+      "options": {
+        "A": "人民战争",
+        "B": "阶级斗争",
+        "C": "运动战",
+        "D": "游击战"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 16,
+      "type": "single",
+      "section": "单选题",
+      "stem": "在毛泽东思想指引下，我们找到了一条( )的道路，确立了社会主义基本制度，实现了中华民族有史以来最为广泛而深刻的社会变革。",
+      "options": {
+        "A": "从新民主主义向社会主义过渡",
+        "B": "从资本主义向社会主义过渡",
+        "C": "从旧民主主义向新民主主义过渡",
+        "D": "从旧民主主义向社会主义过渡"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 17,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东规定的人民军队的唯一宗旨是( )。",
+      "options": {
+        "A": "军民一致、军政一致、官兵一致",
+        "B": "坚持党对军队的绝对领导",
+        "C": "全心全意为人民服务",
+        "D": "打仗、筹款、做群众工作"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 18,
+      "type": "single",
+      "section": "单选题",
+      "stem": "检验党的一切工作的成效，最终要以( )为最高标准。",
+      "options": {
+        "A": "综合国力",
+        "B": "各项工作的顺利开展",
+        "C": "最广大人民根本利益",
+        "D": "党的自身利益"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 19,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东思想走向成熟的主要标志是( )。",
+      "options": {
+        "A": "人民军队建设理论的形成",
+        "B": "人民战争思想的形成",
+        "C": "农村包围城市、武装夺取政权革命道路理论的形成",
+        "D": "系统阐述了新民主主义革命理论"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 20,
+      "type": "single",
+      "section": "单选题",
+      "stem": "习近平总书记在纪念毛泽东同志诞辰120周年座谈会上的讲话中指出:\"( )，是马克思主义的根本观点，是中国共产党人认识世界、改造世界的根本要求，是我们党的基本思想方法、工作方法、领导方法。\"",
+      "options": {
+        "A": "群众路线",
+        "B": "实事求是",
+        "C": "统一战线",
+        "D": "武装斗争"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 21,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东思想是被实践证明了的关于( )的正确的理论原则和经验总结。",
+      "options": {
+        "A": "中国建设和改革",
+        "B": "中国革命和建设",
+        "C": "中国革命、建设和改革",
+        "D": "中国革命和改革"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 22,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )确定了实行土地革命和武装起义的方针。",
+      "options": {
+        "A": "古田会议",
+        "B": "遵义会议",
+        "C": "八七会议",
+        "D": "瓦窑堡会议"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 23,
+      "type": "single",
+      "section": "单选题",
+      "stem": "中国共产党领导人民进行革命和建设的成功实践是毛泽东思想形成和发展的( )。",
+      "options": {
+        "A": "实践基础",
+        "B": "思想基础",
+        "C": "理论基础",
+        "D": "时代条件"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 24,
+      "type": "single",
+      "section": "单选题",
+      "stem": "中国的武装斗争，是无产阶级领导的以( )为主体的革命战争。",
+      "options": {
+        "A": "学生",
+        "B": "农民",
+        "C": "知识分子",
+        "D": "工人"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 25,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东思想的主要内容有( )。①新民主主义革命理论②社会主义革命和社会主义建设理论③革命军队建设和军事战略的理论④政策和策略的理论⑤思想政治工作和文化工作的理论⑥党的建设理论⑦社会主义根本任务和发展战略理论⑧社会主义初级阶段理论",
+      "options": {
+        "A": "①②④⑤⑥⑦",
+        "B": "①②③④⑦⑧",
+        "C": "①②③④⑥⑦",
+        "D": "①②③④⑤⑥"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 26,
+      "type": "single",
+      "section": "单选题",
+      "stem": "坚持独立自主是中国共产党百年奋斗的十大历史经验之一。独立自主是( )。",
+      "options": {
+        "A": "中国共产党的最大政治优势",
+        "B": "中国共产党区别于其他政党的显著标志",
+        "C": "我们党从中国实际出发、依靠党和人民力量进行革命、建设、改革的必然结论",
+        "D": "一个国家、一个民族发展进步的不竭动力"
+      },
+      "answer": [
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 27,
+      "type": "single",
+      "section": "单选题",
+      "stem": "新民主主义革命理论指出，在同资产阶级结成统一战线时，要保持无产阶级的独立性，实行( )的政策。",
+      "options": {
+        "A": "又联合又斗争",
+        "B": "又团结又斗争、以斗争求团结",
+        "C": "武装斗争",
+        "D": "又支持又打击"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 28,
+      "type": "single",
+      "section": "单选题",
+      "stem": "毛泽东思想的精髓是( )。",
+      "options": {
+        "A": "实事求是",
+        "B": "独立自主",
+        "C": "自我革命",
+        "D": "艰苦奋斗"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 29,
+      "type": "single",
+      "section": "单选题",
+      "stem": "在中国共产党的历史上，把毛泽东思想确立为党必须长期坚持的指导思想并首次写入党章的会议是( )。",
+      "options": {
+        "A": "瓦窑堡会议",
+        "B": "遵义会议",
+        "C": "党的六届六中全会",
+        "D": "党的七大"
+      },
+      "answer": [
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 30,
+      "type": "single",
+      "section": "单选题",
+      "stem": "( )是中华民族的优良传统，是中国共产党、中华人民共和国立党立国的重要原则。",
+      "options": {
+        "A": "独立自主",
+        "B": "武装斗争",
+        "C": "群众路线",
+        "D": "理论联系实际"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 31,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "关于毛泽东思想的话语表达，说法正确的有( )。",
+      "options": {
+        "A": "在表达方式上具有鲜明的民族特色",
+        "B": "为广大人民群众所喜闻乐见",
+        "C": "做到了理论的通俗化，以通俗的言语解释深刻道理",
+        "D": "主张马克思主义一定要\"和民族的特点相结合，经过一定的民族形式\"表现出来"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 32,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "解放战争和新中国成立以后，以毛泽东同志为主要代表的中国共产党人进一步提出了( )，并对开辟适合中国国情的社会主义建设道路进行了艰辛探索。",
+      "options": {
+        "A": "人民民主专政理论",
+        "B": "社会主义改造理论",
+        "C": "正确处理人民内部矛盾的理论",
+        "D": "根据地建设理论"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 33,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "实事求是，是( )。",
+      "options": {
+        "A": "马克思主义的根本观点",
+        "B": "中国共产党人认识世界、改造世界的根本要求",
+        "C": "毛泽东思想的基本点",
+        "D": "中国共产党的思想路线"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 34,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "群众路线是( )。",
+      "options": {
+        "A": "我们党的生命线",
+        "B": "教育和引导群众的路线",
+        "C": "我们党永葆青春活力和战斗力的重要传家宝",
+        "D": "我们党的根本工作路线"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 35,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "对\"实事求是\"表述正确的是( )。",
+      "options": {
+        "A": "就要不断推进实践基础上的理论创新",
+        "B": "就要深入实际了解事物的本来面貌，把握事物内在必然联系，按照客观规律办事",
+        "C": "就要清醒认识和正确把握我国基本国情",
+        "D": "是我们党的基本思想方法、工作方法、领导方法"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 36,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "全心全意为人民服务，是我们党( )。",
+      "options": {
+        "A": "区别于其他一切政党的根本标志",
+        "B": "全部理论和实践的立足点",
+        "C": "一切行动的根本落脚点",
+        "D": "一切行动的根本出发点"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 37,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "毛泽东思想的活的灵魂三个基本方面是( )。",
+      "options": {
+        "A": "实事求是",
+        "B": "群众路线",
+        "C": "独立自主",
+        "D": "党的建设"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 38,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "怎样科学评价毛泽东和毛泽东思想的问题，关系到怎样看待党百年奋斗和前进的历史，关系到党的团结、国家的安定，也关系到党和国家未来的发展前途。下列关于毛泽东思想的评价正确的有( )。",
+      "options": {
+        "A": "是马克思主义中国化时代化第一次历史性飞跃的理论成果",
+        "B": "是我们全党、全军、全国各族人民的最宝贵的精神财富",
+        "C": "为中国特色社会主义理论体系的形成奠定了理论基础",
+        "D": "是党必须长期坚持的指导思想"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 39,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "第一次国内革命战争时期，毛泽东以马克思列宁主义为指导，深入实际调查研究，在( )等著作中，分析了中国社会各阶级在革命中的地位和作用，强调无产阶级领导农民斗争在推翻反动政权、建立人民革命政权中的重大作用。",
+      "options": {
+        "A": "《论人民民主专政》",
+        "B": "《论十大关系》",
+        "C": "《湖南农民运动考察报告》",
+        "D": "《中国社会各阶级的分析》"
+      },
+      "answer": [
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 40,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "在毛泽东思想的成熟时期，毛泽东详细论述了( )的基本规律和内在联系，为新民主主义革命的胜利找到了正确方法。",
+      "options": {
+        "A": "实事求是",
+        "B": "武装斗争",
+        "C": "统一战线",
+        "D": "党的建设"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 41,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "毛泽东在( )等著作中，提出并深入阐述了农村包围城市、武装夺取政权的思想，标志着毛泽东思想的初步形成。",
+      "options": {
+        "A": "《反对本本主义》",
+        "B": "《中国的红色政权为什么能够存在?》",
+        "C": "《井冈山的斗争》",
+        "D": "《星星之火，可以燎原》"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 42,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "毛泽东思想的历史地位主要表现在它是( )。",
+      "options": {
+        "A": "中国革命和建设的科学指南",
+        "B": "中国共产党和中国人民宝贵的精神财富",
+        "C": "马克思主义中国化时代化的第一个重大理论成果",
+        "D": "中国特色社会主义理论体系的开篇之作"
+      },
+      "answer": [
+        "A",
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 43,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "毛泽东思想作为马克思主义中国化时代化第一次历史性飞跃的理论成果，它( )。",
+      "options": {
+        "A": "是被实践证明了的关于中国革命和建设的正确的理论原则和经验总结",
+        "B": "是毛泽东个人思想与实践的总结",
+        "C": "中国共产党集体智慧的结晶",
+        "D": "以独创性的理论丰富和发展了马克思列宁主义"
+      },
+      "answer": [
+        "A",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 44,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "新民主主义革命理论中，认为中国资产阶级有两个部分，分别是( )。",
+      "options": {
+        "A": "依附于帝国主义的民族资产阶级",
+        "B": "既有革命要求又有动摇性的民族资产阶级",
+        "C": "依附于帝国主义的大资产阶级",
+        "D": "既有革命要求又有动摇性的大资产阶级"
+      },
+      "answer": [
+        "B",
+        "C"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 45,
+      "type": "multiple",
+      "section": "多选题",
+      "stem": "毛泽东思想是在我国( )的实践过程中，在总结我国革命和建设正反两方面历史经验的基础上，逐步形成和发展起来的。",
+      "options": {
+        "A": "社会主义改革",
+        "B": "新民主主义革命",
+        "C": "社会主义革命",
+        "D": "社会主义建设"
+      },
+      "answer": [
+        "B",
+        "C",
+        "D"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 46,
+      "type": "single",
+      "section": "判断题",
+      "stem": "毛泽东思想的活的灵魂有三个方面，即实事求是、群众路线、党的建设。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 47,
+      "type": "single",
+      "section": "判断题",
+      "stem": "坚持群众路线，就要坚持人民是推动历史发展的根本力量。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 48,
+      "type": "single",
+      "section": "判断题",
+      "stem": "党的八大把毛泽东思想确立为党必须长期坚持的指导思想。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 49,
+      "type": "single",
+      "section": "判断题",
+      "stem": "毛泽东对适合中国国情的社会主义道路进行了艰辛探索，取得了独创性理论成果和巨大成就，为在新的历史时期开创中国特色社会主义提供了宝贵经验、理论准备、物质基础。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 50,
+      "type": "single",
+      "section": "判断题",
+      "stem": "毛泽东思想为中国特色社会主义理论体系的形成奠定了理论基础，尤其是毛泽东思想关于社会主义建设的理论，为开创和发展中国特色社会主义作了重要的理论准备。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 51,
+      "type": "single",
+      "section": "判断题",
+      "stem": "中国的武装斗争，是无产阶级领导的以工人为主体的革命战争。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 52,
+      "type": "single",
+      "section": "判断题",
+      "stem": "没有中国革命和建设的丰富实践，没有对中国革命和建设经验的深刻总结，就不可能有毛泽东思想。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "A"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 53,
+      "type": "single",
+      "section": "判断题",
+      "stem": "统一战线，是毛泽东思想活的灵魂之一。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 54,
+      "type": "single",
+      "section": "判断题",
+      "stem": "毛泽东系统阐述新民主主义革命理论，实现了马克思主义与中国革命实践相结合的历史性飞跃，标志着毛泽东思想的初步形成。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    },
+    {
+      "id": 55,
+      "type": "single",
+      "section": "判断题",
+      "stem": "毛泽东思想是毛泽东个人理论和学说的总和。( )",
+      "options": {
+        "A": "对",
+        "B": "错"
+      },
+      "answer": [
+        "B"
+      ],
+      "accepted": [],
+      "tolerant": false,
+      "low_confidence": false,
+      "note": null,
+      "source": "rule"
+    }
+  ],
+  "ignored_summary": {}
+}
