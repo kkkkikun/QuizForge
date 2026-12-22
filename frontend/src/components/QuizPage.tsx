@@ -5,6 +5,7 @@ import type { AnswerMap, FilterMode, Question, Quiz } from '../types';
 import { collectWrongQuestions } from '../lib/grading';
 import Dashboard from './Dashboard';
 import PracticeSession from './PracticeSession';
+import ScrollPractice from './ScrollPractice';
 import ExamSession from './ExamSession';
 import ExamResult from './ExamResult';
 import ExamSetupView from './ExamSetupView';
@@ -44,7 +45,7 @@ export default function QuizPage() {
     return () => { alive = false; };
   }, [id]);
 
-  const [activeState, setActiveState] = useState<'dashboard' | 'session' | 'examSetup' | 'exam' | 'examResult'>('dashboard');
+  const [activeState, setActiveState] = useState<'dashboard' | 'session' | 'scroll' | 'examSetup' | 'exam' | 'examResult'>('dashboard');
   const [examQuestions, setExamQuestions] = useState<Question[]>([]);
   const [examDuration, setExamDuration] = useState(20);
   const [examAnswers, setExamAnswers] = useState<AnswerMap>({});
@@ -120,6 +121,10 @@ export default function QuizPage() {
     setCurrentIndex(idx !== -1 ? idx : 0);
     setActiveState('session');
   };
+  const handleStartScroll = () => {
+    setQuestionsList(computeList(filterMode));
+    setActiveState('scroll');
+  };
 
   const handleExport = () => {
     const payload = {
@@ -178,6 +183,7 @@ export default function QuizPage() {
             questions={QUESTIONS}
             userAnswers={userAnswers}
             onStartPractice={handleStartPractice}
+            onStartScroll={handleStartScroll}
             onStartExam={() => setActiveState('examSetup')}
             onClearAnswers={handleClearAnswers}
             onExport={handleExport}
@@ -189,6 +195,16 @@ export default function QuizPage() {
           <PracticeSession
             questionsList={questionsList}
             initialIndex={currentIndex}
+            userAnswers={userAnswers}
+            quizId={quiz.id}
+            quizTitle={quiz.title}
+            onAnswer={handleAnswer}
+            onExit={() => setActiveState('dashboard')}
+            onRedo={handleClearOne}
+          />
+        ) : activeState === 'scroll' ? (
+          <ScrollPractice
+            questionsList={questionsList}
             userAnswers={userAnswers}
             quizId={quiz.id}
             quizTitle={quiz.title}

@@ -1,4 +1,4 @@
-import { render, screen } from '@testing-library/react';
+import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { MemoryRouter, Routes, Route } from 'react-router-dom';
 import QuizPage from './QuizPage';
@@ -76,5 +76,27 @@ describe('localStorage 恢复', () => {
     renderQuiz('db');
     // 恢复失败时这里会渲染「答对 0，答错 0」，findByText 超时即测试失败
     expect(await screen.findByText('答对 1，答错 0')).toBeInTheDocument();
+  });
+});
+
+describe('整卷滚动模式', () => {
+  it('一次性显示全部题目，原位作答并同步进度', async () => {
+    renderQuiz('db');
+    await screen.findByRole('button', { name: /整卷滚动模式/ });
+    await userEvent.click(screen.getByRole('button', { name: /整卷滚动模式/ }));
+
+    expect(await screen.findByText('数据库技术的核心是')).toBeInTheDocument();
+    expect(screen.getByText('数据库系统阶段相比文件系统阶段，不具备的特点是')).toBeInTheDocument();
+    expect(screen.getByText('已答 0 / 48')).toBeInTheDocument();
+
+    const first = document.getElementById('question-1');
+    expect(first).toBeTruthy();
+    await userEvent.click(within(first as HTMLElement).getAllByRole('button', { name: /A\. / })[0]);
+    expect(await screen.findByText('答错了!')).toBeInTheDocument();
+    expect(screen.getByText('已答 1 / 48')).toBeInTheDocument();
+    expect(localStorage.getItem('quizforge-answers-db')).toBeTruthy();
+
+    await userEvent.click(screen.getByRole('button', { name: /返回主页/ }));
+    expect(await screen.findByText('答对 0，答错 1')).toBeInTheDocument();
   });
 });

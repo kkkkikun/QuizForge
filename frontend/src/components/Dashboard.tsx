@@ -1,12 +1,13 @@
 import { useMemo } from 'react';
 import type { AnswerMap, FilterMode, Question } from '../types';
 import { collectWrongQuestions, gradeQuestion, isOptionsType } from '../lib/grading';
-import { BookOpen, ArrowRight, RotateCcw, Download, Upload } from 'lucide-react';
+import { BookOpen, ArrowRight, RotateCcw, Download, Upload, List } from 'lucide-react';
 
 interface DashboardProps {
   questions: Question[];
   userAnswers: AnswerMap;
   onStartPractice: (qId: number) => void;
+  onStartScroll: () => void;
   onStartExam: () => void;
   onClearAnswers: () => void;
   onExport: () => void;
@@ -28,7 +29,7 @@ const progressLabel = (mode: FilterMode) =>
         : mode === 'programming' ? '程序设计进度' : '错题重刷进度';
 
 export default function Dashboard({
-  questions, userAnswers, onStartPractice, onStartExam, onClearAnswers, onExport, onImport, filterMode, onFilterChange,
+  questions, userAnswers, onStartPractice, onStartScroll, onStartExam, onClearAnswers, onExport, onImport, filterMode, onFilterChange,
 }: DashboardProps) {
   const counts = useMemo(() => ({
     all: questions.length,
@@ -130,6 +131,15 @@ export default function Dashboard({
             className="w-full py-3.5 px-6 bg-blue-600 hover:bg-blue-700 disabled:opacity-50 disabled:cursor-not-allowed text-white font-semibold text-sm rounded-xl shadow-sm transition-all flex items-center justify-center gap-2 cursor-pointer"
           >
             {isStarted ? '继续刷题' : '开始练习'} <ArrowRight size={16} />
+          </button>
+          <button
+            type="button"
+            onClick={onStartScroll}
+            disabled={stats.total === 0}
+            title="一次性显示当前筛选下的全部题目，向下滚动连续作答"
+            className="w-full py-3 px-6 bg-blue-50 hover:bg-blue-100 disabled:opacity-50 disabled:cursor-not-allowed text-blue-700 border border-blue-200 font-semibold text-sm rounded-xl transition-all flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <List size={16} /> 整卷滚动模式
           </button>
           <button
             type="button"
