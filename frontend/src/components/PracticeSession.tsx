@@ -17,6 +17,8 @@ import MultipleQuestion from './question/MultipleQuestion';
 import BlankQuestion from './question/BlankQuestion';
 import GroupQuestion from './question/GroupQuestion';
 import ProgrammingQuestion from './question/ProgrammingQuestion';
+import EssayQuestion from './question/EssayQuestion';
+import ContentBlocks from './question/ContentBlocks';
 
 interface PracticeSessionProps {
   questionsList: Question[];
@@ -30,7 +32,7 @@ interface PracticeSessionProps {
 }
 
 const typeBadge = (t: string) =>
-  t === 'choice' ? '单选题' : t === 'multiple' ? '多选题' : t === 'group' ? '组题' : t === 'programming' ? '程序设计' : '核心填空题';
+  t === 'choice' ? '单选题' : t === 'multiple' ? '多选题' : t === 'group' ? '组题' : t === 'essay' ? '主观题' : t === 'programming' ? '程序设计' : '核心填空题';
 
 export default function PracticeSession({
   questionsList,
@@ -162,6 +164,8 @@ export default function PracticeSession({
             }`}>
               {activeQuestion.type === 'programming' ? (
                 <><CheckCircle2 size={13} /> 已查看参考代码</>
+              ) : activeQuestion.type === 'essay' ? (
+                <><CheckCircle2 size={13} /> 已查看参考答案</>
               ) : isCorrect ? (
                 <><CheckCircle2 size={13} /> 答对了!</>
               ) : (
@@ -172,9 +176,17 @@ export default function PracticeSession({
         </div>
 
         {/* Stem */}
-        <h2 className="text-base md:text-lg font-bold text-slate-900 leading-relaxed font-sans whitespace-pre-wrap">
-          {renderQuestionStem(activeQuestion.question, activeQuestion.type, isAnswered)}
-        </h2>
+        {activeQuestion.questionBlocks && activeQuestion.questionBlocks.length > 0 ? (
+          <ContentBlocks
+            blocks={activeQuestion.questionBlocks}
+            imageAlt="题目配图"
+            className="space-y-3 text-base md:text-lg font-bold text-slate-900 leading-relaxed font-sans"
+          />
+        ) : (
+          <h2 className="text-base md:text-lg font-bold text-slate-900 leading-relaxed font-sans whitespace-pre-wrap">
+            {renderQuestionStem(activeQuestion.question, activeQuestion.type, isAnswered)}
+          </h2>
+        )}
 
         {/* 题目配图 */}
         {activeQuestion.images && activeQuestion.images.length > 0 && (
@@ -217,6 +229,13 @@ export default function PracticeSession({
             savedAnswer={savedAnswer}
             onAnswer={(v) => onAnswer(qId, v)}
             onRedo={() => onRedo?.(qId)}
+          />
+        ) : activeQuestion.type === 'essay' ? (
+          <EssayQuestion
+            key={qId}
+            question={activeQuestion}
+            isAnswered={isAnswered}
+            onAnswer={(v) => onAnswer(qId, v)}
           />
         ) : activeQuestion.type === 'programming' ? (
           <ProgrammingQuestion

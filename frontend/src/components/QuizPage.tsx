@@ -61,11 +61,12 @@ export default function QuizPage() {
   const computeList = (mode: FilterMode): Question[] => {
     if (mode === 'choice') return QUESTIONS.filter(q => q.type === 'choice' || q.type === 'multiple' || q.type === 'group');
     if (mode === 'blank') return QUESTIONS.filter(q => q.type === 'blank');
+    if (mode === 'essay') return QUESTIONS.filter(q => q.type === 'essay');
     if (mode === 'programming') return QUESTIONS.filter(q => q.type === 'programming');
     if (mode === 'wrong') return collectWrongQuestions(QUESTIONS, userAnswers);
     return QUESTIONS;
   };
-  const examPool = QUESTIONS.filter(q => q.type !== 'programming');
+  const examPool = QUESTIONS.filter(q => q.type !== 'programming' && q.type !== 'essay');
 
   if (quiz === null) {
     return (

@@ -9,6 +9,8 @@ import MultipleQuestion from './question/MultipleQuestion';
 import BlankQuestion from './question/BlankQuestion';
 import GroupQuestion from './question/GroupQuestion';
 import ProgrammingQuestion from './question/ProgrammingQuestion';
+import EssayQuestion from './question/EssayQuestion';
+import ContentBlocks from './question/ContentBlocks';
 
 interface ScrollPracticeProps {
   questionsList: Question[];
@@ -21,7 +23,7 @@ interface ScrollPracticeProps {
 }
 
 const typeBadge = (t: string) =>
-  t === 'choice' ? '单选题' : t === 'multiple' ? '多选题' : t === 'group' ? '组题' : t === 'programming' ? '程序设计' : '核心填空题';
+  t === 'choice' ? '单选题' : t === 'multiple' ? '多选题' : t === 'group' ? '组题' : t === 'essay' ? '主观题' : t === 'programming' ? '程序设计' : '核心填空题';
 
 export default function ScrollPractice({
   questionsList, userAnswers, quizId, quizTitle, onAnswer, onExit, onRedo,
@@ -94,6 +96,8 @@ export default function ScrollPractice({
                 }`}>
                   {q.type === 'programming' ? (
                     <><CheckCircle2 size={13} /> 已查看参考代码</>
+                  ) : q.type === 'essay' ? (
+                    <><CheckCircle2 size={13} /> 已查看参考答案</>
                   ) : isCorrect ? (
                     <><CheckCircle2 size={13} /> 答对了!</>
                   ) : (
@@ -103,9 +107,17 @@ export default function ScrollPractice({
               )}
             </div>
 
-            <h2 className="text-base md:text-lg font-bold text-slate-900 leading-relaxed font-sans whitespace-pre-wrap">
-              {renderQuestionStem(q.question, q.type, isAnswered)}
-            </h2>
+            {q.questionBlocks && q.questionBlocks.length > 0 ? (
+              <ContentBlocks
+                blocks={q.questionBlocks}
+                imageAlt="题目配图"
+                className="space-y-3 text-base md:text-lg font-bold text-slate-900 leading-relaxed font-sans"
+              />
+            ) : (
+              <h2 className="text-base md:text-lg font-bold text-slate-900 leading-relaxed font-sans whitespace-pre-wrap">
+                {renderQuestionStem(q.question, q.type, isAnswered)}
+              </h2>
+            )}
 
             {q.images && q.images.length > 0 && (
               <div className="space-y-3">
@@ -143,6 +155,12 @@ export default function ScrollPractice({
                 savedAnswer={savedAnswer}
                 onAnswer={(v) => onAnswer(q.id, v)}
                 onRedo={onRedo ? () => onRedo(q.id) : undefined}
+              />
+            ) : q.type === 'essay' ? (
+              <EssayQuestion
+                question={q}
+                isAnswered={isAnswered}
+                onAnswer={(v) => onAnswer(q.id, v)}
               />
             ) : q.type === 'programming' ? (
               <ProgrammingQuestion

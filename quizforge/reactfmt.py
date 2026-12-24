@@ -38,7 +38,7 @@ def is_forwarding_stub(path: str) -> bool:
 _CODE_BLANK_RE = re.compile(r"_{2,}([①-⑩])_{2,}")
 _BLANK_MARK = re.compile(r"_{2,}|＿{2,}|[（(]\s*[)）]|〔\s*〕")
 _TYPE_MAP = {"single": "choice", "multiple": "multiple", "blank": "blank",
-             "group": "group", "programming": "programming"}
+             "group": "group", "programming": "programming", "essay": "essay"}
 
 
 def _inject_code_blanks(stem: str, answers: list[str]) -> str:
@@ -104,6 +104,23 @@ def _explanation(q: Question) -> str:
     return "；".join(parts)
 
 
+def _react_answer_blocks(blocks: list) -> list[dict]:
+    """essay 参考答案块 → React 格式（图片 base64 转 data URI）。"""
+    from .render import _img_data_uri
+
+    out: list[dict] = []
+    for b in blocks:
+        kind = b.get("kind")
+        if kind == "table":
+            out.append({"kind": "table",
+                        "rows": [[str(c) for c in row] for row in (b.get("rows") or [])]})
+        elif kind == "image":
+            out.append({"kind": "image", "src": _img_data_uri(str(b.get("data") or ""))})
+        else:
+            out.append({"kind": "text", "text": str(b.get("text") or "")})
+    return out
+
+
 def to_react_questions(quiz: Quiz) -> list[dict]:
     """Quiz → React Question[] 字典列表。images 转 data URI 供前端直渲染。"""
     from .render import _img_data_uri
@@ -114,6 +131,8 @@ def to_react_questions(quiz: Quiz) -> list[dict]:
         item: dict = {"id": q.id, "type": rtype}
         if q.images:
             item["images"] = [_img_data_uri(b) for b in q.images]
+        if q.stem_blocks:
+            item["questionBlocks"] = _react_answer_blocks(q.stem_blocks)
         if rtype == "group":
             item["question"] = q.stem
             item["answer"] = ""                # group 无单一答案（前端用 subQuestions），占位满足类型
@@ -137,6 +156,11 @@ def to_react_questions(quiz: Quiz) -> list[dict]:
                 ans = _blank_answers(q)
                 item["question"] = _inject_blanks(q.stem, ans)
             item["answer"] = ans
+        elif rtype == "essay":
+            item["question"] = q.stem
+            item["answer"] = "\n".join(str(a) for a in q.answer)
+            if q.answer_blocks:
+                item["answerBlocks"] = _react_answer_blocks(q.answer_blocks)
         elif rtype == "programming":
             item["question"] = q.stem
             item["answer"] = str(q.answer[0]) if q.answer else ""
@@ -213,6 +237,7 @@ def write_quiz_data_dir(quizzes: list[dict], out_dir: str) -> str:
             "choice": sum(1 for x in qs if x["type"] in ("choice", "multiple", "group")),
             "blank": sum(1 for x in qs if x["type"] == "blank"),
             "programming": sum(1 for x in qs if x["type"] == "programming"),
+            "essay": sum(1 for x in qs if x["type"] == "essay"),
         }
         with open(os.path.join(out_dir, f'{q["id"]}.json'), "w", encoding="utf-8") as f:
             json.dump(q, f, ensure_ascii=False, indent=2)
@@ -223,7 +248,7 @@ def write_quiz_data_dir(quizzes: list[dict], out_dir: str) -> str:
         "// 由 quizforge --react-frontend 生成：清单（轻量）+ 各题库独立 JSON 按需加载\n"
         "export interface QuizMeta {\n"
         "  id: string;\n  title: string;\n  questionCount: number;\n"
-        "  choice: number;\n  blank: number;\n  programming: number;\n}\n\n"
+        "  choice: number;\n  blank: number;\n  programming: number;\n  essay: number;\n}\n\n"
         f"export const QUIZZES: QuizMeta[] = {json.dumps(metas, ensure_ascii=False, indent=2)};\n\n"
         "const modules = import.meta.glob<{ default: Quiz }>('./*.json');\n"
         "const cache: Record<string, Quiz> = {};\n\n"

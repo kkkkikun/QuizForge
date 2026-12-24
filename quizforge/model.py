@@ -24,7 +24,7 @@ class Block:
 @dataclass
 class Question:
     id: int
-    type: str = ""                          # single | multiple | blank | group | programming
+    type: str = ""                          # single | multiple | blank | group | programming | essay
     section: str = ""
     stem: str = ""
     options: dict[str, str] | None = None   # blank 题为 None
@@ -37,6 +37,8 @@ class Question:
     sub_questions: list = field(default_factory=list)      # group 题型的子题列表
     num: int | None = None                                 # 文档中的题号（答案 key 区映射用）
     images: list = field(default_factory=list)             # 题目配图（base64，浏览器可渲染格式）
+    stem_blocks: list = field(default_factory=list)        # 题干块（含表格/图片的题干，按顺序渲染）
+    answer_blocks: list = field(default_factory=list)      # essay 参考答案块：text/table/image
 
 
 @dataclass

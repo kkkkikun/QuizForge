@@ -80,6 +80,36 @@ def test_programming_question_to_react():
     assert "核对要点" in r["explanation"]
 
 
+def test_essay_question_with_stem_blocks_to_react():
+    q = Question(8, "essay", "综合计算题", "题干纯文本", None, answer=["参考答案"],
+                 stem_blocks=[
+                     {"kind": "text", "text": "题干文字"},
+                     {"kind": "table", "rows": [["步骤", "操作"], ["1", "POP"]]},
+                 ],
+                 answer_blocks=[{"kind": "text", "text": "参考答案"}])
+    r = to_react_questions(_quiz(q))[0]
+    assert r["questionBlocks"][0] == {"kind": "text", "text": "题干文字"}
+    assert r["questionBlocks"][1] == {"kind": "table", "rows": [["步骤", "操作"], ["1", "POP"]]}
+    assert r["answerBlocks"] == [{"kind": "text", "text": "参考答案"}]
+
+
+def test_essay_question_to_react():
+    q = Question(7, "essay", "综合计算题", "题干\n补充说明", None, answer=["参考答案"],
+                 answer_blocks=[
+                     {"kind": "text", "text": "参考步骤"},
+                     {"kind": "table", "rows": [["状态", "a"], ["0", "1"]]},
+                     {"kind": "image", "data": "iVBORw0KGgoAAAANSUhEUg"},
+                 ])
+    r = to_react_questions(_quiz(q))[0]
+    assert r["type"] == "essay"
+    assert r["question"] == "题干\n补充说明"
+    assert r["answer"] == "参考答案"
+    assert r["answerBlocks"][0] == {"kind": "text", "text": "参考步骤"}
+    assert r["answerBlocks"][1] == {"kind": "table", "rows": [["状态", "a"], ["0", "1"]]}
+    assert r["answerBlocks"][2]["kind"] == "image"
+    assert r["answerBlocks"][2]["src"].startswith("data:image/png;base64,")
+
+
 def test_tags_section_and_llm_source():
     q = Question(5, "single", "选择题", "x", {"A": "1", "B": "2"}, answer=["A"], source="llm")
     r = to_react_questions(_quiz(q))[0]

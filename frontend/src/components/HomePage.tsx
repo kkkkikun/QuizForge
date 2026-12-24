@@ -48,6 +48,7 @@ export default function HomePage() {
               <h2 className="text-lg font-bold text-slate-900">{q.title}</h2>
               <p className="text-xs text-slate-500">
                 共 {q.questionCount} 题 · 选择 {q.choice} · 填空 {q.blank}
+                {q.essay > 0 && <> · 主观 {q.essay}</>}
                 {q.programming > 0 && <> · 程序 {q.programming}</>}
               </p>
             </Link>

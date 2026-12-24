@@ -75,6 +75,16 @@ describe('gradeQuestion 统一判分', () => {
     expect(isOptionsType('programming')).toBe(false);
   });
 
+  it('主观题：查看参考答案记为已完成，未查看不算', () => {
+    const essay: Question = {
+      id: 7, type: 'essay', question: '简述编译阶段', tags: [],
+      answer: '词法分析、语法分析。',
+    };
+    expect(gradeQuestion(essay, undefined)).toBe(false);
+    expect(gradeQuestion(essay, 'viewed')).toBe(true);
+    expect(isOptionsType('essay')).toBe(false);
+  });
+
   it('checkBlankAnswer 空输入判错（冒烟）', () => {
     expect(checkBlankAnswer('', 'x')).toBe(false);
   });

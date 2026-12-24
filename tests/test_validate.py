@@ -56,6 +56,19 @@ def test_programming_question_with_reference_code_valid():
     assert validate_quiz(Quiz(questions=[q])) == []
 
 
+def test_essay_question_with_answer_blocks_valid():
+    q = Question(id=1, type="essay", section="综合计算题", stem="题目\n描述", answer=[],
+                 answer_blocks=[{"kind": "table", "rows": [["状态", "a"], ["0", "1"]]}])
+    assert validate_quiz(Quiz(questions=[q])) == []
+
+
+def test_warning_essay_without_answer():
+    q = Question(id=1, type="essay", section="综合简答题", stem="题目\n描述", answer=[])
+    issues = validate_quiz(Quiz(questions=[q]))
+    assert not has_errors(issues)
+    assert any(i.level == "warning" and "参考答案" in i.message for i in issues)
+
+
 def test_warning_programming_without_reference_code():
     q = Question(id=1, type="programming", section="程序设计题", stem="题目\n描述", answer=[])
     issues = validate_quiz(Quiz(questions=[q]))

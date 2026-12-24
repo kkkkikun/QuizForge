@@ -20,13 +20,14 @@ const isCorrect = (q: Question, uAns: string | string[] | undefined): boolean =>
   gradeQuestion(q, uAns);
 
 const typeLabel = (t: string) =>
-  (t === 'choice' ? '单选' : t === 'multiple' ? '多选' : t === 'group' ? '组题' : t === 'programming' ? '程序' : '填空');
+  (t === 'choice' ? '单选' : t === 'multiple' ? '多选' : t === 'group' ? '组题' : t === 'essay' ? '主观' : t === 'programming' ? '程序' : '填空');
 
 const progressLabel = (mode: FilterMode) =>
   mode === 'all' ? '复习总进度'
     : mode === 'choice' ? '选择复习进度'
       : mode === 'blank' ? '填空复习进度'
-        : mode === 'programming' ? '程序设计进度' : '错题重刷进度';
+        : mode === 'essay' ? '主观题复习进度'
+          : mode === 'programming' ? '程序设计进度' : '错题重刷进度';
 
 export default function Dashboard({
   questions, userAnswers, onStartPractice, onStartScroll, onStartExam, onClearAnswers, onExport, onImport, filterMode, onFilterChange,
@@ -35,6 +36,7 @@ export default function Dashboard({
     all: questions.length,
     choice: questions.filter(q => isOptionsType(q.type)).length,
     blank: questions.filter(q => q.type === 'blank').length,
+    essay: questions.filter(q => q.type === 'essay').length,
     programming: questions.filter(q => q.type === 'programming').length,
     wrong: collectWrongQuestions(questions, userAnswers).length,
   }), [questions, userAnswers]);
@@ -47,6 +49,7 @@ export default function Dashboard({
   const targetSet = useMemo(() => {
     if (filterMode === 'choice') return questions.filter(q => isOptionsType(q.type));
     if (filterMode === 'blank') return questions.filter(q => q.type === 'blank');
+    if (filterMode === 'essay') return questions.filter(q => q.type === 'essay');
     if (filterMode === 'programming') return questions.filter(q => q.type === 'programming');
     if (filterMode === 'wrong') return questions.filter(q => wrongIds.has(q.id));
     return questions;
@@ -76,10 +79,20 @@ export default function Dashboard({
     const withIdx = questions.map((q, idx) => ({ q, originalIdx: idx }));
     if (filterMode === 'choice') return withIdx.filter(it => isOptionsType(it.q.type));
     if (filterMode === 'blank') return withIdx.filter(it => it.q.type === 'blank');
+    if (filterMode === 'essay') return withIdx.filter(it => it.q.type === 'essay');
     if (filterMode === 'programming') return withIdx.filter(it => it.q.type === 'programming');
     if (filterMode === 'wrong') return withIdx.filter(it => wrongIds.has(it.q.id));
     return withIdx;
   }, [questions, filterMode, wrongIds]);
+
+  const filterTabs: [FilterMode, string][] = [
+    ['all', `全部 (${counts.all})`],
+    ['choice', `选择 (${counts.choice})`],
+    ['blank', `填空 (${counts.blank})`],
+    ...(counts.essay > 0 ? [['essay', `主观 (${counts.essay})`] as [FilterMode, string]] : []),
+    ['programming', `程序 (${counts.programming})`],
+    ['wrong', `错题 (${counts.wrong})`],
+  ];
 
   return (
     <div className="max-w-4xl mx-auto space-y-8 py-4">
@@ -90,7 +103,7 @@ export default function Dashboard({
           <p className="text-sm font-bold text-slate-800">按题型筛选，分卷练习：</p>
         </div>
         <div className="flex bg-slate-100 p-1 rounded-xl w-full sm:w-auto border border-slate-200 shrink-0">
-          {([['all', `全部 (${counts.all})`], ['choice', `选择 (${counts.choice})`], ['blank', `填空 (${counts.blank})`], ['programming', `程序 (${counts.programming})`], ['wrong', `错题 (${counts.wrong})`]] as const).map(([mode, label]) => (
+          {filterTabs.map(([mode, label]) => (
             <button
               key={mode}
               type="button"

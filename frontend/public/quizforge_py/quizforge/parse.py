@@ -1021,7 +1021,13 @@ def quiz_to_dict(quiz: Quiz) -> dict:
     """Quiz → 可 JSON 序列化的 dict（数据契约对外形态）。"""
     import dataclasses
 
-    return dataclasses.asdict(quiz)
+    data = dataclasses.asdict(quiz)
+    for q in data.get("questions", []):
+        if not q.get("answer_blocks"):
+            q.pop("answer_blocks", None)
+        if not q.get("stem_blocks"):
+            q.pop("stem_blocks", None)
+    return data
 
 
 def dedup_questions(questions: list[Question]) -> tuple[list[Question], int]:
@@ -1074,6 +1080,8 @@ def dict_to_quiz(d: dict) -> Quiz:
                 sub_questions=subs,
                 num=qd.get("num"),
                 images=list(qd.get("images") or []),
+                stem_blocks=list(qd.get("stem_blocks") or []),
+                answer_blocks=list(qd.get("answer_blocks") or []),
             )
         )
     return Quiz(
@@ -1115,6 +1123,9 @@ def validate_question(q: Question) -> str | None:
     elif q.type == "programming":
         if not q.answer or not str(q.answer[0]).strip():
             return "缺参考代码"
+    elif q.type == "essay":
+        if not q.answer and not q.answer_blocks:
+            return "缺参考答案"
     else:
         return f"未知题型 {q.type!r}"
     return None
