@@ -45,5 +45,5 @@ quizzes:
   title: 软件工程习题一
   source: ../data/software.json
 - id: compiler
-  title: 编译原理复习资料整理
+  title: 编译原理综合复习
   source: ../data/compiler.json

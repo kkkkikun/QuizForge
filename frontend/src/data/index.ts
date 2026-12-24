@@ -8,6 +8,7 @@ export interface QuizMeta {
   choice: number;
   blank: number;
   programming: number;
+  essay: number;
 }
 
 export const QUIZZES: QuizMeta[] = [
@@ -17,7 +18,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 48,
     "choice": 48,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "net",
@@ -25,7 +27,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 68,
     "choice": 49,
     "blank": 19,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "cet4",
@@ -33,7 +36,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 32,
     "choice": 28,
     "blank": 4,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "thermal",
@@ -41,7 +45,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 9,
     "choice": 8,
     "blank": 1,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "python",
@@ -49,7 +54,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 46,
     "choice": 30,
     "blank": 6,
-    "programming": 10
+    "programming": 10,
+    "essay": 0
   },
   {
     "id": "maogai-01",
@@ -57,7 +63,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 58,
     "choice": 58,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "maogai-02",
@@ -65,7 +72,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 55,
     "choice": 55,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "maogai-03",
@@ -73,7 +81,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 57,
     "choice": 57,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "maogai-04",
@@ -81,7 +90,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 59,
     "choice": 59,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "maogai-05",
@@ -89,7 +99,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 54,
     "choice": 54,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "maogai-06",
@@ -97,7 +108,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 62,
     "choice": 62,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "maogai-07",
@@ -105,7 +117,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 74,
     "choice": 74,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "maogai-08",
@@ -113,7 +126,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 63,
     "choice": 63,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "maogai-09",
@@ -121,7 +135,8 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 63,
     "choice": 63,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "software",
@@ -129,15 +144,17 @@ export const QUIZZES: QuizMeta[] = [
     "questionCount": 20,
     "choice": 20,
     "blank": 0,
-    "programming": 0
+    "programming": 0,
+    "essay": 0
   },
   {
     "id": "compiler",
-    "title": "编译原理复习资料整理",
-    "questionCount": 162,
+    "title": "编译原理综合复习",
+    "questionCount": 209,
     "choice": 114,
     "blank": 48,
-    "programming": 0
+    "programming": 0,
+    "essay": 47
   }
 ];
 
