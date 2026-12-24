@@ -3,7 +3,7 @@ import type { AnswerMap, Question } from '../types';
 import { gradeQuestion } from '../lib/grading';
 import { renderQuestionStem } from '../lib/stem';
 import { buildQuestionIssueUrl } from '../lib/issue';
-import { ArrowLeft, CheckCircle2, XCircle, BookOpen, Flag } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, XCircle, BookOpen, Flag, Star } from 'lucide-react';
 import ChoiceQuestion from './question/ChoiceQuestion';
 import MultipleQuestion from './question/MultipleQuestion';
 import BlankQuestion from './question/BlankQuestion';
@@ -89,6 +89,11 @@ export default function ScrollPractice({
               <div className="flex items-center gap-2 flex-wrap">
                 <span className="text-xs font-bold text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md font-mono">第 {idx + 1} 题</span>
                 <span className="text-xs font-bold text-blue-600 bg-blue-50 px-2.5 py-1 rounded-md">{typeBadge(q.type)}</span>
+                {q.important && (
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-amber-700 bg-amber-50 border border-amber-200 px-2.5 py-1 rounded-md">
+                    <Star size={12} className="fill-amber-400 text-amber-500" /> 重点考题
+                  </span>
+                )}
               </div>
               {isAnswered && (
                 <span className={`inline-flex items-center gap-1 text-xs font-bold px-2.5 py-1 rounded-md shrink-0 ${

@@ -41,6 +41,7 @@ def test_question_defaults():
     assert q.sub_questions == []
     assert q.num is None
     assert q.images == []
+    assert q.important is False
 
 
 def test_question_answer_always_list():
@@ -131,6 +132,18 @@ def test_quiz_json_round_trip():
     assert back.source_file == z.source_file
     assert back.ignored_summary == z.ignored_summary
     assert back.questions == z.questions
+
+
+def test_important_flag_serialized_only_when_true():
+    """重点考题标记仅在 important=True 时写入 JSON，普通题契约不变。"""
+    normal = Question(1, "single", "选", "题干", {"A": "1", "B": "2"}, answer=["B"])
+    marked = Question(2, "essay", "综合简答题", "题干", None, answer=["答"], important=True)
+    d = quiz_to_dict(Quiz(questions=[normal, marked]))
+    assert "important" not in d["questions"][0]
+    assert d["questions"][1]["important"] is True
+    back = dict_to_quiz(d)
+    assert back.questions[0].important is False
+    assert back.questions[1].important is True
 
 
 def test_group_sub_questions_restore_subset_of_fields():

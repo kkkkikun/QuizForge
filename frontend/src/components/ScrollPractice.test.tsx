@@ -7,7 +7,7 @@ import type { AnswerMap, Question } from '../types';
 const QUESTIONS: Question[] = [
   {
     id: 1, type: 'choice', question: '1+1=?', options: ['A. 1', 'B. 2'], answer: 'B',
-    explanation: '基础加法', tags: ['数学'],
+    explanation: '基础加法', tags: ['数学'], important: true,
   },
   {
     id: 2, type: 'choice', question: '2+2=?', options: ['A. 3', 'B. 4'], answer: 'B', tags: ['数学'],
@@ -38,6 +38,7 @@ describe('ScrollPractice 整卷滚动模式', () => {
     expect(screen.getByText('2+2=?')).toBeInTheDocument();
     expect(screen.getByText('第 3 题')).toBeInTheDocument();
     expect(screen.getByText('已答 0 / 3')).toBeInTheDocument();
+    expect(screen.getByText('重点考题')).toBeInTheDocument();
 
     await userEvent.click(screen.getByRole('button', { name: /B\. 2/ }));
     expect(await screen.findByText('答对了!')).toBeInTheDocument();

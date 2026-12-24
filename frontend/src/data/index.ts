@@ -150,11 +150,11 @@ export const QUIZZES: QuizMeta[] = [
   {
     "id": "compiler",
     "title": "编译原理综合复习",
-    "questionCount": 209,
+    "questionCount": 212,
     "choice": 114,
     "blank": 48,
     "programming": 0,
-    "essay": 47
+    "essay": 50
   }
 ];
 

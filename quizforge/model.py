@@ -39,6 +39,7 @@ class Question:
     images: list = field(default_factory=list)             # 题目配图（base64，浏览器可渲染格式）
     stem_blocks: list = field(default_factory=list)        # 题干块（含表格/图片的题干，按顺序渲染）
     answer_blocks: list = field(default_factory=list)      # essay 参考答案块：text/table/image
+    important: bool = False                                # 重点考题标记
 
 
 @dataclass

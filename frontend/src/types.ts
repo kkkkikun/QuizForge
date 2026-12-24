@@ -30,6 +30,7 @@ export interface Question {
   images?: string[];        // 题目配图（data URI，生成时由 base64 转换）
   questionBlocks?: ContentBlock[];  // 题干块（含表格/图片，按顺序渲染）
   answerBlocks?: ContentBlock[];  // 主观题参考答案（文本 / 表格 / 图片，按顺序渲染）
+  important?: boolean;      // 重点考题
 }
 
 export interface Quiz {

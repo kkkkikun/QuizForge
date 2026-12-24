@@ -110,6 +110,14 @@ def test_essay_question_to_react():
     assert r["answerBlocks"][2]["src"].startswith("data:image/png;base64,")
 
 
+def test_important_flag_to_react():
+    q1 = Question(1, "single", "选", "x", {"A": "1", "B": "2"}, answer=["A"], important=True)
+    q2 = Question(2, "single", "选", "y", {"A": "1", "B": "2"}, answer=["A"])
+    r1, r2 = to_react_questions(_quiz(q1, q2))
+    assert r1["important"] is True
+    assert "important" not in r2
+
+
 def test_tags_section_and_llm_source():
     q = Question(5, "single", "选择题", "x", {"A": "1", "B": "2"}, answer=["A"], source="llm")
     r = to_react_questions(_quiz(q))[0]

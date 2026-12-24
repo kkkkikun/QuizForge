@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import type { AnswerMap, FilterMode, Question } from '../types';
 import { collectWrongQuestions, gradeQuestion, isOptionsType } from '../lib/grading';
-import { BookOpen, ArrowRight, RotateCcw, Download, Upload, List } from 'lucide-react';
+import { BookOpen, ArrowRight, RotateCcw, Download, Upload, List, Star } from 'lucide-react';
 
 interface DashboardProps {
   questions: Question[];
@@ -205,6 +205,7 @@ export default function Dashboard({
             <span className="flex items-center gap-1"><span className="w-2 h-2 rounded bg-slate-50 border border-slate-200 inline-block" />未答</span>
             <span className="flex items-center gap-1"><span className="w-2 h-2 rounded bg-emerald-50 border border-emerald-200 inline-block" />正确</span>
             <span className="flex items-center gap-1"><span className="w-2 h-2 rounded bg-rose-50 border border-rose-200 inline-block" />错误</span>
+            <span className="flex items-center gap-1"><Star size={9} className="fill-amber-400 text-amber-500" />重点</span>
           </div>
         </div>
         <div className="grid grid-cols-5 sm:grid-cols-10 gap-2.5 pt-2">
@@ -221,9 +222,12 @@ export default function Dashboard({
                 key={q.id}
                 type="button"
                 onClick={() => onStartPractice(q.id)}
-                className={`aspect-square rounded-xl border text-sm font-bold font-mono transition-all flex flex-col items-center justify-center cursor-pointer py-2 ${cellStyle}`}
-                title={`第 ${originalIdx + 1} 题 (${typeLabel(q.type)}): ${q.question.replace(/\[.*?\]/g, '( ___ )')}`}
+                className={`relative aspect-square rounded-xl border text-sm font-bold font-mono transition-all flex flex-col items-center justify-center cursor-pointer py-2 ${cellStyle}`}
+                title={`${q.important ? '[重点考题] ' : ''}第 ${originalIdx + 1} 题 (${typeLabel(q.type)}): ${q.question.replace(/\[.*?\]/g, '( ___ )')}`}
               >
+                {q.important && (
+                  <Star size={10} className="absolute top-1 right-1 fill-amber-400 text-amber-500" />
+                )}
                 <span>{originalIdx + 1}</span>
                 <span className="text-[9px] font-normal text-slate-400 mt-0.5">{typeLabel(q.type)}</span>
               </button>

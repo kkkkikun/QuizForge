@@ -129,6 +129,8 @@ def to_react_questions(quiz: Quiz) -> list[dict]:
     for q in quiz.questions:
         rtype = _TYPE_MAP.get(q.type, "choice")
         item: dict = {"id": q.id, "type": rtype}
+        if q.important:
+            item["important"] = True
         if q.images:
             item["images"] = [_img_data_uri(b) for b in q.images]
         if q.stem_blocks:

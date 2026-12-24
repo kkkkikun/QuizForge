@@ -1027,6 +1027,8 @@ def quiz_to_dict(quiz: Quiz) -> dict:
             q.pop("answer_blocks", None)
         if not q.get("stem_blocks"):
             q.pop("stem_blocks", None)
+        if not q.get("important"):
+            q.pop("important", None)
     return data
 
 
@@ -1082,6 +1084,7 @@ def dict_to_quiz(d: dict) -> Quiz:
                 images=list(qd.get("images") or []),
                 stem_blocks=list(qd.get("stem_blocks") or []),
                 answer_blocks=list(qd.get("answer_blocks") or []),
+                important=bool(qd.get("important", False)),
             )
         )
     return Quiz(
