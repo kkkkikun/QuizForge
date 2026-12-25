@@ -3521,7 +3521,7 @@
       "stem": "什么是语法树？语法树有什么作用？语法树和推导之间的关系是什么？",
       "options": null,
       "answer": [
-        "语法树：以树形结构表示推导过程，内部结点为非终结符，叶子结点为终结符或ε，用以直观表示语法结构。\n作用：直观呈现程序的语法结构，消除二义性，便于后续语义处理和中间代码生成。\n关系：每一棵语法树对应一个推导；同一棵语法树可对应多个不同的推导，即推导顺序不同但语法结构相同。"
+        "语法树：以树形结构表示推导过程，内部结点为非终结符，叶子结点为终结符或ε，用以直观表示语法结构。\n作用：直观呈现程序的语法结构，可用于检查文法是否存在二义性，并便于后续语义处理和中间代码生成。\n关系：每一棵语法树对应一个推导；同一棵语法树可对应多个不同的推导，即推导顺序不同但语法结构相同。"
       ],
       "accepted": [],
       "tolerant": false,
@@ -3536,7 +3536,7 @@
         },
         {
           "kind": "text",
-          "text": "作用：直观呈现程序的语法结构，消除二义性，便于后续语义处理和中间代码生成。"
+          "text": "作用：直观呈现程序的语法结构，可用于检查文法是否存在二义性，并便于后续语义处理和中间代码生成。"
         },
         {
           "kind": "text",
@@ -3551,7 +3551,7 @@
       "stem": "语义分析阶段包含哪两大核心工作？什么叫静态语义检查？列举至少4项静态语义检查内容。",
       "options": null,
       "answer": [
-        "两大核心工作：建立与维护符号表；进行静态语义检查。\n静态语义检查：在编译阶段、不运行程序即可完成的语义正确性检查，包括类型检查、控制流检查、一致性检查、相关名字检查等。\n举例：变量使用前是否已声明；赋值语句左右类型是否相容；函数调用实参与形参个数、类型是否匹配；break、continue是否出现在合法位置；数组下标是否越界或类型非法。"
+        "两大核心工作：建立与维护符号表；进行静态语义检查。\n静态语义检查：在编译阶段、不运行程序即可完成的语义正确性检查，包括类型检查、控制流检查、一致性检查、相关名字检查等。\n举例：变量使用前是否已声明；赋值语句左右类型是否相容；函数调用实参与形参个数、类型是否匹配；break、continue 是否出现在合法位置；数组下标类型是否合法等。"
       ],
       "accepted": [],
       "tolerant": false,
@@ -3570,7 +3570,7 @@
         },
         {
           "kind": "text",
-          "text": "举例：变量使用前是否已声明；赋值语句左右类型是否相容；函数调用实参与形参个数、类型是否匹配；break、continue是否出现在合法位置；数组下标是否越界或类型非法。"
+          "text": "举例：变量使用前是否已声明；赋值语句左右类型是否相容；函数调用实参与形参个数、类型是否匹配；break、continue 是否出现在合法位置；数组下标类型是否合法等。"
         }
       ]
     },
@@ -3965,7 +3965,7 @@
       "stem": "文法的四元组、推导、语法树与二义性\n已知文法 G₁ = (V_N, V_T, S, P)，其中 V_N = {S, A, B}，V_T = {a, b}，S 为开始符号，产生式为：S → AB；A → aA | ε；B → bB | b。\n（1）说明四元组 G = (V_N, V_T, S, P) 中各部分的含义。\n（2）写出句子 aab 的最左推导和最右推导。\n（3）画出句子 aab 的语法树，并写出由 aab 出发的归约过程。\n（4）判断该文法是否为二义性文法，说明理由。",
       "options": null,
       "answer": [
-        "（1）V_N 为非终结符集合，V_T 为终结符集合，S 为开始符号（推导的起点），P 为产生式集合。\n（2）最左推导：S ⇒ AB ⇒ aAB ⇒ aaAB ⇒ aaB ⇒ aab；最右推导：S ⇒ AB ⇒ Ab⇒ aAb ⇒ aab。\n（3）语法树：根结点 S 分出 A、B 两个分支；A 派生 aA，再派生 aA，最后派生 ε，叶结点依次为 a、a；B 派生 b。归约过程（自下而上）：aab ⇒(A→a) aAb⇒(A→aA) Ab ⇒(B→b) AB ⇒(S→AB) S，共 4 步。（如图1 所示）\n图1　句子 aab 的语法树\n（4）不是二义性文法。该文法产生的语言为 a*b⁺，句子中 a 的个数唯一确定 A的展开次数、b 的个数唯一确定 B 的展开次数，故每个句子只有唯一一棵语法树。"
+        "（1）V_N 为非终结符集合，V_T 为终结符集合，S 为开始符号（推导的起点），P 为产生式集合。\n（2）最左推导：S ⇒ AB ⇒ aAB ⇒ aaAB ⇒ aaB ⇒ aab；最右推导：S ⇒ AB ⇒ Ab ⇒ aAb ⇒ aaAb ⇒ aab。\n（3）语法树：根结点 S 分出 A、B 两个分支；A 派生 aA，再派生 aA，最后派生 ε，叶结点依次为 a、a；B 派生 b。归约过程（自下而上）：aab ⇒(A→ε) aaAb ⇒(A→aA) aAb ⇒(A→aA) Ab ⇒(B→b) AB ⇒(S→AB) S，共 5 步。（如图1 所示）\n图1　句子 aab 的语法树\n（4）不是二义性文法。该文法产生的语言为 a*b⁺，句子中 a 的个数唯一确定 A的展开次数、b 的个数唯一确定 B 的展开次数，故每个句子只有唯一一棵语法树。"
       ],
       "accepted": [],
       "tolerant": false,
@@ -3980,11 +3980,11 @@
         },
         {
           "kind": "text",
-          "text": "（2）最左推导：S ⇒ AB ⇒ aAB ⇒ aaAB ⇒ aaB ⇒ aab；最右推导：S ⇒ AB ⇒ Ab⇒ aAb ⇒ aab。"
+          "text": "（2）最左推导：S ⇒ AB ⇒ aAB ⇒ aaAB ⇒ aaB ⇒ aab；最右推导：S ⇒ AB ⇒ Ab ⇒ aAb ⇒ aaAb ⇒ aab。"
         },
         {
           "kind": "text",
-          "text": "（3）语法树：根结点 S 分出 A、B 两个分支；A 派生 aA，再派生 aA，最后派生 ε，叶结点依次为 a、a；B 派生 b。归约过程（自下而上）：aab ⇒(A→a) aAb⇒(A→aA) Ab ⇒(B→b) AB ⇒(S→AB) S，共 4 步。（如图1 所示）"
+          "text": "（3）语法树：根结点 S 分出 A、B 两个分支；A 派生 aA，再派生 aA，最后派生 ε，叶结点依次为 a、a；B 派生 b。归约过程（自下而上）：aab ⇒(A→ε) aaAb ⇒(A→aA) aAb ⇒(A→aA) Ab ⇒(B→b) AB ⇒(S→AB) S，共 5 步。（如图1 所示）"
         },
         {
           "kind": "image",
@@ -4007,7 +4007,7 @@
       "stem": "证明文法的二义性\n设 if 语句的文法 G = ({E, S}, {if, then, else, a, e}, P, S)，其中 P 为：S → if E then S；S→ if E then S else S；S → a；E → e。证明该文法是二义文法。",
       "options": null,
       "answer": [
-        "取句型 if e then if e then a else a。\n推导一（else 与内层 if 配对）：S ⇒ if E then S ⇒ if e then if E then S else S ⇒ if ethen if e then a else a。\n推导二（else 与外层 if 配对）：S ⇒ if E then S else S ⇒ if E then if E then S else S⇒ if e then if e then a else a。\n同一句型存在两条不同的最左推导、两棵不同的语法树，故该文法是二义文法。\n消除办法：不改变产生式，规定 else 总与最近的尚未匹配的 if 配对；或改写文法，把带 else 与不带 else 的语句分成两个非终结符。"
+        "取句型 if e then if e then a else a。\n推导一（else 与内层 if 配对，括号仅表示配对关系）：S ⇒ if E then S ⇒ if e then S ⇒ if e then (if E then S else S) ⇒ if e then (if e then S else S) ⇒ if e then (if e then a else S) ⇒ if e then (if e then a else a)。\n推导二（else 与外层 if 配对，括号仅表示配对关系）：S ⇒ if E then S else S ⇒ if e then S else S ⇒ if e then (if E then S) else S ⇒ if e then (if e then S) else S ⇒ if e then (if e then a) else S ⇒ if e then (if e then a) else a。\n同一句型存在两条不同的最左推导、两棵不同的语法树（else 分别与内层/外层 if 配对），故该文法是二义文法。\n消除办法：不改变产生式，规定 else 总与最近的尚未匹配的 if 配对；或改写文法，把带 else 与不带 else 的语句分成两个非终结符。"
       ],
       "accepted": [],
       "tolerant": false,
@@ -4022,15 +4022,15 @@
         },
         {
           "kind": "text",
-          "text": "推导一（else 与内层 if 配对）：S ⇒ if E then S ⇒ if e then if E then S else S ⇒ if ethen if e then a else a。"
+          "text": "推导一（else 与内层 if 配对，括号仅表示配对关系）：S ⇒ if E then S ⇒ if e then S ⇒ if e then (if E then S else S) ⇒ if e then (if e then S else S) ⇒ if e then (if e then a else S) ⇒ if e then (if e then a else a)。"
         },
         {
           "kind": "text",
-          "text": "推导二（else 与外层 if 配对）：S ⇒ if E then S else S ⇒ if E then if E then S else S⇒ if e then if e then a else a。"
+          "text": "推导二（else 与外层 if 配对，括号仅表示配对关系）：S ⇒ if E then S else S ⇒ if e then S else S ⇒ if e then (if E then S) else S ⇒ if e then (if e then S) else S ⇒ if e then (if e then a) else S ⇒ if e then (if e then a) else a。"
         },
         {
           "kind": "text",
-          "text": "同一句型存在两条不同的最左推导、两棵不同的语法树，故该文法是二义文法。"
+          "text": "同一句型存在两条不同的最左推导、两棵不同的语法树（else 分别与内层/外层 if 配对），故该文法是二义文法。"
         },
         {
           "kind": "text",
@@ -4342,7 +4342,7 @@
       "stem": "NFA 的表示与接受语言\n已知 NFA M = ({S, P, Z}, {0, 1}, δ, {S, P}, {Z})，其中 δ(S, 0) = {P}，δ(S, 1) = {S, Z}，δ(Z, 0) = {P}，δ(Z, 1) = {P}，δ(P, 1) = {Z}。\n（1）写出该 NFA 的状态转换矩阵。\n（2）画出该 NFA 的状态转换图。\n（3）写出该 NFA 接受的语言，并判断串 010 是否被接受。",
       "options": null,
       "answer": [
-        "（1）状态转换矩阵（表项为状态集合，空白表示空集）：\n（2）状态转换图：S、P 均为初态（各带起始箭头），Z 为终态（双圈）；弧为 S—0→P、S—1→S、S—1→Z、Z—0→P、Z—1→P、P—1→Z。（如图7 所示）\n图7　NFA M 的状态转换图\n（3）终态 Z 只能由读入 1 进入，且进入 Z 后再读任何符号都会离开 Z，故 M接受的语言为 (0|1)*1，即所有以 1 结尾的 0、1 串。串 010 的路径为 S—0→P—1→Z—0→P，终止于非终态 P，故 010 不被接受。"
+        "（1）状态转换矩阵（表项为状态集合，空白表示空集）：\n（2）状态转换图：S、P 均为初态（各带起始箭头），Z 为终态（双圈）；弧为 S—0→P、S—1→S、S—1→Z、Z—0→P、Z—1→P、P—1→Z。（如图7 所示）\n图7　NFA M 的状态转换图\n（3）终态 Z 只能由读入 1 进入，且进入 Z 后再读任何符号都会离开 Z（转到 P）。从初态集 {S, P} 出发，该 NFA 接受的语言为 1⁺ ∪ 1*01((0|1)1)*（例如 1、01、101 被接受，而以 1 结尾的 001、011 并不被接受），并非所有以 1 结尾的串。串 010 的路径为 S—0→P—1→Z—0→P，终止于非终态 P，故 010 不被接受。"
       ],
       "accepted": [],
       "tolerant": false,
@@ -4400,7 +4400,7 @@
         },
         {
           "kind": "text",
-          "text": "（3）终态 Z 只能由读入 1 进入，且进入 Z 后再读任何符号都会离开 Z，故 M接受的语言为 (0|1)*1，即所有以 1 结尾的 0、1 串。串 010 的路径为 S—0→P—1→Z—0→P，终止于非终态 P，故 010 不被接受。"
+          "text": "（3）终态 Z 只能由读入 1 进入，且进入 Z 后再读任何符号都会离开 Z（转到 P）。从初态集 {S, P} 出发，该 NFA 接受的语言为 1⁺ ∪ 1*01((0|1)1)*（例如 1、01、101 被接受，而以 1 结尾的 001、011 并不被接受），并非所有以 1 结尾的串。串 010 的路径为 S—0→P—1→Z—0→P，终止于非终态 P，故 010 不被接受。"
         }
       ]
     },
@@ -4603,7 +4603,7 @@
       "stem": "LL(1) 判别与预测分析表\n已知消除左递归后的文法 G′：E → TE′；E′ → +TE′ | ε；T → FT′；T′ → *FT′ | ε；F →(E) | i。\n（1）判断 G′ 是否为 LL(1) 文法，说明依据。\n（2）构造 G′ 的 LL(1) 预测分析表。",
       "options": null,
       "answer": [
-        "（1）G′ 是 LL(1) 文法。同一非终结符各候选式的 FIRST 集互不相交；含 ε的候选式 E′ → ε、T′ → ε 的 FIRST 集（{ε}）与相应 FOLLOW 集 {#, )} 不相交，满足 LL(1) 条件。\n（2）预测分析表如下（空白表示出错）："
+        "（1）G′ 是 LL(1) 文法。E、T、F 的各候选式 FIRST 集互不相交；对含 ε 候选的 E′、T′：FIRST(+TE′) = {+} 与 FOLLOW(E′) = {#, )} 不相交，FIRST(*FT′) = {*} 与 FOLLOW(T′) = {+, ), #} 不相交，满足 LL(1) 条件。\n（2）预测分析表如下（空白表示出错）："
       ],
       "accepted": [],
       "tolerant": false,
@@ -4614,7 +4614,7 @@
       "answer_blocks": [
         {
           "kind": "text",
-          "text": "（1）G′ 是 LL(1) 文法。同一非终结符各候选式的 FIRST 集互不相交；含 ε的候选式 E′ → ε、T′ → ε 的 FIRST 集（{ε}）与相应 FOLLOW 集 {#, )} 不相交，满足 LL(1) 条件。"
+          "text": "（1）G′ 是 LL(1) 文法。E、T、F 的各候选式 FIRST 集互不相交；对含 ε 候选的 E′、T′：FIRST(+TE′) = {+} 与 FOLLOW(E′) = {#, )} 不相交，FIRST(*FT′) = {*} 与 FOLLOW(T′) = {+, ), #} 不相交，满足 LL(1) 条件。"
         },
         {
           "kind": "text",
@@ -4688,7 +4688,7 @@
       "stem": "判断 LL(1) 文法\n已知文法 G[S]：S → aAS | b；A → bA | ε。判断该文法是否为 LL(1) 文法，并说明理由；若不是，说明应如何改造。",
       "options": null,
       "answer": [
-        "First(S → aAS) = {a}，First(S → b) = {b}，S 的候选式首终结符集不相交，满足条件 2。\nFirst(A) = {b, ε}；A 出现在 S → aAS 中，其后为 S，故 Follow(A) ⊇ First(S) = {a,b}，又 Follow(S) = {#}，得 Follow(A) = {a, b, #}。\n因 ε ∈ First(A)，需比较 First(A) ∩ Follow(A)：{b, ε} ∩ {a, b, #} = {b} ≠ ∅，不满足条件 3，故不是 LL(1) 文法。改造：消去 A 的 ε 产生式，把 A 代入 S，得 S →abAS | aS | b，再提取左因子 a，得 S → aS′ | b，S′ → bAS | ε。"
+        "First(S → aAS) = {a}，First(S → b) = {b}，S 的两个候选式 FIRST 集不相交。\nFirst(A) = {b, ε}；A 出现在 S → aAS 中，其后为 S，且 S 不能推出 ε，故 Follow(A) = First(S) = {a, b}。\n因 A → ε，需检查 Follow(A) 与另一候选 A → bA 的 FIRST 集：{a, b} ∩ {b} = {b} ≠ ∅，存在冲突，不满足 LL(1) 条件，故不是 LL(1) 文法。改造：消去 A 的 ε 产生式，得 S → aAS | aS | b，A → bA | b；对 S 提取左因子 a，得 S → aS′ | b，S′ → AS | S，A → bA | b。该文法语言为 {b} ∪ a(a|b)*b，还可进一步改写为等价的 LL(1) 文法：S → aX | b，X → aX | bY，Y → X | ε。"
       ],
       "accepted": [],
       "tolerant": false,
@@ -4698,15 +4698,15 @@
       "answer_blocks": [
         {
           "kind": "text",
-          "text": "First(S → aAS) = {a}，First(S → b) = {b}，S 的候选式首终结符集不相交，满足条件 2。"
+          "text": "First(S → aAS) = {a}，First(S → b) = {b}，S 的两个候选式 FIRST 集不相交。"
         },
         {
           "kind": "text",
-          "text": "First(A) = {b, ε}；A 出现在 S → aAS 中，其后为 S，故 Follow(A) ⊇ First(S) = {a,b}，又 Follow(S) = {#}，得 Follow(A) = {a, b, #}。"
+          "text": "First(A) = {b, ε}；A 出现在 S → aAS 中，其后为 S，且 S 不能推出 ε，故 Follow(A) = First(S) = {a, b}。"
         },
         {
           "kind": "text",
-          "text": "因 ε ∈ First(A)，需比较 First(A) ∩ Follow(A)：{b, ε} ∩ {a, b, #} = {b} ≠ ∅，不满足条件 3，故不是 LL(1) 文法。改造：消去 A 的 ε 产生式，把 A 代入 S，得 S →abAS | aS | b，再提取左因子 a，得 S → aS′ | b，S′ → bAS | ε。"
+          "text": "因 A → ε，需检查 Follow(A) 与另一候选 A → bA 的 FIRST 集：{a, b} ∩ {b} = {b} ≠ ∅，存在冲突，不满足 LL(1) 条件，故不是 LL(1) 文法。改造：消去 A 的 ε 产生式，得 S → aAS | aS | b，A → bA | b；对 S 提取左因子 a，得 S → aS′ | b，S′ → AS | S，A → bA | b。该文法语言为 {b} ∪ a(a|b)*b，还可进一步改写为等价的 LL(1) 文法：S → aX | b，X → aX | bY，Y → X | ε。"
         }
       ]
     },
