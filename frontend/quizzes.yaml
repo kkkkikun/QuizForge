@@ -44,6 +44,9 @@ quizzes:
 - id: software
   title: 软件工程习题一
   source: ../data/software.json
+- id: software-2
+  title: 软件工程综合大题
+  source: ../data/software-2.json
 - id: compiler
   title: 编译原理综合复习
   source: ../data/compiler.json

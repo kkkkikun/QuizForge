@@ -148,6 +148,15 @@ export const QUIZZES: QuizMeta[] = [
     "essay": 0
   },
   {
+    "id": "software-2",
+    "title": "软件工程综合大题",
+    "questionCount": 11,
+    "choice": 0,
+    "blank": 0,
+    "programming": 0,
+    "essay": 11
+  },
+  {
     "id": "compiler",
     "title": "编译原理综合复习",
     "questionCount": 212,
